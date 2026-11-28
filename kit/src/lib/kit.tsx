@@ -650,6 +650,8 @@ const cueDb = (c: Cue, tt: number) => {
  *  step.wav (0.16 s running footfall: a short thump + dirt scuff, onset at 0; one per footfall, about -33 dB under a voice) honk.wav
  *  (0.5 s cartoon car horn, loud from 0) jet.wav (2.6 s airliner roaring past, peak 1.07 s in) rustle.wav (0.9 s leaves shaken off a
  *  tree, onset at 0) zip.wav (0.32 s quick rising zip, peak 0.17 s in) - synthesized in code for videos/speed (videos/speed/scripts/sfx_speed.py)
+ *  quack.wav (0.47 s cartoon duck "quack-quack", loud from ~5 ms) goose.wav (0.44 s goose "ha-ronk") - synthesized in code for videos/flyhigh
+ *  (videos/flyhigh/scripts/sfx_fly.py)
  *  2026-11-24, the last Higgsfield credits: 46 more sounds - animal voices (lion_roar bear_roar gorilla monkey dog_bark cat_hiss
  *  cat_purr frog_croak eagle_cry crocodile whale_song sea_lion dolphin wolf_howl rattlesnake bee_buzz mosquito horse_neigh
  *  seagulls cow_moo chicken owl_hoot), crowds (crowd_ooh crowd_aww crowd_gasp crowd_cheer kids_laugh sneeze yawn), stings

@@ -152,6 +152,13 @@ Reusable pieces from the elevator Short, so each new video only needs a script, 
   (`Lens`) and a view that is blurred while the animal runs and snaps sharp when it stops. Sounds added: step, honk, jet, rustle, zip
   (synthesized, `videos/speed/scripts/sfx_speed.py`). `scripts/refine_words.py` = Scribe word times refined to the loudness chunks of
   the tight voice (it finds `public/*/vo/tight.mp3`; `VO=` picks another file).
+- Flying + an altitude ladder (videos/flyhigh): feathered `Wings` on the code-drawn guy's back (`Wing`: secondaries, primaries - vulture
+  fingers - and covert scallops; duck with the blue speculum, goose, vulture; a flap angle + `fold`), front-view `Duck`, `Goose` and
+  `Vulture` that wear the same wings (moods, a squash, a plaster), a mountain `Range` (one merged ridge with snow caps, shade facets,
+  rock strokes, an optional summit plume), puffy `Cloud`s and high `Wisp`s placed by altitude so they scroll past at their own depth,
+  an ALTITUDE counter with ranked rungs, a blackout that closes the view to a hole round the face, a stopwatch, a breath cloud with
+  O2 dots, red blood cells with faces and arms that grab (or miss) the dots, a cloud wipe. Moods added to the guy's face: gasp,
+  sleepy, out, plus a blue `hyp` tint for no oxygen. Sounds added: quack, goose (synthesized, `videos/flyhigh/scripts/sfx_fly.py`).
 - `scripts/` - run from the video folder: `node scripts/stills.mjs --bundle 0 2.5 ...` (stills at 0.5x; `BUNDLE=work/bundle2` bundles separately so stills can run while a render uses work/bundle),
   `python3 scripts/sheet.py sheet.png 5 324 <same times>` (contact sheet), `node scripts/render.mjs <CompId> renders/x.mp4`
   (CPU render, crf 16; `[scale] [from-to]` renders a frame range to patch in; an `.aac` out renders only the sound), `python3 scripts/popscan.py renders/x.mp4` (pop scan), `python3 scripts/pauses.py vo.mp3` (pauses).

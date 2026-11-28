@@ -197,6 +197,25 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   the pavement (CHIN); both sit with a plaster on the chin (FACE HURT 0 -> 57 %, MORE THAN HALF); "So now he takes the stairs." - the
   fire escape, the cat dashes between his feet (ZOOM), TRIP, he falls = frame 0. The cat 5 uploads after the cat's eyes, falls 5 after
   the gibbon, the hurt on the chin (no teeth: the piranha was 3 back).
+- [x] U28. (made 2026-11-28, second session, the user: "next idea": flyhigh/renders/flyhigh-1080x1920.mp4 - upload about 20 h after
+  the cat landing) What if you could fly as high as these animals? The fourth LADDER (flea 8.8K, lifespan 6.4K, speed 6.9K - all three
+  above the channel median while the newest single powers sat at 1.0-2.8K): WISH: fly - above the clouds, over the Himalayas, as high as
+  a jet. Rungs: DUCK 6,400 m (a mallard hit by an airliner over Nevada in 1962 - higher than the Alps) -> GOOSE 7,290 m (bar-headed
+  geese cross the Himalayas; the highest tracked bird, Hawkes et al. 2013) -> VULTURE 11,300 m (a Rüppell's vulture hit a jet over
+  Ivory Coast in 1973, Laybourne 1974). BACKFIRE: up there each breath holds about a fifth of the oxygen; the vulture's blood grabs it
+  (a high-affinity haemoglobin, Weber et al. 1988), yours can't - you'd black out in under a minute (FAA: 30-60 s at 35,000 ft).
+  Frame 0: he flaps on duck wings beside a smug mallard above the cloud deck, the Alps below, the counter climbing; 3.12 POOF goose wings
+  over the Himalayas (HONK); 5.62 POOF vulture wings, the rocket climb past EVEREST to 11,300 m; the jet BONKs the vulture (6.80,
+  laugh, it comes back with a plaster); side by side up there, he gasps; close-up: blue lips, a stopwatch, UNDER 1 MIN, the view closes
+  to BLACK OUT (11.74); he drops head first, Zzz; EACH BREATH 5 -> 1 O2 dots (1/5); VULTURE BLOOD grabs them, YOUR BLOOD can't; POMF
+  through a cloud, he wakes in the thicker air, POOF duck wings, the duck flies back in = frame 0 ("So he flies with the ducks.").
+  Flying 16 uploads after the butterfly, breath 10 after the shark gills; duck, goose and vulture new. Compare with the other ladders.
+- Screened 2026-11-28, second session (fly-high day): fly-high ladder (made, U28); breath-hold ladder (hippo 5 min -> sperm whale 90 min ->
+  Cuvier's beaked whale 3 h 42 min, Quick et al. 2020 - the topic has an audience, another channel's ranking got 2.5M, but no clean body
+  backfire for the top rung yet); porcupine quills (armour + falls right after the cat); hairy "Wolverine" frog claws (fails ICON,
+  claws right after the crab); spider webs (no hurt); a "never sleep" ladder (elephant 2 h -> frigatebird 42 min in 10-second naps: no
+  hurt, weak icon); lion roar (no verified hurt). NEXT: the axolotl (regrow anything -> every regrowth comes back worse, then not at
+  all; Bryant et al. 2017) - arms are then 3 uploads after the crab.
 - Screened 2026-11-28 (cat day): cat landing (made, U27); axolotl "regrow anything" (the one animal request in the comments; repeated
   amputation makes each regrowth worse until it fails, Bryant et al. 2017, npj Regenerative Medicine - verified, but arms right after the
   crab); sperm whale breath-hold (even sperm whales' bones show the bends, Moore & Early 2004, Science - the catch comes from depth, not

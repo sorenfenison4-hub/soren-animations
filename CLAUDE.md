@@ -22,7 +22,7 @@ Niche: **animal powers** - what if YOU had an animal's part or ability (the user
   stretch right after the answer lands (about 55-80 % through), never in the first 3 s, finished before the loop push;
   top band by default (y 250), moved with `y` if something important is there. Not in thumbnails.
 - Reuse first: library poses (37: run, jump, fall, sit, knockout, swim, fly, lift, push, eat, choke, ouch, dizzy, cry...
-  - `kit/README.md`), code-drawn props from `kit.tsx`, shared sounds (120, incl. 22 animal voices and crowd / comedy
+  - `kit/README.md`), code-drawn props from `kit.tsx`, shared sounds (122, incl. 22 animal voices + a synthesized quack and goose honk and crowd / comedy
   stings - `kit/audio/README.md`). Higgsfield was cancelled on 2026-11-24 (the user), so there are no new AI pictures:
   a library pose or code. New sounds: synthesize them in code (`videos/*/scripts/sfx_*.py`) or the ElevenLabs
   connector's sfx (50 credits), then add them to `kit/` with `kit/audio/prep_sfx.py`. Music: the 6 beds in
@@ -197,6 +197,13 @@ Niche: **animal powers** - what if YOU had an animal's part or ability (the user
 | What if you had an owl's eyes? (videos/owl, 22.3 s) | 15K (user, 2026-11-15) | ? | ? | The owl formula (Growth) worked: a body-part swap visible on the guy's face from frame 0, the animal doing the power with ease next to him while he fails at it, two X-rays (the animal's secret part + YOUR part breaking), two live counters (270 dial, NECK BONES 14 vs 7), a mid-video comedy hit made by the power itself (head whip -> dizzy), a dumb-but-funny solution that loops. Ask for swipe % + avg % viewed to confirm. |
 | What if you had a shark's teeth? (videos/shark, 18.5 s) | doing well (user, 2026-11-19) | ? | ? | First Short after the either/or voice ending was dropped, and a top wish (a killer bite + teeth that grow back) that backfires on your own body. Frame 0 = him chomping an apple beside a huge smug shark; the teeth RIP out in close-up at 2.6 s. Ask for the numbers. |
 | What if you had a turtle's shell? (videos/turtle, 20.1 s, first word-by-word captions) | 1.1K public (the user, 2026-11-19: "not doing the best") | ? | ? | Stalled like octopus (1.2K) while shark climbed to 5.4K. The captions test can't be read from one stalled video (premise and captions are tangled); likely the premise: armour is something that happens TO you, while every hit is a power you DO (see in the dark, bite, fly, breathe underwater, climb), and the catch (no deep breath) can't be seen from outside. Keep captions for 2 more videos before judging; ask for swipe % + avg % viewed. |
+- LIVE COUNTS 2026-11-28, second check (147 subscribers, median of the latest 52: 2.75K): starfish 26K; fly's eyes 24K; owl 23K; shark 19K;
+  lizard 15K; butterfly and camel 10K; bat wings 9.2K; flea jump 8.8K; beaver 8.1K; polar bear 7.9K; speed 6.9K (437 the day before - all
+  three ladders now sit above the median: flea 8.8K, speed 6.9K, lifespan 6.4K); squeeze 6.6K; cat's eyes 5.9K; dung beetle 5.2K; shark
+  gills 4.2K; rabbit 4.1K; gibbon 2.8K; piranha 2.0K; blue whale 1.9K; crab 1.8K; tardigrade 1.4K; cat landing 1.0K (hours old). Comments:
+  the sign-in check again on all 8 recent Shorts (not bypassed). Made next: videos/flyhigh (the fourth ladder: duck 6,400 m -> goose
+  7,290 m over the Himalayas -> a vulture that hit a jet at 11,300 m -> you'd black out in under a minute; title "What if you could fly
+  as high as these animals?").
 - LIVE COUNTS 2026-11-28 (143 subscribers, median of the latest 51: 2.7K): starfish 26K; fly's eyes 24K; owl 23K; shark 19K; lizard
   15K; butterfly and camel 10K; bat wings 9.2K; flea jump 8.8K; beaver 8.1K; polar bear 7.9K; squeeze 6.6K; lifespan 5.3K; dung beetle
   5.2K; cat's eyes 4.5K (still climbing); shark gills 4.1K; rabbit 4.0K; gibbon 2.7K; blue whale 1.8K; tardigrade 1.4K; piranha 1.3K;

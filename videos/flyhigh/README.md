@@ -107,3 +107,6 @@ it while he speaks; the closer windows are word edges (the POOFs before "Like" a
 `node scripts/check-loop.mjs Fly` = seamless loop (first vs last 0; frame 0 vs 0.5 s: 38.8, moving).
 Thumbnails ("11 KM UP": the top rung - vulture wings, his blue gasping face, the smug vulture with its plaster, the Himalayas below):
 `COMP=ThumbTall SCALE=1 node scripts/stills.mjs --bundle 0` (then ThumbWide).
+Render: `node scripts/render.mjs Fly renders/flyhigh-1080x1920.mp4 1` (26.5 min on 4 CPUs; 1194 frames, 19.9 s, -21.7 LUFS, peak -6.5 dBFS).
+Pop scan (`scripts/popscan.py`): 15 flags, all intended - the POOFs and cuts (3.13, 5.63, 9.40, 10.45, 12.05 out of the black), the
+stopwatch and UNDER 1 MIN popping in, the switch to sleepy eyes, the closing view, the cloud wipe, the wake-up and the loop push.

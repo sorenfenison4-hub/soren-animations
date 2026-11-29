@@ -225,6 +225,25 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   the crocodile." - he tiptoes off whistling, the croc follows and lunges = frame 0. No percentages in the voice (the per-round shares
   could not be read from the paper here). Arms 3 uploads after the crab, regrowth 15 after the starfish; compare with the lizard and
   the starfish.
+- [x] U30. (made 2026-11-29, second session, the user: "next idea": spider/renders/spider-1080x1920.mp4 - upload about 20 h after the
+  axolotl) What if you could spin webs like a spider? WISH: spin webs and swing on them - the biggest superpower wish not made yet.
+  BACKFIRE: the web catches YOU - a spider touches its own glue hundreds or thousands of times per web and never gets stuck thanks to
+  branched leg hairs, careful steps and a chemical non-stick coating (washed legs stuck more; Briceño & Eberhard 2012,
+  Naturwissenschaften); your skin has none, so you'd glue yourself in (the owl's kind of catch: the power traps your body). Earlier
+  screens parked webs as "no hurt"; made as a test of the trap catch. Frame 0: he swings on a silk line beside a smug spider riding its
+  own thread; 1.88 SPLAT into his own web, close-up face squashed in the threads (STUCK, OWN WEB); the spider laps the spiral (GLUE
+  TOUCHES 0 -> 900, HUNDREDS), boops his nose (NEVER STUCK), fork and knife (LUNCH?); ZOOM: SPIDER LEG (BRANCHED HAIRS, NON-STICK); the
+  yank SPROINGs back (STICKY), he drops out; comedy hit: hero wrist pose, PFFT, then FWIP - the silk comes out of his rear and he dangles
+  upside down beside the spider (REAR END, SAME, laugh); "So now he butters himself before every swing." -> swings off = frame 0.
+  Webs, the spider and skin are new; compare with the hits and the other "trap" catch (owl).
+- Screened 2026-11-29, second session (spider day): spider webs (made, U30); breath-hold ladder (still no clean top-rung backfire, and breath
+  was the fly-high's backfire 2 uploads back - make it once breath is 4 back); strength ladder (only insects have reliable numbers; the
+  top rung repeats the dung beetle's spine); "loudest animal" ladder (lion 114 dB -> bat 140 dB, bats switch their ears off with every
+  call - weak wish); cold ladder (penguin -> wood frog frozen solid - weak wish, passive); porcupine quills (falls 3 back, and its
+  healed-fracture number repeats the gibbon's); bear hibernation (bears lose 29 % of their strength in 110 days, people in bed 54 % in
+  90 days - Lohuis et al. 2007: no striking contrast, opens lying down); racehorse (lungs 2 after the fly-high, grim); electric eel (weird
+  anatomy, parked 11-26). NEXT: the speed ladder is 23K (#3) - a fifth ladder is still the best bet; the breath-hold ladder once breath is
+  4 uploads back, if a top-rung backfire turns up; otherwise screen 5-8 new wishes.
 - Screened 2026-11-29 (axolotl day): axolotl regrowth (made, U29); breath-hold ladder (still no clean body backfire for the top rung,
   and a ladder right after the fly-high ladder); porcupine quills (armour wish, falls 2 uploads after the cat); spider webs (no hurt);
   kangaroo kick (no verified hurt); chameleon tongue (no verified hurt); electric eel (no evidence eels shock themselves); frigatebird

@@ -106,3 +106,10 @@ default. Mix check: `AxoFx` is the effects alone (`render.mjs AxoFx work/fx.wav`
 Thumbnails ("NOT FOREVER": the hook at 1.2 s - he laughs while the croc's open jaws close round his second arm, growing back pink inside
 its mouth; the smug axolotl under the water on the cover): `BUNDLE=work/bundle2 COMP=ThumbTall SCALE=1 node scripts/stills.mjs --bundle 0`
 (then ThumbWide, which renders at WideFit 0.9 with the text on the left, clear of his face).
+Render: `node scripts/render.mjs Axo renders/axolotl-1080x1920.mp4 1` (18.2 min on 4 CPUs). The sound was rebuilt instead of kept:
+`AxoFx` (the effects alone, 10 s) + the voice at 0.1 s mixed in ffmpeg (`aformat=sample_rates=48000:channel_layouts=stereo,adelay=100|100`
+on the voice, `amix=inputs=2:normalize=0`) and remuxed with `-c:v copy` (Remotion's own AAC track ran 18.75 s). Final: 1080x1920, 60 fps,
+18.7 s (1122 frames), -21.1 LUFS, peak -5.5 dBFS.
+Pop scan (`scripts/popscan.py`): 65 flags, all intended - the snaps and shakes in the hook, the cuts, the mood switch in the close-up,
+the X-ray panels and the five-cuts card opening and closing, the cards (WHOLE LEG, BUD out, BONES flash, 6 WEEKS, SAME SPOT), the croc's
+jaw opening, STOPPED, the bud bump under the scar, the CommentAsk and the loop push.

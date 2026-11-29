@@ -86,3 +86,13 @@ Sounds: all from the kit library (whoosh, creak, splat, squelch, thud, twang, re
 squeak, pop, shing, gulp, shimmer, boing, slide_down, slide_up, click, pfft, zip, crowd_laugh, brush) - no new sounds, 0 credits; every
 effect after frame 0 sits 3 dB lower, the CTA's pops 8 dB lower than the kit default. `SpiderFx` is the effects alone for the mix check.
 `node scripts/check-loop.mjs Spider` = seamless loop (first vs last 0; frame 0 vs 0.5 s: 41.6, moving).
+Mix check (`SpiderFx` against the voice per 50 ms): effects a median 25 dB under the voice while he speaks; the frame-0 whoosh was cut to
+-15 dB / 0.55 s so it doesn't cover "Spin webs", the snap-back boing lowered to -21.
+Thumbnails ("OWN WEB": him glued spread-eagle into his own web, the smug spider beside his face with a fork and knife; no threads over
+the faces): `BUNDLE=work/bundle2 COMP=ThumbTall SCALE=1 node scripts/stills.mjs --bundle 0` (then ThumbWide, WideFit 0.9, text on the left).
+Render: `node scripts/render.mjs Spider renders/spider-1080x1920.mp4 1` (21.5 min on 4 CPUs). The sound was rebuilt: `SpiderFx` (9 s) + the
+voice at 0.1 s mixed in ffmpeg (`aformat=sample_rates=48000:channel_layouts=stereo,adelay=100|100` on the voice, `amix=inputs=2:normalize=0`)
+and remuxed with `-c:v copy`. Final: 1080x1920, 60 fps, 18.65 s (1119 frames), -21.2 LUFS, peak -6.5 dBFS.
+Pop scan (`scripts/popscan.py`): 52 flags, all intended - the cuts, the mood switch in the close-up, the spider starting its laps, the
+counter end, the boop and the fork, the zoom panel (in, gold hairs, shine, lift-off, out), the snap-back, the drop, the landing, the wrist
+shake, the CommentAsk, the first butter rub, the grab and the loop push.

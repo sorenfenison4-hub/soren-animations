@@ -210,6 +210,27 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   to BLACK OUT (11.74); he drops head first, Zzz; EACH BREATH 5 -> 1 O2 dots (1/5); VULTURE BLOOD grabs them, YOUR BLOOD can't; POMF
   through a cloud, he wakes in the thicker air, POOF duck wings, the duck flies back in = frame 0 ("So he flies with the ducks.").
   Flying 16 uploads after the butterfly, breath 10 after the shark gills; duck, goose and vulture new. Compare with the other ladders.
+- [x] U29. (made 2026-11-29, the user: "next idea": axolotl/renders/axolotl-1080x1920.mp4 - upload about 20 h after the fly-high
+  ladder) What if you could regrow limbs like an axolotl? The one real animal request in the comments ("now grow it like a axolotl",
+  under the lizard Short - reply to it with this video); regrowth is the channel's best theme (starfish 26K, lizard 15K). WISH: regrow
+  anything you lose. BACKFIRE: the regrowth runs out - when scientists cut the same axolotl leg off at the same spot again and again (up
+  to five times), many stopped growing back and healed over with a scar (Bryant et al. 2017, npj Regenerative Medicine; the thesis:
+  limb regeneration "cannot be redeployed indefinitely"); a young axolotl regrows a leg, bone and all, in about 40-50 days (Ambystoma
+  Genetic Stock Center). Frame 0: on a riverbank a crocodile's jaws snap shut on his arm (CHOMP) while he laughs beside the smug axolotl
+  in the river; a pink arm grows back (GROWS BACK); the croc keeps its mouth at the stump and every regrowth grows right into it, CHOMP
+  x5, each smaller (BITES 1 -> 5); 2.13 only a bud, it scars over; 2.24 close-up: the scarred stump beside his shocked face (SCAR, FOR
+  GOOD). The axolotl surfaces and waves its leg (EASY); X-RAY: AXOLOTL LEG (BUD, WHOLE LEG, BONES, DAYS 0 -> 42 = 6 WEEKS); SAME LEG,
+  5 CUTS (scissors snip one leg at one dashed line five times: whole, whole, 2 fingers, a spike, a scar; SAME SPOT, x5); the croc waits
+  on the bank in a bib and nothing grows (STOPPED), it sobs (laugh); X-RAY: YOUR ARM (JUST A SCAR); "So now he hides his last arm from
+  the crocodile." - he tiptoes off whistling, the croc follows and lunges = frame 0. No percentages in the voice (the per-round shares
+  could not be read from the paper here). Arms 3 uploads after the crab, regrowth 15 after the starfish; compare with the lizard and
+  the starfish.
+- Screened 2026-11-29 (axolotl day): axolotl regrowth (made, U29); breath-hold ladder (still no clean body backfire for the top rung,
+  and a ladder right after the fly-high ladder); porcupine quills (armour wish, falls 2 uploads after the cat); spider webs (no hurt);
+  kangaroo kick (no verified hurt); chameleon tongue (no verified hurt); electric eel (no evidence eels shock themselves); frigatebird
+  "never sleep" (no hurt, weak icon). NEXT: screen 5-8 new wishes - the screened list is used up again (seeds: the breath-hold ladder if
+  a top-rung backfire turns up, a kangaroo's kick, a hippo's bite, the porcupine once falls are far back). The speed ladder jumped to
+  17K (from 6.9K) on 11-29: a fifth ladder is a good bet for one of the next two uploads.
 - Screened 2026-11-28, second session (fly-high day): fly-high ladder (made, U28); breath-hold ladder (hippo 5 min -> sperm whale 90 min ->
   Cuvier's beaked whale 3 h 42 min, Quick et al. 2020 - the topic has an audience, another channel's ranking got 2.5M, but no clean body
   backfire for the top rung yet); porcupine quills (armour + falls right after the cat); hairy "Wolverine" frog claws (fails ICON,

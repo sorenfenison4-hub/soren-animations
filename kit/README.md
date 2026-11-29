@@ -159,6 +159,14 @@ Reusable pieces from the elevator Short, so each new video only needs a script, 
   an ALTITUDE counter with ranked rungs, a blackout that closes the view to a hole round the face, a stopwatch, a breath cloud with
   O2 dots, red blood cells with faces and arms that grab (or miss) the dots, a cloud wipe. Moods added to the guy's face: gasp,
   sleepy, out, plus a blue `hyp` tint for no oxygen. Sounds added: quack, goose (synthesized, `videos/flyhigh/scripts/sfx_fly.py`).
+- Regrowth + a crocodile + an axolotl (videos/axolotl): `Hand` (a cartoon hand with 1-5 fingers that can wiggle) on the code-drawn guy,
+  `ArmB` (an arm cut at 27 % of its length that regrows out of the cut - `len`, a size per round, pink fading to pale, a bud, a stitched
+  scar cap; `aBack` puts the other arm behind his back), a side-view crocodile in two passes (`CrocMouth` behind his arm, `CrocFront` in
+  front: jaws that open about the hinge, interlocking teeth, a neck curving down into the water, moods incl. chewing / sad / sly, a bib, a
+  tear, a tongue lick), a front-view axolotl (smile, six swaying feathery gills, four fingers / five toes, a finned tail, a waving leg,
+  `tuck`), a riverbank (meadow, cattails, mud bank, opaque back river + see-through front river with splash rings), a leg X-ray that
+  grows back out of a glowing bud with the bones forming behind the tip, a five-slot "same leg, 5 cuts" card with snipping scissors,
+  and a scar X-ray.
 - `scripts/` - run from the video folder: `node scripts/stills.mjs --bundle 0 2.5 ...` (stills at 0.5x; `BUNDLE=work/bundle2` bundles separately so stills can run while a render uses work/bundle),
   `python3 scripts/sheet.py sheet.png 5 324 <same times>` (contact sheet), `node scripts/render.mjs <CompId> renders/x.mp4`
   (CPU render, crf 16; `[scale] [from-to]` renders a frame range to patch in; an `.aac` out renders only the sound), `python3 scripts/popscan.py renders/x.mp4` (pop scan), `python3 scripts/pauses.py vo.mp3` (pauses).

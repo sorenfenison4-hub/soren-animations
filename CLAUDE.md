@@ -203,7 +203,8 @@ Niche: **animal powers** - what if YOU had an animal's part or ability (the user
   2.0K; fly-high 1.8K; cat landing 1.4K; tardigrade 1.4K; spider 783 (just up); racehorse not up yet. Comments: yt-dlp could not reach
   YouTube's comment host this session (the network refused it; not bypassed). Made next: videos/regrow (the fifth ladder: axolotl leg ->
   starfish arm -> flatworm crumb -> a crumb can't eat, so you'd come back as tall as a cat; title "What if you could regrow like these
-  animals?"; the first eraser-in-the-notebook video).
+  animals?"; the first eraser-in-the-notebook video) and, asked for one more, videos/porcupine (nothing would bite you -> you
+  stab yourself when you fall; barbs: half the push in, four times the pull out; title "What if you had a porcupine's quills?").
 - LIVE COUNTS 2026-11-30 (160 subscribers, median of the latest 54: 3.1K): speed 28K (now #1); axolotl 27K (198 the evening before -
   the one real viewer request climbed fastest of all); starfish 27K; fly's eyes 24K; owl 23K; shark 19K; lizard 15K; butterfly and camel
   10K; bat wings 9.3K; flea jump 8.9K; beaver 8.1K; polar bear 7.9K; squeeze 6.7K; lifespan 6.6K; cat's eyes 6.2K; dung beetle 5.2K; shark

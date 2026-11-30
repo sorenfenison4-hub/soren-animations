@@ -259,11 +259,19 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   he grows back CRUMB-SIZED; the reveal: tiny him and the cat the same height at a 27 CM ruler (AS TALL AS A CAT), the cat bats him into
   the ruler (laugh); "So he's back to the axolotl." - full size, the eraser comes down for his leg = frame 0. Regrowth 3 uploads after
   the axolotl; compare with the other ladders and with the regrowth singles.
+- [x] U33. (made 2026-11-30, second session, the user: "make 1 more video": porcupine/renders/porcupine-1080x1920.mp4 - upload about
+  20 h after the regrowth ladder) What if you had a porcupine's quills? WISH: nothing could ever bite you (armour). BACKFIRE: porcupines
+  fall out of trees and land on their own quills (Roze et al. 1990); each quill's barbs let it slide in with about half the push and
+  take about four times the pull to get out (Cho et al. 2012, PNAS). Frame 0: a dog's jaws on his quilly arm (CHOMP), it yelps off with
+  a nose full of quills; 2.75 he sits down hard, close-up STAB (X-ray: the quills point into him), BOING up; the dog sobs (NO BITES); the
+  porcupine's branch SNAPs, it lands on its own quills (EVEN IT, laugh); ZOOM: ONE QUILL (BARBS, PUSH IN x½); pliers on a quill in his
+  arm (PULL OUT x4, POP); "So now he never sits down." - at the bench, then the dog sneaks back = frame 0. Armour (turtle) and falls
+  (cat landing, 7 back) are far back; compare with the turtle.
 - Screened 2026-11-30, second session (regrow day): the regrowth ladder (made, U32 - the top rung's backfire turned out clean: a crumb
   can't eat, so the regrown worm is crumb-sized; on you, cat height); breath-hold ladder (the painted-turtle top rung repeats the
   squeeze's flop); dive ladder (the fly-high's mirror, 1.8K); electric eel, chameleon colour, eagle eyes, porcupine, cockroach (reasons as
-  on the racehorse day). NEXT: screen 5-8 new single-power wishes with a body backfire by ~3 s - two of the last five uploads are ladders
-  (fly-high, regrow), and the last three are a trap (spider), speed (racehorse) and regrowth.
+  on the racehorse day); porcupine quills (made right after, U33 - the user asked for one more). NEXT: screen 5-8 new single-power
+  wishes with a body backfire by ~3 s; the last uploads are then speed (racehorse), regrowth (ladder) and armour (porcupine).
 - Screened 2026-11-30 (racehorse day): racehorse speed (made, U31); regrowth ladder (lizard tail -> axolotl leg -> starfish body ->
   flatworm from a crumb: the channel's best theme - starfish 27K, axolotl 27K in a day, lizard 15K - but regrowth only 2 uploads after
   the axolotl: MAKE IT NEXT, with a body backfire for the top rung - e.g. a starved flatworm shrinks by digesting its own body); breath-hold

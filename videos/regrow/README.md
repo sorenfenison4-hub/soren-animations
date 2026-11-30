@@ -104,3 +104,6 @@ the sweeps' rubs, the thuds and the poofs under words were lowered 4-5 dB.
 `node scripts/check-loop.mjs Regrow` = seamless loop (first vs last 0; frame 0 vs 0.5 s: 28.9, moving).
 Thumbnails ("CAT-SIZED": the guy grown back from a crumb, as tall as the cat beside him - drawn with his axolotl gills so the round white
 guy reads at a glance): `COMP=ThumbTall SCALE=1 node scripts/stills.mjs --bundle 0` (then ThumbWide, WideFit 0.9, text on the left).
+Render: `node scripts/render.mjs Regrow renders/regrow-1080x1920.mp4 1` (15 min on 4 CPUs; the first try was cut off at 45 % by a
+session restart). Final: 1080x1920, 60 fps, 22.42 s, -21.2 LUFS. Pop scan (`scripts/popscan.py`): 97 flags, all on intended moves -
+the cuts, the poofs, the eraser rubs and sweeps, the comet growing, the macro cuts, the cat's swat and the loop push.

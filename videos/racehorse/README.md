@@ -90,3 +90,11 @@ from a 6 s take, prepped with kit/audio/prep_sfx.py); all three added to the kit
 Mix check (`RacehorseFx` against the voice per 50 ms): effects a median 19 dB under the voice while he speaks (24 dB above 250 Hz);
 the heartbeat was lowered 8 dB, the cough and the lung pops sit ~10 dB under "lungs", the frame-0 whoosh was cut short.
 `node scripts/check-loop.mjs Racehorse` = seamless loop (first vs last 0; frame 0 vs 0.5 s: 32.3, moving).
+Thumbnails ("LUNGS BLEED": him galloping on horse legs, his chest an X-ray with blood in the lungs, shocked, the smug racehorse right
+beside him): `BUNDLE=work/bundle2 COMP=ThumbTall SCALE=1 node scripts/stills.mjs --bundle 0` (then ThumbWide, WideFit 0.9, text on
+the left).
+Render: `node scripts/render.mjs Racehorse renders/racehorse-1080x1920.mp4 1` (24 min on 4 CPUs). The sound was rebuilt: `RacehorseFx`
+(12 s) + the voice at 0.1 s mixed in ffmpeg (`aformat=sample_rates=48000:channel_layouts=stereo,adelay=100|100` on the voice,
+`amix=inputs=2:normalize=0`) and remuxed with `-c:v copy`. Final: 1080x1920, 60 fps, 19.55 s (1173 frames), -21.2 LUFS, peak -5.1 dBFS.
+Pop scan (`scripts/popscan.py`): 18 flags, all intended - the four cuts, the photo flash, the lung zoom opening (9.50) and closing
+(13.27-13.38, the lens shrinks out over 0.16 s), the landing on the saddle (17.03) and the loop push.

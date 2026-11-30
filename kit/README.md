@@ -167,6 +167,15 @@ Reusable pieces from the elevator Short, so each new video only needs a script, 
   `tuck`), a riverbank (meadow, cattails, mud bank, opaque back river + see-through front river with splash rings), a leg X-ray that
   grows back out of a glowing bud with the bones forming behind the tip, a five-slot "same leg, 5 cuts" card with snipping scissors,
   and a scar X-ray.
+- Rubbing out + a regrowth ladder (videos/regrow): a giant pencil `Eraser` that follows a zigzag rub path while an `EraseMask` (an SVG
+  mask: the same path drawn with stroke-dasharray up to the rubber) rubs out whatever is under it, with eraser `Crumbs` that fly off and
+  drop - the notebook's own way to lose a body part; a leg that grows out of a pink stump along its curve (`lb`) and flashes an X-ray of
+  its bones; a body that grows out of a lone arm lying on the floor (`ArmFree` + the guy scaled up from its shoulder: a starfish
+  "comet"); per-power skins and head pieces on the code-drawn guy (axolotl gills + blush, starfish-blue bumps, flatworm ear flaps,
+  speckles and crossed eyes); a fishbowl with the axolotl, a five-armed blue Linckia (`StarG`) and its `Comet` in a basin, a standing
+  `Flatworm` (planarian) in a petri dish, a lumpy `CrumbG` with eyes, a donut, a 30 cm ruler, a macro set for a tiny him (big
+  baseboard, floorboards, a giant stool leg), a magnifier `Lens` on a speck, and the sitting cat from videos/cateyes. Sound added:
+  erase (synthesized, `videos/regrow/scripts/sfx_regrow.py`).
 - `scripts/` - run from the video folder: `node scripts/stills.mjs --bundle 0 2.5 ...` (stills at 0.5x; `BUNDLE=work/bundle2` bundles separately so stills can run while a render uses work/bundle),
   `python3 scripts/sheet.py sheet.png 5 324 <same times>` (contact sheet), `node scripts/render.mjs <CompId> renders/x.mp4`
   (CPU render, crf 16; `[scale] [from-to]` renders a frame range to patch in; an `.aac` out renders only the sound), `python3 scripts/popscan.py renders/x.mp4` (pop scan), `python3 scripts/pauses.py vo.mp3` (pauses).

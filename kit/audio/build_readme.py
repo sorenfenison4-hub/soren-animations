@@ -26,7 +26,7 @@ GROUPS = [
     ('People and crowds', ['crowd_ooh', 'crowd_aww', 'crowd_gasp', 'crowd_cheer', 'kids_laugh', 'sneeze', 'yawn', 'cough']),
     ('Comedy stings', ['sad_trombone', 'rimshot', 'tada', 'record_scratch', 'drumroll', 'slide_up', 'slide_down', 'dizzy_birds',
                        'splat', 'heartbeat_fast']),
-    ('Counters, X-rays and the notebook', ['scanner', 'correct', 'wrong', 'page_flip']),
+    ('Counters, X-rays and the notebook', ['scanner', 'correct', 'wrong', 'page_flip', 'erase']),
     ('Weather and impacts', ['thunder', 'ice_crack', 'sizzle']),
 ]
 NOTE = {
@@ -41,6 +41,7 @@ NOTE = {
     'chicken': 'clucks and bawks', 'crowd_ooh': 'small crowd "oooh", impressed', 'crowd_aww': 'small crowd "awww"',
     'crowd_gasp': 'crowd gasp', 'crowd_cheer': 'cheering + clapping', 'kids_laugh': 'kids laughing',
     'sneeze': 'ah... ah... CHOO', 'yawn': 'a long yawn', 'cough': 'one sharp dry cough (ElevenLabs sfx, 2026-11-30, videos/racehorse)',
+    'erase': 'a rubber eraser scrubbing paper, five strokes (synthesized, 2026-11-30, videos/regrow/scripts/sfx_regrow.py)',
     'sad_trombone': 'wah-wah notes (7 hits); cut one wah-wah-wah-wahhh with from/to',
     'rimshot': 'ba-dum ... tss (cymbal at the third hit)', 'tada': 'two brass chords', 'record_scratch': 'scratches, stop',
     'drumroll': 'snare roll into a crash (the crash = peak)', 'slide_up': 'rises until ~0.5 s, then falls back: to 0.5 for up only',

@@ -247,6 +247,23 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   INSIDE ITS LUNGS: vessels round the air sacs swell with every beat and BURST; the field gallops by, X-ray windows light up red in
   most (MOST, EVEN HIM); "So now he lets the horse do the running." - he hops onto the saddle and rides off waving = frame 0.
   Running / the horse are new (legs 6 uploads after the speed ladder), lungs 3 after the fly-high's breath.
+- [x] U32. (made 2026-11-30, second session, the user: "next idea": regrow/renders/regrow-1080x1920.mp4 - upload about 20 h after the
+  racehorse) What if you could regrow like these animals? The fifth LADDER (speed 28K - now #1; flea 8.9K, lifespan 6.6K, fly-high 1.8K)
+  on the channel's best theme (axolotl 27K, starfish 27K, lizard 15K). WISH: regrow anything - a whole leg, a whole body. Rungs: AXOLOTL:
+  a lost leg grows back, bones and all (GONE 16 %) -> blue STARFISH (Linckia): one arm grows a whole new body, the "comet" (GONE 95 %) ->
+  FLATWORM: a whole worm from a crumb a 279th of it (Morgan 1898; GONE 99.6 %). BACKFIRE: a crumb can't eat, so it builds the new worm
+  out of itself and the worm comes out crumb-sized ("missing tissues cannot be regrown at their original scale", Reddien 2018, Cell) -
+  on you, about 27 cm: as tall as a cat. Notebook world: a giant pencil eraser rubs parts of him out (SVG masks). Frame 0: his leg just
+  rubbed out, a new pink leg shoots out beside the smug axolotl in its fishbowl; 4.62 the eraser sweeps all of him but one arm and a
+  whole new him grows out of the lying arm; 10.22 rubbed down to a crumb (1/279), a lens on it; macro: NO MOUTH, CAN'T EAT (a donut),
+  he grows back CRUMB-SIZED; the reveal: tiny him and the cat the same height at a 27 CM ruler (AS TALL AS A CAT), the cat bats him into
+  the ruler (laugh); "So he's back to the axolotl." - full size, the eraser comes down for his leg = frame 0. Regrowth 3 uploads after
+  the axolotl; compare with the other ladders and with the regrowth singles.
+- Screened 2026-11-30, second session (regrow day): the regrowth ladder (made, U32 - the top rung's backfire turned out clean: a crumb
+  can't eat, so the regrown worm is crumb-sized; on you, cat height); breath-hold ladder (the painted-turtle top rung repeats the
+  squeeze's flop); dive ladder (the fly-high's mirror, 1.8K); electric eel, chameleon colour, eagle eyes, porcupine, cockroach (reasons as
+  on the racehorse day). NEXT: screen 5-8 new single-power wishes with a body backfire by ~3 s - two of the last five uploads are ladders
+  (fly-high, regrow), and the last three are a trap (spider), speed (racehorse) and regrowth.
 - Screened 2026-11-30 (racehorse day): racehorse speed (made, U31); regrowth ladder (lizard tail -> axolotl leg -> starfish body ->
   flatworm from a crumb: the channel's best theme - starfish 27K, axolotl 27K in a day, lizard 15K - but regrowth only 2 uploads after
   the axolotl: MAKE IT NEXT, with a body backfire for the top rung - e.g. a starved flatworm shrinks by digesting its own body); breath-hold

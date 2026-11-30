@@ -99,6 +99,7 @@ voice, beds -26 to -33 dB). All were checked on spectrograms (each is the sound 
 | `correct.wav` | game-show "right" chime | 1.52 | 0.01 | 0.17 | 0 | -10 |
 | `wrong.wav` | game-show buzzer, then a falling wah | 2.29 | 0.01 | 0.82 | 0 | -10 |
 | `page_flip.wav` | a notebook page flips (a scene change in the notebook style) | 0.97 | 0.39 | 0.53 | 0.4, 0.5, 0.61 | -15 |
+| `erase.wav` | a rubber eraser scrubbing paper, five strokes (synthesized, 2026-11-30, videos/regrow/scripts/sfx_regrow.py) | 0.89 | 0.01 | 0.26 | 0, 0.18, 0.36, 0.73 | -13 |
 
 ### Weather and impacts
 

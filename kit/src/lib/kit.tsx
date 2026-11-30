@@ -652,6 +652,10 @@ const cueDb = (c: Cue, tt: number) => {
  *  tree, onset at 0) zip.wav (0.32 s quick rising zip, peak 0.17 s in) - synthesized in code for videos/speed (videos/speed/scripts/sfx_speed.py)
  *  quack.wav (0.47 s cartoon duck "quack-quack", loud from ~5 ms) goose.wav (0.44 s goose "ha-ronk") - synthesized in code for videos/flyhigh
  *  (videos/flyhigh/scripts/sfx_fly.py)
+ *  hoof.wav (0.2 s one hoof landing on a dirt track: a heavy thump + a woody knock + dirt, onset at 0; one per landing, about -32 dB under a
+ *  voice) heart_up.wav (a heart speeding up from 30 to 240 beats a minute, made for one video's timing - re-run the script for new beat
+ *  times) - synthesized in code for videos/racehorse (videos/racehorse/scripts/sfx_race.py); cough.wav (0.39 s one sharp dry cough,
+ *  ElevenLabs sfx) 2026-11-30
  *  2026-11-24, the last Higgsfield credits: 46 more sounds - animal voices (lion_roar bear_roar gorilla monkey dog_bark cat_hiss
  *  cat_purr frog_croak eagle_cry crocodile whale_song sea_lion dolphin wolf_howl rattlesnake bee_buzz mosquito horse_neigh
  *  seagulls cow_moo chicken owl_hoot), crowds (crowd_ooh crowd_aww crowd_gasp crowd_cheer kids_laugh sneeze yawn), stings

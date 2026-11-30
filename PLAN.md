@@ -236,6 +236,25 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   yank SPROINGs back (STICKY), he drops out; comedy hit: hero wrist pose, PFFT, then FWIP - the silk comes out of his rear and he dangles
   upside down beside the spider (REAR END, SAME, laugh); "So now he butters himself before every swing." -> swings off = frame 0.
   Webs, the spider and skin are new; compare with the hits and the other "trap" catch (owl).
+- [x] U31. (made 2026-11-30, the user: "next idea": racehorse/renders/racehorse-1080x1920.mp4 - upload about 20 h after the
+  spider) What if you could run like a racehorse? WISH: super speed - the speed ladder became the #1 Short (28K on 11-30), so a second
+  helping of the wish as a single power with a new catch. BACKFIRE: your lungs would bleed - a racehorse's heart jumps from about 30
+  beats a minute to 240 (Royal Veterinary College) and pushes blood through its lungs so hard that the tiny vessels burst
+  (exercise-induced pulmonary hemorrhage: "the majority" of racehorses, ACVIM consensus 2015; 45-75 % by post-race scope, over 90 % by
+  lung wash). Frame 0: he gallops on chestnut horse legs neck and neck with a smug racehorse (no. 7); 1.54 close-up: cough (HACK), his
+  chest turns to an X-ray, red spots pop open in his lungs (BLEED 2.27). RACEHORSE 0 -> 70 km/h; comedy hit: the PHOTO FINISH - his
+  body crosses first, the horse wins BY A NOSE (its long face tips over his head); ITS HEART 30 -> 240 (x8) in an X-ray window;
+  INSIDE ITS LUNGS: vessels round the air sacs swell with every beat and BURST; the field gallops by, X-ray windows light up red in
+  most (MOST, EVEN HIM); "So now he lets the horse do the running." - he hops onto the saddle and rides off waving = frame 0.
+  Running / the horse are new (legs 6 uploads after the speed ladder), lungs 3 after the fly-high's breath.
+- Screened 2026-11-30 (racehorse day): racehorse speed (made, U31); regrowth ladder (lizard tail -> axolotl leg -> starfish body ->
+  flatworm from a crumb: the channel's best theme - starfish 27K, axolotl 27K in a day, lizard 15K - but regrowth only 2 uploads after
+  the axolotl: MAKE IT NEXT, with a body backfire for the top rung - e.g. a starved flatworm shrinks by digesting its own body); breath-hold
+  ladder (hippo -> sperm whale -> Cuvier's beaked whale 3 h 42 min, Quick et al. 2020 -> a painted turtle months under the ice, which
+  dissolves minerals from its own shell to soak up the acid, Jackson 2002 - breath exactly 3 after the fly-high, and "bones dissolve"
+  repeats the squeeze's flop); dive ladder (penguin 564 m -> beaked whale 2,992 m: the fly-high ladder's mirror, 1.8K); electric eel
+  (no study shows eels shock themselves - Catania: an open question); chameleon invisibility (mood colours: social); eagle eyes (the
+  owl's catch again); porcupine (armour wish, falls 4 back, the gibbon's fracture number); cockroach (a week without its head: grim).
 - Screened 2026-11-29, second session (spider day): spider webs (made, U30); breath-hold ladder (still no clean top-rung backfire, and breath
   was the fly-high's backfire 2 uploads back - make it once breath is 4 back); strength ladder (only insects have reliable numbers; the
   top rung repeats the dung beetle's spine); "loudest animal" ladder (lion 114 dB -> bat 140 dB, bats switch their ears off with every

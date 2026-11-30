@@ -22,7 +22,7 @@ Niche: **animal powers** - what if YOU had an animal's part or ability (the user
   stretch right after the answer lands (about 55-80 % through), never in the first 3 s, finished before the loop push;
   top band by default (y 250), moved with `y` if something important is there. Not in thumbnails.
 - Reuse first: library poses (37: run, jump, fall, sit, knockout, swim, fly, lift, push, eat, choke, ouch, dizzy, cry...
-  - `kit/README.md`), code-drawn props from `kit.tsx`, shared sounds (122, incl. 22 animal voices + a synthesized quack and goose honk and crowd / comedy
+  - `kit/README.md`), code-drawn props from `kit.tsx`, shared sounds (125, incl. 22 animal voices + a synthesized quack and goose honk, hoofbeats, a cough and crowd / comedy
   stings - `kit/audio/README.md`). Higgsfield was cancelled on 2026-11-24 (the user), so there are no new AI pictures:
   a library pose or code. New sounds: synthesize them in code (`videos/*/scripts/sfx_*.py`) or the ElevenLabs
   connector's sfx (50 credits), then add them to `kit/` with `kit/audio/prep_sfx.py`. Music: the 6 beds in
@@ -197,6 +197,14 @@ Niche: **animal powers** - what if YOU had an animal's part or ability (the user
 | What if you had an owl's eyes? (videos/owl, 22.3 s) | 15K (user, 2026-11-15) | ? | ? | The owl formula (Growth) worked: a body-part swap visible on the guy's face from frame 0, the animal doing the power with ease next to him while he fails at it, two X-rays (the animal's secret part + YOUR part breaking), two live counters (270 dial, NECK BONES 14 vs 7), a mid-video comedy hit made by the power itself (head whip -> dizzy), a dumb-but-funny solution that loops. Ask for swipe % + avg % viewed to confirm. |
 | What if you had a shark's teeth? (videos/shark, 18.5 s) | doing well (user, 2026-11-19) | ? | ? | First Short after the either/or voice ending was dropped, and a top wish (a killer bite + teeth that grow back) that backfires on your own body. Frame 0 = him chomping an apple beside a huge smug shark; the teeth RIP out in close-up at 2.6 s. Ask for the numbers. |
 | What if you had a turtle's shell? (videos/turtle, 20.1 s, first word-by-word captions) | 1.1K public (the user, 2026-11-19: "not doing the best") | ? | ? | Stalled like octopus (1.2K) while shark climbed to 5.4K. The captions test can't be read from one stalled video (premise and captions are tangled); likely the premise: armour is something that happens TO you, while every hit is a power you DO (see in the dark, bite, fly, breathe underwater, climb), and the catch (no deep breath) can't be seen from outside. Keep captions for 2 more videos before judging; ask for swipe % + avg % viewed. |
+- LIVE COUNTS 2026-11-30 (160 subscribers, median of the latest 54: 3.1K): speed 28K (now #1); axolotl 27K (198 the evening before -
+  the one real viewer request climbed fastest of all); starfish 27K; fly's eyes 24K; owl 23K; shark 19K; lizard 15K; butterfly and camel
+  10K; bat wings 9.3K; flea jump 8.9K; beaver 8.1K; polar bear 7.9K; squeeze 6.7K; lifespan 6.6K; cat's eyes 6.2K; dung beetle 5.2K; shark
+  gills 4.2K; piranha, rabbit and turtle 4.1K; gibbon 2.9K; crab 2.5K; blue whale 2.0K; fly-high 1.8K (the weakest ladder); tardigrade 1.4K;
+  cat landing 1.3K; spider not up yet. Regrowth is now the strongest theme (starfish 27K, axolotl 27K, lizard 15K) and speed the top wish.
+  Comments: the sign-in check again on all 8 recent Shorts (not bypassed). Made next: videos/racehorse (super speed -> your lungs bleed:
+  most racehorses bleed into their lungs when they race; shark formula, no captions, title "What if you could run like a racehorse?");
+  a regrowth ladder is queued for the upload after it (PLAN.md).
 - LIVE COUNTS 2026-11-29, second check (146 subscribers, median of the latest 54: 2.75K): starfish 26K; fly's eyes 24K; speed 23K (17K
   the same morning - now tied with the owl at #3); owl 23K; shark 19K; lizard 15K; butterfly and camel 10K; bat wings 9.3K; flea jump 8.8K;
   beaver 8.1K; polar bear 7.9K; squeeze 6.7K; lifespan 6.5K; cat's eyes 6.0K; dung beetle 5.2K; shark gills 4.2K; rabbit and turtle 4.1K;

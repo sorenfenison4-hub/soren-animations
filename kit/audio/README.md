@@ -74,6 +74,7 @@ voice, beds -26 to -33 dB). All were checked on spectrograms (each is the sound 
 | `kids_laugh.wav` | kids laughing | 3.82 | 0.15 | 1.16 | 0.3 | -15 |
 | `sneeze.wav` | ah... ah... CHOO | 2.38 | 0.01 | 0.07 | 0.01, 0.38, 1.51, 2.04 | -12 |
 | `yawn.wav` | a long yawn | 3.24 | 0.06 | 0.31 | 0.07, 2.39 | -8 |
+| `cough.wav` | one sharp dry cough (ElevenLabs sfx, 2026-11-30, videos/racehorse) | 0.39 | 0.02 | 0.05 | 0.02 | -11 |
 
 ### Comedy stings
 

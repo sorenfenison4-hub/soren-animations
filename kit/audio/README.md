@@ -101,6 +101,14 @@ voice, beds -26 to -33 dB). All were checked on spectrograms (each is the sound 
 | `page_flip.wav` | a notebook page flips (a scene change in the notebook style) | 0.97 | 0.39 | 0.53 | 0.4, 0.5, 0.61 | -15 |
 | `erase.wav` | a rubber eraser scrubbing paper, five strokes (synthesized, 2026-11-30, videos/regrow/scripts/sfx_regrow.py) | 0.89 | 0.01 | 0.26 | 0, 0.18, 0.36, 0.73 | -13 |
 
+### Teeth and tools
+
+| File | What it is | Length | Onset | Peak | Hits | Level |
+|---|---|---|---|---|---|---|
+| `grind.wav` | teeth grinding down on sandpaper-rough shark skin: four gritty rasping strokes, loud from 0 (synthesized, 2026-12-01, videos/orca/scripts/sfx_orca.py) | 1.19 | 0.00 | 0.11 | 0, 0.3, 0.57, 0.87 | -13 |
+| `sand.wav` | one sandpaper stroke on wood (one cue per stroke; synthesized, 2026-12-01, videos/orca) | 0.32 | 0.00 | 0.13 | 0 | -15 |
+| `chatter.wav` | wind-up chattering teeth: plastic clacks ~16 a second over a faint gear whirr (synthesized, 2026-12-01, videos/orca) | 0.70 | 0.00 | 0.00 | 0, 0.49, 0.55 | -13 |
+
 ### Weather and impacts
 
 | File | What it is | Length | Onset | Peak | Hits | Level |

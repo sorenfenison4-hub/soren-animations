@@ -656,6 +656,8 @@ const cueDb = (c: Cue, tt: number) => {
  *  voice) heart_up.wav (a heart speeding up from 30 to 240 beats a minute, made for one video's timing - re-run the script for new beat
  *  times) - synthesized in code for videos/racehorse (videos/racehorse/scripts/sfx_race.py); cough.wav (0.39 s one sharp dry cough,
  *  ElevenLabs sfx) 2026-11-30
+ *  grind.wav (1.2 s teeth grinding on sandpaper-rough skin: four rasping strokes, loud from 0) sand.wav (0.32 s one sandpaper stroke on wood,
+ *  one cue per stroke) chatter.wav (0.7 s wind-up chattering teeth) - synthesized in code for videos/orca (videos/orca/scripts/sfx_orca.py)
  *  2026-11-24, the last Higgsfield credits: 46 more sounds - animal voices (lion_roar bear_roar gorilla monkey dog_bark cat_hiss
  *  cat_purr frog_croak eagle_cry crocodile whale_song sea_lion dolphin wolf_howl rattlesnake bee_buzz mosquito horse_neigh
  *  seagulls cow_moo chicken owl_hoot), crowds (crowd_ooh crowd_aww crowd_gasp crowd_cheer kids_laugh sneeze yawn), stings

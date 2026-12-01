@@ -267,6 +267,26 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   porcupine's branch SNAPs, it lands on its own quills (EVEN IT, laugh); ZOOM: ONE QUILL (BARBS, PUSH IN x½); pliers on a quill in his
   arm (PULL OUT x4, POP); "So now he never sits down." - at the bench, then the dog sneaks back = frame 0. Armour (turtle) and falls
   (cat landing, 7 back) are far back; compare with the turtle.
+- [x] U34. (made 2026-12-01, the user: "next idea": orca/renders/orca-1080x1920.mp4 - upload about 20 h after the porcupine) What if
+  you had a killer whale's teeth? WISH: a killer bite - the animal great white sharks run from (bites: shark 19K, beaver 8.1K, piranha
+  4.3K). BACKFIRE: shark skin is covered in tiny teeth (dermal denticles, built like teeth; shark skin was once used as sandpaper), so
+  shark-eating orcas wear their teeth flat, many right down to the gums with the pulp showing (Ford et al. 2011, Aquatic Biology: offshore
+  killer whales, at least 16 Pacific sleeper sharks eaten in 2 encounters, far more tooth wear than other orcas), and orcas only get one
+  set of teeth. Frame 0: underwater, he holds a great white by the tail and bites the tip (CHOMP) beside a smug orca; 0.95 RIP, the shark
+  darts off with a bite out of its tail; 2.62 close-up: he chews, his pointy teeth grind down (GRIND 3.3, grimace, sweat), 4.32 TO THE
+  GUMS (stumps, pulp dots, tears). SHARKS EATEN 0 -> 16, IN 2 HUNTS (the orca chomps through two schools of little sharks); ZOOM: SHARK
+  SKIN (the denticles turn gold: TINY TEETH); comedy hit: he sands a sunken plank with the shark (SANDPAPER, the plank comes out shiny,
+  the shark dizzy, laugh); the orca laughs at him - its own teeth are worn flat (oops); X-RAY: ORCA TEETH (YOUNG vs SHARK EATER, FLAT);
+  both glum with stumps: 1 SET, FOR LIFE; "So now he keeps a spare set." - wind-up chattering teeth hop out of a giant clam, CLICK, he
+  grins, the great white swims back, sees the grin and turns tail, he lunges at it = frame 0. Teeth 10 uploads after the piranha; the
+  orca is new; compare with the shark, the piranha and the beaver.
+- Screened 2026-12-01 (orca day): killer whale's teeth (made, U34); cat's claws (Wolverine claws -> if you stop scratching they curl into
+  your fingertips: the beaver's catch again; stuck up a tree doesn't hurt); hairy frog claws (sharp bones stab out through your own skin,
+  Blackburn et al. 2008 - fails ICON again); bee sting (barbs right after the porcupine's, a weak wish, well known); elephant teeth (six
+  sets, then you starve: weak wish); crocodile bite (the weak jaw-opening muscles don't hurt you, and it's well known); husky stamina
+  (about half of racing sled dogs get stomach ulcers: weak picture, grim); reindeer eyes (the winter-blue eyes' pressure is only a
+  proposal, and blurrier is the cat's catch). NEXT: after this upload the regrowth ladder is 3 uploads back - the axolotl is #1 (32K), so
+  a regrowth single (a new animal and a new catch) is the best bet for the next upload; otherwise screen 5-8 new wishes.
 - Screened 2026-11-30, second session (regrow day): the regrowth ladder (made, U32 - the top rung's backfire turned out clean: a crumb
   can't eat, so the regrown worm is crumb-sized; on you, cat height); breath-hold ladder (the painted-turtle top rung repeats the
   squeeze's flop); dive ladder (the fly-high's mirror, 1.8K); electric eel, chameleon colour, eagle eyes, porcupine, cockroach (reasons as

@@ -27,6 +27,7 @@ GROUPS = [
     ('Comedy stings', ['sad_trombone', 'rimshot', 'tada', 'record_scratch', 'drumroll', 'slide_up', 'slide_down', 'dizzy_birds',
                        'splat', 'heartbeat_fast']),
     ('Counters, X-rays and the notebook', ['scanner', 'correct', 'wrong', 'page_flip', 'erase']),
+    ('Teeth and tools', ['grind', 'sand', 'chatter']),
     ('Weather and impacts', ['thunder', 'ice_crack', 'sizzle']),
 ]
 NOTE = {
@@ -42,6 +43,9 @@ NOTE = {
     'crowd_gasp': 'crowd gasp', 'crowd_cheer': 'cheering + clapping', 'kids_laugh': 'kids laughing',
     'sneeze': 'ah... ah... CHOO', 'yawn': 'a long yawn', 'cough': 'one sharp dry cough (ElevenLabs sfx, 2026-11-30, videos/racehorse)',
     'erase': 'a rubber eraser scrubbing paper, five strokes (synthesized, 2026-11-30, videos/regrow/scripts/sfx_regrow.py)',
+    'grind': 'teeth grinding down on sandpaper-rough shark skin: four gritty rasping strokes, loud from 0 (synthesized, 2026-12-01, videos/orca/scripts/sfx_orca.py)',
+    'sand': 'one sandpaper stroke on wood (one cue per stroke; synthesized, 2026-12-01, videos/orca)',
+    'chatter': 'wind-up chattering teeth: plastic clacks ~16 a second over a faint gear whirr (synthesized, 2026-12-01, videos/orca)',
     'sad_trombone': 'wah-wah notes (7 hits); cut one wah-wah-wah-wahhh with from/to',
     'rimshot': 'ba-dum ... tss (cymbal at the third hit)', 'tada': 'two brass chords', 'record_scratch': 'scratches, stop',
     'drumroll': 'snare roll into a crash (the crash = peak)', 'slide_up': 'rises until ~0.5 s, then falls back: to 0.5 for up only',

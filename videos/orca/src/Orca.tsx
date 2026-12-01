@@ -706,7 +706,7 @@ export const OrcaScene: React.FC<{t: number; uid?: string; camK?: {x: number; y:
       {thumb ? null : <Layer cam={cam} z={1000}>
         <Txt x={112} y={-325} s={sk.chomp} text="CHOMP" size={64} rot={-8} fill={GOLD} />
         <Txt x={150} y={-150} s={sk.rip} text="RIP" size={70} rot={8} fill="#FFFFFF" />
-        <Txt x={-150} y={-330} s={sk.easy} text="EASY" size={56} rot={-6} fill={GOLD} />
+        <Txt x={-136} y={-330} s={sk.easy} text="EASY" size={52} rot={-6} fill={GOLD} />
         <Txt x={0} y={-425} s={sk.grind} text="GRIND" size={42} rot={-6} fill={GOLD} />
         <Txt x={0} y={-425} s={sk.gums} text="TO THE GUMS" size={33} rot={-4} fill={RED} />
         

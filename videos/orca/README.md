@@ -71,3 +71,8 @@ his hand, CLICK 17.86, grin; the great white swims back, sees the grin and turns
 CTA 12.45-15.05; CommentAsk "What would you bite first?" from 16.59.
 `node scripts/check-loop.mjs Orca` = seamless loop (frame 0 vs 0.5 s: 22.3, moving). Mix: the effects-only `OrcaFx` render mixed with the
 voice in ffmpeg (voice 14.9 dB over the effects, median, while he speaks; the underwater bed at -31 dB), -21.8 LUFS.
+Render: `node scripts/render.mjs Orca work/orca-raw.mp4 1` (16 min on CPU); EASY nudged in from the left edge afterwards, so frames
+90-160 were re-rendered (`render.mjs Orca work/patch.mp4 1 90-160`) and spliced in (trim + concat, crf 16; the seams match the full
+render); sound = `OrcaFx` + the voice mixed in ffmpeg and muxed in. Final: 1080x1920, 60 fps, 19.13 s (1148 frames), -21.8 LUFS, true
+peak -6.4 dBFS. Pop scan: 68 flags, all on the cuts, the bite tearing off, the bubble / sticker / panel pops, the mood swaps, the spat
+chunk, the eaten little sharks, the sanding strokes and the loop push.

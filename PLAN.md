@@ -280,6 +280,32 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   both glum with stumps: 1 SET, FOR LIFE; "So now he keeps a spare set." - wind-up chattering teeth hop out of a giant clam, CLICK, he
   grins, the great white swims back, sees the grin and turns tail, he lunges at it = frame 0. Teeth 10 uploads after the piranha; the
   orca is new; compare with the shark, the piranha and the beaver.
+- [x] U35. (made 2026-12-01, second session, the user: "next idea": breath/renders/breath-1080x1920.mp4 - upload about 20 h after
+  the orca) What if you could hold your breath like these animals? The sixth LADDER (ladders: speed 29K, flea 8.9K, regrow 6.9K,
+  lifespan 6.6K, fly-high 2.4K - a median of 6.9K vs about 2.6K for the last ten single powers). WISH: hold your breath as long as you
+  like (the breathe-underwater wish; another channel's breath-hold ranking got 2.5M). Rungs: HIPPO 5 MIN (National Geographic; it walks
+  the riverbed, too heavy to float) -> SPERM WHALE 90 MIN (DOSITS) -> PAINTED TURTLE about 5 months under the ice with no air at all
+  (3-4 months, adults about 170 days at 3 °C - Jackson 2002, J Physiol; Odegard et al. 2018). BACKFIRE (the top rung that earlier screens
+  were missing): without oxygen acid builds up, and the turtle's own shell soaks it up (it releases carbonate and stores lactate) -
+  after about 165 days the shells were weaker and bent more easily (Odegard et al. 2018, J Exp Biol); you have no shell, so your bones
+  would do it (in people the skeleton buffers acid - Bushinsky): SOFT BONES. FEEL IT NOW: the first words are "Hold your breath".
+  Frame 0: underwater in a river, the hippo has just landed on the riverbed (THUD) and he bounces beside it, cheeks puffed, NO AIR 3:50;
+  5:00, the hippo floats up for air in its sleep and sinks back down on him (SQUASH); bubble wipe: he sinks beside a diving sperm whale,
+  pinching his nose, 90 MIN; bubble wipe: a frozen pond, he sits in the mud beside the painted turtle, a time-lapse above (snow, a
+  snowman), DAYS -> 5 MONTHS, 0 BREATHS; X-RAY: PAINTED TURTLE (ACID, SOAKS IT UP), he pokes the shell with a reed: SQUISH, SOFT; NO
+  SHELL (a dashed shell on his back, crossed out), his X-ray: SOFT BONES, noodle legs, he flops into the mud (laugh); bubble wipe back to
+  the hippo = frame 0 ("So he's back to the hippo."). Breath 4 uploads after the racehorse's lungs; hippo, sperm whale and painted turtle
+  new. Compare with the other ladders.
+- Screened 2026-12-01, second session (breath day): breath-hold ladder (made, U35); dolphin tail (swim like a mermaid -> a dolphin's
+  tail is its backbone, the legs are gone: never walk again - the bat wings' limb-swap catch again, the dolphin was a co-star before);
+  frog skin breathing (breathe underwater through your skin -> it must stay wet, in the sun you'd suffocate - the frog's famous trick is
+  its tongue; breathe-underwater as a single a third time); emperor penguin fasting (four months without food -> you burn almost half of
+  yourself: weak wish); monkey tail (a fifth hand -> no verified hurt; another channel's "What if we grow a tail?" got 8.7M - keep looking
+  for a catch); reindeer antlers (regrow bone fast -> minerals pulled out of your ribs: no wish); dolphin speed (above ~54 km/h bubbles
+  burst on the tail and hurt - a limit, and the pain is only in press coverage, not the paper); kangaroo legs (9 m hops -> you could
+  never walk, only hop: no hurt). NEXT: the last uploads are then the breath ladder (breath, bones), orca (teeth) and porcupine (quills,
+  skin) - a single power with a body backfire by ~3 s, not a ladder (3 uploads back from here), not teeth or breath; the monkey tail if a
+  verified catch turns up.
 - Screened 2026-12-01 (orca day): killer whale's teeth (made, U34); cat's claws (Wolverine claws -> if you stop scratching they curl into
   your fingertips: the beaver's catch again; stuck up a tree doesn't hurt); hairy frog claws (sharp bones stab out through your own skin,
   Blackburn et al. 2008 - fails ICON again); bee sting (barbs right after the porcupine's, a weak wish, well known); elephant teeth (six

@@ -176,6 +176,17 @@ Reusable pieces from the elevator Short, so each new video only needs a script, 
   `Flatworm` (planarian) in a petri dish, a lumpy `CrumbG` with eyes, a donut, a 30 cm ruler, a macro set for a tiny him (big
   baseboard, floorboards, a giant stool leg), a magnifier `Lens` on a speck, and the sitting cat from videos/cateyes. Sound added:
   erase (synthesized, `videos/regrow/scripts/sfx_regrow.py`).
+- Holding your breath + a breath-hold ladder (videos/breath): breath moods on the code-drawn guy (`hold` = puffed cheeks + pursed lips +
+  blush, `sleep`, `shock`, `proud`), rubbery limbs that wobble like noodles (`legW` / `armW`, drawn with `wavyD`: any quadratic limb
+  sampled with a sine wobble that is zero at both ends), `XGuy` (his X-ray: navy body, bones that turn red-orange with `acid` and go wavy
+  with `soft`) swapped in and out with a scan line (two clipPaths), a dashed "missing shell" on his back crossed out with a red X;
+  co-stars: a front-view `Hippo` (eye bumps, nostrils shut on top of a huge muzzle, bounce `tuck`, landing squash, smug / sleep / happy /
+  shock), a side-view `SpermWhale` (block head, narrow toothed jaw, wrinkles, blowhole, beating flukes) with sonar `Clicks`, a side-view
+  `PaintedTurtle` (carapace sampled so it can wobble `soft` and dent where it is poked, red-barred rim, yellow / red stripes) and its
+  `TurtleXRay` (shell bone with fused ribs and the spine inside, dots that migrate into the shell); sets: a river (riverbed, weed, fish,
+  mud puffs on landings), the deep sea (darkening, far fish, marine snow streaming up), a frozen pond (winter sky, bare trees, an ice
+  sheet whose snow piles up in a time-lapse, a self-building `Snowman`, mud with dead leaves); `Wipe` = a rising curtain of bubbles that
+  hides a change of place; a NO AIR counter whose units grow (m:ss -> MIN -> DAYS -> MONTHS with month names) over ranked rungs.
 - `scripts/` - run from the video folder: `node scripts/stills.mjs --bundle 0 2.5 ...` (stills at 0.5x; `BUNDLE=work/bundle2` bundles separately so stills can run while a render uses work/bundle),
   `python3 scripts/sheet.py sheet.png 5 324 <same times>` (contact sheet), `node scripts/render.mjs <CompId> renders/x.mp4`
   (CPU render, crf 16; `[scale] [from-to]` renders a frame range to patch in; an `.aac` out renders only the sound), `python3 scripts/popscan.py renders/x.mp4` (pop scan), `python3 scripts/pauses.py vo.mp3` (pauses).

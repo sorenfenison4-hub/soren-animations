@@ -678,7 +678,7 @@ export const BreathScene: React.FC<{t: number; uid?: string; camK?: {x: number; 
   // stickers
   const sk = {
     five: popIn(t, T.minutes, 0.24) * inS(t, T.minutes, 2.78),
-    zzz: t > 2.8 && t < W1 ? 1 : 0,
+    zzz: t > 2.8 && t < LAND_ON ? 1 : 0,
     squash: popIn(t, LAND_ON + 0.04, 0.22) * inS(t, LAND_ON, W1),
     ninety: popIn(t, T.half, 0.24) * inS(t, T.half, W2),
     months: popIn(t, T.months, 0.26) * inS(t, T.months, T.without - 0.1),

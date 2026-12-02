@@ -92,3 +92,7 @@ CTA 13.95-16.55; CommentAsk "Where would you dive first?" from 17.55.
 the comment bubble's pop-out, the bubble wipes, the two cuts, the sticker / panel pops, the counter bumps, the flop and the loop push.
 Mix: the effects-only `BreathFx` render mixed with the voice in ffmpeg (voice 19.5 dB over the effects, median, while he speaks;
 effects that sat on words - the squash, the poke, the noodle boings, the wipe bubbles - lowered or moved into pauses).
+Render: `node scripts/render.mjs Breath work/breath-raw.mp4 1` (12.6 min on CPU); the sleeping Zzz were then hidden once the hippo lands
+on him (they crossed SQUASH), so frames 180-215 were re-rendered (`render.mjs Breath work/patch.mp4 1 180-215`) and spliced in (trim +
+concat, crf 16; the seams match the full render to encoding noise); sound = `BreathFx` + the voice mixed in ffmpeg (`work/mix0.wav`)
+and muxed in. Final: 1080x1920, 60 fps, 19.97 s (1198 frames), -21.5 LUFS, true peak -5.0 dBFS.

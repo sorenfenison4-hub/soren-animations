@@ -13,8 +13,9 @@ Reusable pieces from the elevator Short, so each new video only needs a script, 
   always-on `AskBanner` is retired.
 - `scripts/tighten.py` - shortens pauses and speeds a voice take up 1.06x, remaps word times.
 - `CallToAction` + `ctaCues` (in kit.tsx) - the like / subscribe / comment doodle every video has once (see Template.tsx).
-- `LoopOut` (in kit.tsx) - every video ends by sliding back to its opening shot, so the last frame equals frame 0 and
-  the Short loops seamlessly. `node scripts/check-loop.mjs <CompositionId>` checks it.
+- `LoopOut` (in kit.tsx) - every video loops. Since 2026-12-02 (`mode='cut'`, the default) there is no slide: the scene's
+  last shot returns to the opening picture while the last line is spoken, and the last frame equals frame 0, so the viewer
+  never sees an ending (`mode='push'` = the old slide, old videos only). `node scripts/check-loop.mjs <CompositionId>` checks it.
 - `src/Template.tsx` - an 8-second example that uses all of it. Copy it for each new video.
 - `public/library/char/` - 37 poses of the guy (Higgsfield GPT Image 2.5, trimmed; measured in `src/lib/library.json`, so
   `<Guy pose="run" .../>` just works; `flip` mirrors any of them). The first 16: front_calm, front_worried, front_wave,

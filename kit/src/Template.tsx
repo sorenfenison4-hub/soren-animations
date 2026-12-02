@@ -2,6 +2,8 @@
 // a rock falls next to the guy, he gets scared, the rock opens its eyes, looks smug, and they both laugh.
 // Replace T, the camera keys, the scene and the cues; drop the voice in public/<short>/vo/take1.mp3.
 // Every video ends with LoopOut: the last frame is the opening frame again, so the Short loops seamlessly.
+// NEW VIDEOS (2026-12-02): mode 'cut' (the default) - no push; the scene's last shot must return to the opening picture
+// while the last line is spoken, no loop whoosh, DURATION = last word + ~0.25 s. This template still shows the old push.
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {FPS, Layer, camAt, Sky, Ground, Guy, swap, ContactShadow, Ball, ObjectFace, FACE0, Face, Puffs, Star, Badge,
@@ -85,7 +87,7 @@ export const Template: React.FC = () => {
   ];
   return (
     <AbsoluteFill style={{background: '#B7E0FF', overflow: 'hidden'}}>
-      <LoopOut t={t} total={DURATION} start={<TemplateScene t={0} />}>
+      <LoopOut t={t} total={DURATION} start={<TemplateScene t={0} />} mode="push">
         <TemplateScene t={t} />
       </LoopOut>
       {/* every video: "comment your question" sticker for the whole video, outside LoopOut so it never moves */}

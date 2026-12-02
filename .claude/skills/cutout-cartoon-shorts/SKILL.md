@@ -322,15 +322,17 @@ Per video:
 4. Sounds: the shared sfx first (126, with onsets and hit times in `kit/audio/README.md`); a sound synthesized in code
    or a new ElevenLabs sfx (50 credits) only for one the library does not have, then add it with `kit/audio/prep_sfx.py`.
 5. Contact sheet + pop scan, then render 1080x1920 (about 5 min on CPU; 4K on CPU takes hours - only on a GPU).
-6. Loop ending (every video): render the scene as a function of time, then wrap it in
-   `<LoopOut t={t} total={DURATION} start={<Scene t={0} />}>` (kit.tsx; see Template.tsx) and add a whoosh cue at
-   `DURATION - LOOP_DUR`. The last frame then equals frame 0. Check with `node scripts/check-loop.mjs <CompId>`
-   (copied with the kit): it must print "seamless loop".
+6. Loop ending (every video; changed 2026-12-02 by the user - no push / seam line any more): render the scene as a
+   function of time and write the last shot so it animates back INTO the opening picture (same camera, poses and
+   frame-0 stickers) while the last line is spoken over it; then wrap it in
+   `<LoopOut t={t} total={DURATION} start={<Scene t={0} />}>` (kit.tsx, default `mode='cut'`: only the last frame is
+   swapped for the t = 0 render). No loop whoosh; DURATION = last word + ~0.25 s. The viewer never sees an ending.
+   Check with `node scripts/check-loop.mjs <CompId>`: it must print "seamless loop" and "hidden cut".
 
 7. Like / subscribe / comment (every video): `<CallToAction t={t} at={T.cta} />` (kit.tsx) inside the scene function +
    `...ctaCues(T.cta)` in the cues. Three doodle stickers pop in along the top band and a cursor taps LIKE, SUBSCRIBE and
    COMMENT (2.6 s). Place it once, in a calm stretch right after the answer lands (about 55-80 % through), never in the
-   first 3 s, finished before the loop push; the voice-over never asks. The description ends with "Like and subscribe
+   first 3 s, finished before the last shot returns to the opening picture; the voice-over never asks. The description ends with "Like and subscribe
    for more weird questions, and leave yours in the comments." before the channel line.
 
 8. Hook (every video): `<HookTitle t={t} text="STRIPES STOP FLIES" hi="STRIPES" />` (kit.tsx) inside the scene

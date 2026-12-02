@@ -19,8 +19,8 @@ Niche: **animal powers** - what if YOU had an animal's part or ability (the user
 - Every video asks viewers to like, subscribe and comment - on screen only (`CallToAction`): put
   `<CallToAction t={t} at={T.cta} />` from `kit.tsx` inside the scene function and `...ctaCues(T.cta)` in the cues
   (three doodle stickers LIKE / SUBSCRIBE / COMMENT that a cursor taps, 2.6 s, quiet pops). Once per video, in a calm
-  stretch right after the answer lands (about 55-80 % through), never in the first 3 s, finished before the loop push;
-  top band by default (y 250), moved with `y` if something important is there. Not in thumbnails.
+  stretch right after the answer lands (about 55-80 % through), never in the first 3 s, finished before the
+  last shot returns to the opening picture; top band by default (y 250), moved with `y` if something important is there. Not in thumbnails.
 - Reuse first: library poses (37: run, jump, fall, sit, knockout, swim, fly, lift, push, eat, choke, ouch, dizzy, cry...
   - `kit/README.md`), code-drawn props from `kit.tsx`, shared sounds (126, incl. 22 animal voices + a synthesized quack and goose honk, hoofbeats, a cough and crowd / comedy
   stings - `kit/audio/README.md`). Higgsfield was cancelled on 2026-11-24 (the user), so there are no new AI pictures:
@@ -57,19 +57,23 @@ Niche: **animal powers** - what if YOU had an animal's part or ability (the user
   name) and like count. No either/or animal question at the end (see NO EITHER/OR ENDING).
 - No AskBanner any more (the user asked to remove it). Instead every video ends with `<CommentAsk t={t} at={...}
   until={...} text="..." />` from `kit.tsx` inside the scene function: a question about THIS video that people want to
-  answer ("Would you want them?", "Same for you?") - never a pick-two animal question; top band y 270, from the last line until ~0.4 s before the
-  loop push. Not in thumbnails.
+  answer ("Would you want them?", "Same for you?") - never a pick-two animal question; top band y 270, until the last shot returns to
+  the opening picture (gone before the frame-0 stickers come back). Not in thumbnails.
 - Script 15-25 s (40-60 words) - stories too: no more 30-70 s videos (completion drops; stalled Shorts usually lose
   people in the middle). Story = premise line, 2-3 quick beats, the answer, a twist line that loops back to frame 0.
   Plain spoken English, no hype words, no "!", no narrator phrases. Every fact verified against reliable sources; when a
   number only appears in press write-ups and not in the study, leave it out.
 - Pacing: if the take runs long, `python3 scripts/tighten.py <take.mp3> <tight.mp3> <words.json>` shortens pauses to
   0.26 s and speeds up 1.06x, and prints the remapped word times (zebra: 30.4 s -> 25.9 s).
-- Every video loops seamlessly: wrap the picture in `LoopOut` from `kit.tsx` (the final shot slides out and the
-  opening shot slides back in, so the last frame is exactly frame 0) and add a whoosh cue on the push. Make the
-  composition about 0.8 s longer than the voice so the push starts after the last word. Where it reads naturally,
-  write the last line so it leads back into the first. Before rendering, run `node scripts/check-loop.mjs <CompId>`
-  in the video folder; it must report "seamless loop".
+- LOOP WITHOUT AN ENDING (the user, 2026-12-02, "for this one and all future ones"; replaces the old slide-across push):
+  no line / push across the screen at the end, no loop whoosh. The story's last shot comes back to the frame-0 picture
+  (same camera, same poses, the hook / comment-bubble sticker back) and the last line of the voice is spoken over that
+  start picture, then it just loops - the viewer can't tell where it ended, so more people watch it again. Wrap the
+  picture in `LoopOut` from `kit.tsx` (default `mode='cut'`: only the very last frame is swapped for the t = 0 render, so
+  last frame = frame 0 exactly); the scene itself must animate into the opening picture. End the composition ~0.25 s after
+  the last word (no 0.8 s tail). Write the last line so it leads straight into the first ("So he's back to the hippo." ->
+  "Hold your breath like a hippo..."). Before rendering, run `node scripts/check-loop.mjs <CompId>` in the video folder;
+  it must report "seamless loop" AND "hidden cut" (the frame before the last already looks like frame 0).
 - Voice: ElevenLabs connector, "James - Natural. Conversational, Warm" (c1rY2UegY9FCAFayo2PO), eleven_v4, one take.
 - Output: 1080x1920 60 fps MP4 only (no 4K - there is no GPU). Offer a 1920x1080 version when asked.
 - Do not include sources or links in replies or video descriptions; still verify facts behind the scenes.

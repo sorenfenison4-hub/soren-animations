@@ -580,21 +580,27 @@ export const Boil: React.FC<{t: number; children: React.ReactNode}> = ({t, child
 };
 
 // ---------- seamless loop ending ----------
-/** Seconds the loop push takes. Make the composition about LOOP_DUR + 0.3 s longer than the voice. */
+/** Seconds the OLD loop push took (mode 'push', videos before 2026-12-02). */
 export const LOOP_DUR = 0.5;
 /**
- * Every video ends with this. In the last `dur` seconds the final shot slides out sideways while the opening shot
- * (the same scene rendered at t = 0, passed as `start`) slides in, like a comic-panel push with an ink seam.
- * On the very last frame `start` is exactly in place, so the last frame equals frame 0 and a looping player
- * (Shorts, Reels, TikTok) jumps between two identical frames. Hard edges only, never a fade.
- * Wrap the picture only (not the SoundLayer) and add a whoosh cue at `total - dur`.
+ * Every video ends with this.
+ * mode 'cut' (the default since 2026-12-02, the user: "finish the commentary on the start frame and just loop it, so the
+ * audience doesn't know when it's over"): NO push, NO seam line, no whoosh. The scene itself must end back on its
+ * opening picture - the last shot animates into the frame-0 set-up (same camera, same poses, the hook sticker back)
+ * while the last words are spoken, so the final frames already look like frame 0. Only the very last frame is swapped
+ * for `start` (the scene at t = 0, boil frame 0), so the last frame equals frame 0 exactly and the player's jump back
+ * is invisible. End the composition ~0.25 s after the last word (no tail). check-loop.mjs also compares the
+ * second-to-last frame with frame 0, so a scene that does not really return fails ("visible cut").
+ * mode 'push' (old videos): in the last `dur` seconds the final shot slides out while the opening shot slides in.
+ * Wrap the picture only (not the SoundLayer).
  */
-export const LoopOut: React.FC<{t: number; total: number; start: React.ReactNode; children: React.ReactNode; dur?: number; dir?: 1 | -1}> =
-  ({t, total, start: start0, children: children0, dur = LOOP_DUR, dir = 1}) => {
+export const LoopOut: React.FC<{t: number; total: number; start: React.ReactNode; children: React.ReactNode; dur?: number; dir?: 1 | -1; mode?: 'cut' | 'push'}> =
+  ({t, total, start: start0, children: children0, dur = LOOP_DUR, dir = 1, mode = 'cut'}) => {
     const {width} = useVideoConfig();
     const tLast = (Math.round(total * FPS) - 1) / FPS; // time of the last rendered frame
     // every video boils: the scene wobbles like hand-drawn lines; the opening shot always uses boil frame 0
     const children = <Boil t={t}>{children0}</Boil>, start = <Boil t={0}>{start0}</Boil>;
+    if (mode === 'cut') return <>{t >= tLast - 1e-6 ? start : children}</>;
     if (t < tLast - dur) return <>{children}</>;
     const u = eio(seg(t, tLast - dur, tLast));
     const startX = dir * width * (1 - u), endX = -dir * width * u;

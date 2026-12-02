@@ -296,6 +296,21 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   SHELL (a dashed shell on his back, crossed out), his X-ray: SOFT BONES, noodle legs, he flops into the mud (laugh); bubble wipe back to
   the hippo = frame 0 ("So he's back to the hippo."). Breath 4 uploads after the racehorse's lungs; hippo, sperm whale and painted turtle
   new. Compare with the other ladders.
+- [x] U36. (made 2026-12-02, the user: "next idea": spinymouse/renders/spinymouse-1080x1920.mp4 - upload about 20 h after the
+  breath ladder) What if you could heal like a spiny mouse? WISH: heal like Wolverine, no scars (regrowth = the channel's best theme,
+  4 uploads after the regrowth ladder). BACKFIRE: its skin is about 20 times weaker than a normal mouse's and tears off at the
+  lightest pull - that is how it escapes a cat (Seifert et al. 2012, Nature); healed with new spiny hair, no scar, in about a month.
+  Frame 0: the cat swipes his outstretched arm, the scratches zip shut (HEALED), a smug spiny mouse on his head; 4.6 s close-up: the
+  cat's claws hook in and his forearm skin comes off like a sleeve (RIIIP, SKIN: OFF); SKIN STRENGTH x1 vs x20 (20x WEAKER); the cat
+  grabs the spiny mouse, its back skin tears off in the paw, the bald mouse zooms off (laugh); DAY 0 -> 30 in the nest, NO SCAR; a high
+  five pulls his hand's skin off like a glove (laugh); "So he's back to petting the cat." over the opening picture = frame 0. The FIRST
+  video without the loop push (the user, 2026-12-02: finish the line on the start frame and just loop). ICON is the weak check
+  (the spiny mouse is not famous; a mouse and a cat are) - compare with the axolotl and the tardigrade.
+- Screened 2026-12-02 (spiny mouse day): spiny mouse healing (made, U36); electric eel (still no verified self-shock); kangaroo (no
+  hurt); eagle eyes (the owl's catch); gorilla / chimp strength (no reliable number); monkey tail (no verified catch); cheetah (no body
+  backfire); octopus ink (weak wish). NEXT: the last uploads are then spiny mouse (skin, healing), breath ladder (breath, bones) and
+  orca (teeth) - a ladder is allowed again (the breath ladder is 2 back after the next upload: wait one more), or a single power
+  with a new body part (eyes, legs, ears, nose are all 4+ back).
 - Screened 2026-12-01, second session (breath day): breath-hold ladder (made, U35); dolphin tail (swim like a mermaid -> a dolphin's
   tail is its backbone, the legs are gone: never walk again - the bat wings' limb-swap catch again, the dolphin was a co-star before);
   frog skin breathing (breathe underwater through your skin -> it must stay wet, in the sun you'd suffocate - the frog's famous trick is

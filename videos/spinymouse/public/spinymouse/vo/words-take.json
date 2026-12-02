@@ -1,0 +1,382 @@
+{
+"words": [
+{
+"text": "Heal",
+"type": "word",
+"start": 0,
+"end": 0.32
+},
+{
+"text": "like",
+"type": "word",
+"start": 0.4,
+"end": 0.56
+},
+{
+"text": "a",
+"type": "word",
+"start": 0.6,
+"end": 0.64
+},
+{
+"text": "spiny",
+"type": "word",
+"start": 0.8,
+"end": 1.2
+},
+{
+"text": "mouse,",
+"type": "word",
+"start": 1.28,
+"end": 1.92
+},
+{
+"text": "and",
+"type": "word",
+"start": 1.96,
+"end": 2
+},
+{
+"text": "a",
+"type": "word",
+"start": 2.08,
+"end": 2.12
+},
+{
+"text": "cat",
+"type": "word",
+"start": 2.16,
+"end": 2.4
+},
+{
+"text": "scratch",
+"type": "word",
+"start": 2.48,
+"end": 2.88
+},
+{
+"text": "would",
+"type": "word",
+"start": 3,
+"end": 3.12
+},
+{
+"text": "vanish",
+"type": "word",
+"start": 3.2,
+"end": 3.6
+},
+{
+"text": "without",
+"type": "word",
+"start": 3.76,
+"end": 3.92
+},
+{
+"text": "a",
+"type": "word",
+"start": 3.96,
+"end": 4
+},
+{
+"text": "scar.",
+"type": "word",
+"start": 4.08,
+"end": 4.56
+},
+{
+"text": "But",
+"type": "word",
+"start": 5.12,
+"end": 5.2
+},
+{
+"text": "one",
+"type": "word",
+"start": 5.44,
+"end": 5.6
+},
+{
+"text": "grab,",
+"type": "word",
+"start": 5.68,
+"end": 6.32
+},
+{
+"text": "and",
+"type": "word",
+"start": 6.36,
+"end": 6.4
+},
+{
+"text": "your",
+"type": "word",
+"start": 6.48,
+"end": 6.64
+},
+{
+"text": "skin",
+"type": "word",
+"start": 6.72,
+"end": 7.04
+},
+{
+"text": "rips",
+"type": "word",
+"start": 7.28,
+"end": 7.52
+},
+{
+"text": "right",
+"type": "word",
+"start": 7.6,
+"end": 7.76
+},
+{
+"text": "off.",
+"type": "word",
+"start": 7.84,
+"end": 8.48
+},
+{
+"text": "Its",
+"type": "word",
+"start": 8.8,
+"end": 8.96
+},
+{
+"text": "skin",
+"type": "word",
+"start": 9.04,
+"end": 9.28
+},
+{
+"text": "is",
+"type": "word",
+"start": 9.4,
+"end": 9.52
+},
+{
+"text": "twenty",
+"type": "word",
+"start": 9.72,
+"end": 9.92
+},
+{
+"text": "times",
+"type": "word",
+"start": 10,
+"end": 10.32
+},
+{
+"text": "weaker",
+"type": "word",
+"start": 10.4,
+"end": 10.72
+},
+{
+"text": "than",
+"type": "word",
+"start": 10.8,
+"end": 10.88
+},
+{
+"text": "a",
+"type": "word",
+"start": 10.92,
+"end": 10.96
+},
+{
+"text": "normal",
+"type": "word",
+"start": 11.04,
+"end": 11.36
+},
+{
+"text": "mouse's.",
+"type": "word",
+"start": 11.52,
+"end": 12.16
+},
+{
+"text": "A",
+"type": "word",
+"start": 12.4,
+"end": 12.48
+},
+{
+"text": "cat",
+"type": "word",
+"start": 12.56,
+"end": 12.72
+},
+{
+"text": "grabs",
+"type": "word",
+"start": 12.8,
+"end": 13.12
+},
+{
+"text": "it,",
+"type": "word",
+"start": 13.2,
+"end": 13.6
+},
+{
+"text": "the",
+"type": "word",
+"start": 13.64,
+"end": 13.68
+},
+{
+"text": "skin",
+"type": "word",
+"start": 13.76,
+"end": 14
+},
+{
+"text": "tears,",
+"type": "word",
+"start": 14.08,
+"end": 14.72
+},
+{
+"text": "the",
+"type": "word",
+"start": 14.76,
+"end": 14.8
+},
+{
+"text": "mouse",
+"type": "word",
+"start": 14.88,
+"end": 15.12
+},
+{
+"text": "runs.",
+"type": "word",
+"start": 15.28,
+"end": 15.96
+},
+{
+"text": "It",
+"type": "word",
+"start": 16.24,
+"end": 16.32
+},
+{
+"text": "grows",
+"type": "word",
+"start": 16.4,
+"end": 16.64
+},
+{
+"text": "back",
+"type": "word",
+"start": 16.76,
+"end": 16.88
+},
+{
+"text": "in",
+"type": "word",
+"start": 16.92,
+"end": 16.96
+},
+{
+"text": "a",
+"type": "word",
+"start": 17,
+"end": 17.04
+},
+{
+"text": "month.",
+"type": "word",
+"start": 17.12,
+"end": 17.72
+},
+{
+"text": "Yours",
+"type": "word",
+"start": 18,
+"end": 18.4
+},
+{
+"text": "would",
+"type": "word",
+"start": 18.48,
+"end": 18.72
+},
+{
+"text": "rip",
+"type": "word",
+"start": 18.8,
+"end": 18.96
+},
+{
+"text": "at",
+"type": "word",
+"start": 19.08,
+"end": 19.2
+},
+{
+"text": "every",
+"type": "word",
+"start": 19.28,
+"end": 19.6
+},
+{
+"text": "high",
+"type": "word",
+"start": 19.68,
+"end": 19.84
+},
+{
+"text": "five.",
+"type": "word",
+"start": 19.92,
+"end": 20.4
+},
+{
+"text": "So",
+"type": "word",
+"start": 21.28,
+"end": 21.6
+},
+{
+"text": "he's",
+"type": "word",
+"start": 21.92,
+"end": 22.24
+},
+{
+"text": "back",
+"type": "word",
+"start": 22.36,
+"end": 22.48
+},
+{
+"text": "to",
+"type": "word",
+"start": 22.56,
+"end": 22.64
+},
+{
+"text": "petting",
+"type": "word",
+"start": 22.72,
+"end": 22.88
+},
+{
+"text": "the",
+"type": "word",
+"start": 22.92,
+"end": 22.96
+},
+{
+"text": "cat.",
+"type": "word",
+"start": 23.04,
+"end": 23.68
+}
+]
+}

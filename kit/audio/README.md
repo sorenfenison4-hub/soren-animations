@@ -108,6 +108,7 @@ voice, beds -26 to -33 dB). All were checked on spectrograms (each is the sound 
 | `grind.wav` | teeth grinding down on sandpaper-rough shark skin: four gritty rasping strokes, loud from 0 (synthesized, 2026-12-01, videos/orca/scripts/sfx_orca.py) | 1.19 | 0.00 | 0.11 | 0, 0.3, 0.57, 0.87 | -13 |
 | `sand.wav` | one sandpaper stroke on wood (one cue per stroke; synthesized, 2026-12-01, videos/orca) | 0.32 | 0.00 | 0.13 | 0 | -15 |
 | `chatter.wav` | wind-up chattering teeth: plastic clacks ~16 a second over a faint gear whirr (synthesized, 2026-12-01, videos/orca) | 0.70 | 0.00 | 0.00 | 0, 0.49, 0.55 | -13 |
+| `alarm.wav` | old twin-bell wind-up alarm clock ringing, ~18 strikes a second (synthesized, 2026-12-03, videos/bear) | 1.30 | 0.00 | 0.11 | 0 | -13 |
 
 ### Weather and impacts
 

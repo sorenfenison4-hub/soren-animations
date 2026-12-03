@@ -66,7 +66,10 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   2.22 s BONK face first into the screen (ALMOST BLIND), YOU swat the fly on his head in slow motion -> SMACK on him (x4),
   ZOOM: FLY EYE (0 -> 3,400 PER EYE, the facets flip to a mosaic of his face = FLY VISION), eyes swell to 1 METER and tip
   him over, POOF, "So he only wears them for fly fights" = frame 0. Upload about 20 h after the beetle.
-- [ ] U3. What if you could hibernate like a bear? WISH: sleep through the whole winter. BACKFIRE: you'd wake up too weak
+- [x] U3. (made 2026-12-03, the user: "next idea": bear/renders/bear-1080x1920.mp4 - upload about 20 h after the spiny mouse;
+  verified number: black bears lose about 29 % of their strength in 110 days in the den, bed-rested people about 54 % in 90 days -
+  Lohuis et al. 2007; frame 0 both snoring in a cave NOV -> APR, alarm, noodle legs THUD at 3.3 s, BEAR 71 % vs YOU 46 % meters,
+  fridge-door BONK, he goes back to sleep = frame 0) What if you could hibernate like a bear? WISH: sleep through the whole winter. BACKFIRE: you'd wake up too weak
   to stand (bed-rest muscle and bone loss), while the bear walks out fine; bears also go months without peeing (verify
   both numbers in bed-rest and bear studies). FEEL IT NOW: your legs. ICON: bear in a cave. NUMBER: months asleep / % muscle lost.
 - [x] U4. (made 2026-11-21, the user: "next video idea": lizard/renders/lizard-1080x1920.mp4 - POP: he pulls his arm off at a
@@ -306,6 +309,10 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   five pulls his hand's skin off like a glove (laugh); "So he's back to petting the cat." over the opening picture = frame 0. The FIRST
   video without the loop push (the user, 2026-12-02: finish the line on the start frame and just loop). ICON is the weak check
   (the spiny mouse is not famous; a mouse and a cat are) - compare with the axolotl and the tardigrade.
+- Screened 2026-12-03 (bear day): bear hibernation (made, U3 - the passive-wish worry stays: compare it with the polar bear);
+  wood frog freezing (weak icon, chemistry catch); basilisk walking on water ("it doesn't work"); frigatebird no-sleep (the dolphin's
+  catch); swift 10 months airborne (the leg claim is a myth). NEXT: the last uploads are then bear (legs, muscles), spiny mouse (skin)
+  and breath ladder - a ladder is allowed again, or a single power with eyes / ears / nose.
 - Screened 2026-12-02 (spiny mouse day): spiny mouse healing (made, U36); electric eel (still no verified self-shock); kangaroo (no
   hurt); eagle eyes (the owl's catch); gorilla / chimp strength (no reliable number); monkey tail (no verified catch); cheetah (no body
   backfire); octopus ink (weak wish). NEXT: the last uploads are then spiny mouse (skin, healing), breath ladder (breath, bones) and

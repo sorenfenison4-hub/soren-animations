@@ -27,7 +27,7 @@ GROUPS = [
     ('Comedy stings', ['sad_trombone', 'rimshot', 'tada', 'record_scratch', 'drumroll', 'slide_up', 'slide_down', 'dizzy_birds',
                        'splat', 'heartbeat_fast']),
     ('Counters, X-rays and the notebook', ['scanner', 'correct', 'wrong', 'page_flip', 'erase']),
-    ('Teeth and tools', ['grind', 'sand', 'chatter']),
+    ('Teeth and tools', ['grind', 'sand', 'chatter', 'alarm']),
     ('Weather and impacts', ['thunder', 'ice_crack', 'sizzle']),
 ]
 NOTE = {
@@ -45,6 +45,7 @@ NOTE = {
     'erase': 'a rubber eraser scrubbing paper, five strokes (synthesized, 2026-11-30, videos/regrow/scripts/sfx_regrow.py)',
     'grind': 'teeth grinding down on sandpaper-rough shark skin: four gritty rasping strokes, loud from 0 (synthesized, 2026-12-01, videos/orca/scripts/sfx_orca.py)',
     'sand': 'one sandpaper stroke on wood (one cue per stroke; synthesized, 2026-12-01, videos/orca)',
+    'alarm': 'old twin-bell wind-up alarm clock ringing, ~18 strikes a second (synthesized, 2026-12-03, videos/bear)',
     'chatter': 'wind-up chattering teeth: plastic clacks ~16 a second over a faint gear whirr (synthesized, 2026-12-01, videos/orca)',
     'sad_trombone': 'wah-wah notes (7 hits); cut one wah-wah-wah-wahhh with from/to',
     'rimshot': 'ba-dum ... tss (cymbal at the third hit)', 'tada': 'two brass chords', 'record_scratch': 'scratches, stop',

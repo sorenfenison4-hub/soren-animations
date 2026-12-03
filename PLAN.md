@@ -309,6 +309,18 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   five pulls his hand's skin off like a glove (laugh); "So he's back to petting the cat." over the opening picture = frame 0. The FIRST
   video without the loop push (the user, 2026-12-02: finish the line on the start frame and just loop). ICON is the weak check
   (the spiny mouse is not famous; a mouse and a cat are) - compare with the axolotl and the tardigrade.
+- [x] U37. (made 2026-12-03, second session, the user: "next idea": seaslug/renders/seaslug-1080x1920.mp4 - upload about 20 h after the
+  bear) What if you could grow a new body like a sea slug? WISH: a brand-new body (regrowth, the channel's best theme). BACKFIRE: first you
+  pop your own head off - Elysia sea slugs shed almost the whole body, heart included, and the head regrows it: a heart in about a week,
+  the whole body in about three weeks (day 22); the old body never grows a head but keeps moving for days to months (Mitoh & Yusa 2021,
+  Current Biology). Frame 0: on a beach he flexes the shiny new body beside his headless old one, a smug sea slug in front; 3.12 close-up
+  POP, the head lands (HEAD: OFF); the slug's head lets go and crawls off; DAY 0 -> 7 NEW HEART -> 22 NEW BODY; the old body walks into a
+  rock (BONK), a beach ball on its neck rolls off (NO HEAD); "So now he has a spare." = frame 0. ICON is the weak check - compare with
+  the spiny mouse and the axolotl.
+- Screened 2026-12-03, second session (sea slug day): sea slug new body (made, U37); electric eel (self-shock still an open question);
+  godwit nonstop flight (the guts shrink before an 11-day flight, Piersma & Gill 1998 / 2021 - weak icon and wish); eagle eyes (owl's
+  catch); dog's nose, pistol shrimp snap, chameleon tongue (no verified hurt); fly-far ladder (the fly-high ladder was the weakest).
+  NEXT: the last uploads are then sea slug (head, regrowth), bear (legs) and spiny mouse (skin) - not regrowth next; a ladder is allowed.
 - Screened 2026-12-03 (bear day): bear hibernation (made, U3 - the passive-wish worry stays: compare it with the polar bear);
   wood frog freezing (weak icon, chemistry catch); basilisk walking on water ("it doesn't work"); frigatebird no-sleep (the dolphin's
   catch); swift 10 months airborne (the leg claim is a myth). NEXT: the last uploads are then bear (legs, muscles), spiny mouse (skin)

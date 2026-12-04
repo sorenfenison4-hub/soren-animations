@@ -32,4 +32,5 @@ BONK 2.56, 2 MOVES - 3.85 C REWIND, FOOL'S MATE - 5.45 D f2-f3 (YOUR MOVES 1) - 
 g2-g4 (2) - 10.45 G f2 / g3 glow (GAP), the red line to YOUR KING - 12.6 H the queen slides in, CHECKMATE, he faints backwards (THUD,
 dizzy, laugh) - 14.95 I FASTEST MATE, 2 MOVES - 16.75 J pieces fly back, he springs up and slams the f-pawn = frame 0.
 CTA 12.75; CommentAsk "Did you ever fall for it?" 15.45-16.67. `check-loop.mjs`: seamless loop, hook OK (27.0), hidden cut (7.5).
+Render: renders/foolsmate-1080x1920.mp4 (18.9 s, 60 fps, -21.1 LUFS); pop scan: only the planned cuts, moves and sticker pops.
 Thumbnails: his face slammed on the board beside the smug queen: "2 MOVES / YOU LOSE".

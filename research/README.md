@@ -21,3 +21,6 @@ Findings so far: `2026-11-19-findings.md` (raw numbers in `data/2026-11-19.json`
 `https://i.ytimg.com/vi/<id>/frame0.jpg` is the vertical first frame of a Short (what people see before they swipe);
 `maxres1/2/3.jpg` are frames at about 25/50/75 % (16:9 with the Short in the middle; frames.py crops it).
 Keep downloaded frames out of the repo (other creators' pictures).
+
+2026-12-04: after `pip install yt-dlp` (new version) channel_shorts.py returns every view count as 0 (the flat channel list no longer
+carries view_count) - read the counts in Studio or fix the script to fetch each Short; the comments hit the sign-in check on all 8.

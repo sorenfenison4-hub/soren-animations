@@ -317,6 +317,19 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   POP, the head lands (HEAD: OFF); the slug's head lets go and crawls off; DAY 0 -> 7 NEW HEART -> 22 NEW BODY; the old body walks into a
   rock (BONK), a beach ball on its neck rolls off (NO HEAD); "So now he has a spare." = frame 0. ICON is the weak check - compare with
   the spiny mouse and the axolotl.
+- [x] U38. (made 2026-12-04, the user: "next idea": trunk/renders/trunk-1080x1920.mp4 - upload about 20 h after the sea slug)
+  What if you had an elephant's trunk? WISH: breathe underwater through a built-in snorkel. BACKFIRE: with your chest about 2 m under
+  water the pressure on it is ~150 mmHg above the air in your lungs - the tiny vessels of the lining round the lungs would burst; an
+  elephant has no pleural gap, its lungs are joined to the chest wall (West 2001, Respiration Physiology). Frame 0: on a river bottom he
+  breathes through his trunk (FWOOP) beside a smug snorkelling elephant; 3.37 close-up chest X-ray bleeds (POP, BLEED), a coughed spout;
+  an elephant walks the bottom, its trunk tip pops up by a duck (QUACK, laugh); DEPTH 0 -> 2.0 M + SQUEEZE; X-ray YOUR CHEST (BURST) vs
+  ELEPHANT CHEST (GLUED, NO TEAR); "But he still follows the elephant in." = frame 0. The wish leans on "breathe underwater" - a trunk
+  is nearer weird anatomy than the top wishes: compare with the shark and the dolphin blowhole.
+- Screened 2026-12-04 (trunk day): elephant trunk (made, U38); goldfish without oxygen (it makes alcohol - not for this audience); wood
+  frog freezing (bear 2 back); bee stinger (well known, weak wish); eagle eyes (owl's catch); endurance ladder (husky -> godwit, guts
+  shrink - mixed rungs); narwhal tusk (sensing is debated); honey badger (documentary, not a study). NEXT: the last uploads are then trunk
+  (nose, breath), sea slug (head) and bear (legs) - regrowth is allowed again (axolotl 35K is still #1), or a ladder; snake shedding
+  (skin) once the spiny mouse is 4 back.
 - Screened 2026-12-03, second session (sea slug day): sea slug new body (made, U37); electric eel (self-shock still an open question);
   godwit nonstop flight (the guts shrink before an 11-day flight, Piersma & Gill 1998 / 2021 - weak icon and wish); eagle eyes (owl's
   catch); dog's nose, pistol shrimp snap, chameleon tongue (no verified hurt); fly-far ladder (the fly-high ladder was the weakest).

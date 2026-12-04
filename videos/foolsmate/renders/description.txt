@@ -1,0 +1,14 @@
+TITLE: What's the fastest checkmate in chess?
+
+What is the fastest checkmate in chess?
+
+It's called Fool's Mate. White pushes the pawn in front of the bishop one square, black moves its king's pawn, white pushes the pawn next to it two squares... and the black queen slides all the way down to h4. Checkmate in two moves.
+
+Those two pawn moves open the one diagonal that guards your king, and nothing can block the queen or take it. No checkmate in chess can happen faster than this.
+
+It almost never happens in real games, because it needs two bad moves in a row. To stay safe, don't push the pawns in front of your king early - move your centre pawns and pieces out first.
+
+Like and subscribe for more weird questions, and leave yours in the comments.
+Weird questions. Quick answers.
+
+#shorts #chess #foolsmate #chessopening

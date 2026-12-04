@@ -2,6 +2,8 @@
 
 Channel: **Soren Animations** - "Weird questions. Quick answers." Vertical cartoon Shorts with the white round-head guy.
 Niche: **animal powers** - what if YOU had an animal's part or ability (the user, 2026-11-16; see Growth).
+One-off outside the niche at the user's request (2026-12-04): videos/foolsmate (Fool's Mate, the fastest checkmate; the owl plays
+black) - compare its numbers with the animal powers before doing more topics like it.
 
 ## How every video is made
 - Use the `cutout-cartoon-shorts` skill (in `.claude/skills/`) and its section 12 daily workflow.

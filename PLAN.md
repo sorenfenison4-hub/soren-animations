@@ -12,6 +12,10 @@ From #7 on, the list is rewritten in the "what if" lane (your body / animals fir
 - [x] 5. Why has Roman concrete lasted 2,000 years? (history / engineering) - made: concrete/renders/concrete-1080x1920.mp4
 - [x] 6. Why do zebras have stripes? (animals) - made as a story: zebra/renders/zebra-1080x1920.mp4 ("What if you painted a cow like a zebra?")
 
+- [x] C1. (made 2026-12-04, the user: "next idea, make this one about a chess opening" - a one-off outside the animal-powers niche:
+  foolsmate/renders/foolsmate-1080x1920.mp4) What's the fastest checkmate in chess? Fool's Mate 1.f3 e5 2.g4 Qh4#, the owl plays black,
+  his face slams the board at 2.56 s. Upload about 20 h after the elephant trunk.
+
 ## UP NEXT (screened 2026-11-19 with the PREMISE SCREEN in CLAUDE.md, Growth) - do these first, in this order
 Each passed WISH -> BACKFIRE -> ICON -> FEEL IT NOW -> SHOW IT -> NUMBER on a quick check; still verify every fact
 against the primary study before scripting (core facts below were spot-checked on 2026-11-19, numbers marked "verify"

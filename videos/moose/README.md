@@ -2,7 +2,8 @@
 
 The user, 2026-12-05 (second session): "next idea". Animal-powers series, shark formula (single power, backfire on his body by ~3 s),
 no captions, loops without an ending (the last shot returns to the frame-0 picture under the last line).
-Cadence: the last uploads are bombardier (rear / skin), bear (legs) and trunk (nose). Head-top bone / ribs and the moose are new.
+Cadence: another session made the monkey tail the same day (PLAN U40), so the order is bombardier, monkey tail, moose (U41). Head-top
+bone / ribs and the moose are new within 3 uploads.
 
 ## Premise screen (CLAUDE.md, Growth) - written before the voice and the art
 1. WISH: grow bone faster than anything - a crown of antlers in weeks (the channel's best theme, regrowth: axolotl 36K, starfish 27K).

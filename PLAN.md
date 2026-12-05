@@ -336,6 +336,18 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   often throw swallowed beetles back up alive (Sugiura & Sato 2018). Frame 0 he blasts a toad beside the smug beetle; 3.52 SIZZLE
   close-up; 100 C thermometer; X-ray POPS A SECOND 0 -> 500, ARMOUR; ice-bucket NO ARMOUR; toad GULP / BLEH / ALIVE; "But he still tries
   one more shot." = frame 0. ICON is the weak check - compare with the spider (silk from the rear end) and the spiny mouse.
+- [x] U42. (made 2026-12-05, another session, the user: "next idea": sonar/renders/sonar-1080x1920.mp4 - upload about 20 h after the
+  moose) What if you could see in the dark like a bat? WISH: see in total darkness with sound (echolocation). BACKFIRE: bat calls
+  pass 140 dB at 10 cm from the mouth (Surlykke & Kalko 2008, PLoS ONE) - louder than a rock concert, right by your ears; bats tighten a
+  middle-ear muscle before every call (Henson 1965; Kick & Simmons 1984); people's ears are harmed from about 120 dB (CDC) - your own
+  shout would deafen you (an inference, voiced as "would"). Frame 0 he shouts with bat ears, sonar rings light the cave, a smug bat
+  screams beside him; 2.67 BANG close-up (EEEEEE, ears flop red, DEAF); the bat's echo catches a moth (CHOMP); meter TALK 60 -> CONCERT
+  115 -> BAT 140 + air guitar; X-RAY: BAT EAR (the muscle SHUTs); YOU 120 = DAMAGE; whisper "hi?" -> BONK into a stalactite -> "so he
+  shouts again" = frame 0. Ears are new within 3 uploads; compare with the owl / cat's eyes (see in the dark) and the old bat ears (2.6K).
+- Screened 2026-12-05, second session (sonar day): bat echolocation (made, U42); electric eel (still open how eels avoid shocking
+  themselves); cheetah (no body backfire); mantis shrimp punch (on hold, and "no armour" right after the bombardier); snake shedding
+  (weak wish); naked mole rat "never age" (no hurt). NEXT: the last uploads are then sonar (ears), moose (ribs, head) and tail (rear) -
+  a ladder or a single with eyes / hands / legs (not ears, head, ribs or rear).
 - [x] U41. (made 2026-12-05, second session, the user: "next idea": moose/renders/moose-1080x1920.mp4 - upload about 20 h after the
   monkey tail) What if you could grow antlers like a moose? WISH: grow bone faster than anything (regrowth theme). BACKFIRE: antlers grow
   up to ~2.5 cm a day, a bull moose ~36 kg in one summer (Guinness), and deer pull the minerals out of their own skeleton - up to 23 % from

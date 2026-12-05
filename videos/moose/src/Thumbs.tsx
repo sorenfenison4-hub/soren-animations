@@ -14,7 +14,7 @@ const Title: React.FC<{size: number; style: React.CSSProperties; lines: string[]
 const TB = 8.45;
 export const ThumbTall: React.FC = () => (
   <AbsoluteFill style={{overflow: 'hidden'}}>
-    <Boil t={0}><MooseScene t={TB} thumb uid="tt" camK={{x: 20, y: -330, k: 1.9}} /></Boil>
+    <Boil t={0}><MooseScene t={TB} thumb uid="tt" camK={{x: 30, y: -300, k: 2.2}} /></Boil>
     <Title size={170} lines={['36 KG']} style={{left: 0, right: 0, top: 110, textAlign: 'center'}} />
     <Title size={120} lines={['CRACK']} style={{left: 0, right: 0, top: 290, textAlign: 'center', color: '#FFFFFF'}} />
   </AbsoluteFill>

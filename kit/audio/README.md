@@ -109,6 +109,10 @@ voice, beds -26 to -33 dB). All were checked on spectrograms (each is the sound 
 | `sand.wav` | one sandpaper stroke on wood (one cue per stroke; synthesized, 2026-12-01, videos/orca) | 0.32 | 0.00 | 0.13 | 0 | -15 |
 | `chatter.wav` | wind-up chattering teeth: plastic clacks ~16 a second over a faint gear whirr (synthesized, 2026-12-01, videos/orca) | 0.70 | 0.00 | 0.00 | 0, 0.49, 0.55 | -13 |
 | `alarm.wav` | old twin-bell wind-up alarm clock ringing, ~18 strikes a second (synthesized, 2026-12-03, videos/bear) | 1.30 | 0.00 | 0.11 | 0 | -13 |
+| `sonar.wav` | sonar blast: a punchy low thump + a bright down-sweep + two fading echoes (synthesized, 2026-12-05, videos/sonar) | 1.17 | 0.00 | 0.00 | 0 | -14 |
+| `batchirp.wav` | three quick bat calls pitched down into hearing, 10 -> 3 kHz sweeps (synthesized, 2026-12-05, videos/sonar) | 0.28 | 0.00 | 0.02 | 0, 0.11 | -9 |
+| `echo_ping.wav` | a soft returning sonar ping + a faint repeat (synthesized, 2026-12-05, videos/sonar) | 0.31 | 0.00 | 0.00 | 0 | -10 |
+| `tinnitus.wav` | a bang, then a piercing 6.4 kHz ear ring that fades (synthesized, 2026-12-05, videos/sonar) | 1.60 | 0.00 | 0.00 | 0 | -15 |
 | `blast.wav` | bombardier blast: a hard crack, a popping train and a fading steam hiss (synthesized, 2026-12-05, videos/bombardier) | 1.10 | 0.00 | 0.05 | 0 | -15 |
 | `blast_short.wav` | the same blast cut short, 0.45 s (synthesized, 2026-12-05, videos/bombardier) | 0.45 | 0.00 | 0.00 | 0 | -15 |
 

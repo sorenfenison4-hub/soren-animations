@@ -509,7 +509,7 @@ export const TailScene: React.FC<{t: number; uid?: string; thumb?: boolean; camK
           <Txt x={60} y={-380} s={sk.oops} text="OOPS" size={48} rot={6} fill={GOLD} />
         </> : null}
         {sh === 'E' ? <>
-          <Txt x={M_X} y={-250} s={sk.noHands} text="NO HANDS" size={40} rot={-6} fill={GOLD} />
+          <Txt x={M_X} y={-250} s={sk.noHands * (1 - sk.fullW)} text="NO HANDS" size={40} rot={-6} fill={GOLD} />
         </> : null}
       </Layer>}
       {thumb ? null : <>

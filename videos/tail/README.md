@@ -50,5 +50,5 @@ lands (THUD 2.3) - 2.35 B close-up: UH OH 2.85, a puddle + WET 3.33, the monkey 
 yanked at 6.23, the nerves zigzag, drips - 6.95 D a cat walks past, he steps back onto its tail, YOWL 7.9, PEE CONTROL 100 -> 0 %, a
 puddle, OOPS + laugh - 10.25 E the monkey lets go and swings by its tail (NO HANDS, FULL WEIGHT) - 13.15 F he sits on a log, X-ray,
 YOUR TAIL BONES 0 -> 4, SITTING ON IT - 16.1 G he springs up (WHEE), wraps the tail round the branch = frame 0. CTA 10.4; CommentAsk
-"Would you still want one?" 13.3-16.02. 1111 frames. `check-loop.mjs`: seamless loop, hook OK (20.0), hidden cut (5.9).
+"Would you still want one?" 13.3-16.02. 1111 frames. `check-loop.mjs`: seamless loop, hook OK (20.0), hidden cut (5.9). Final: 18.56 s, -20.3 LUFS; frames 715-788 re-rendered and spliced in (NO HANDS hides when FULL WEIGHT pops).
 Thumbnails: him in the puddle covering up, the monkey hanging above: "ONE YANK / = WET".

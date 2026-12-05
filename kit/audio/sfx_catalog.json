@@ -30,6 +30,26 @@
    0.01
   ]
  },
+ "blast": {
+  "dur": 1.1,
+  "onset": 0.0,
+  "peak": 0.048,
+  "rms_db": -15.0,
+  "ch": 1,
+  "hits": [
+   0.0
+  ]
+ },
+ "blast_short": {
+  "dur": 0.45,
+  "onset": 0.001,
+  "peak": 0.003,
+  "rms_db": -14.7,
+  "ch": 1,
+  "hits": [
+   0.0
+  ]
+ },
  "cat_hiss": {
   "dur": 2.91,
   "onset": 0.007,

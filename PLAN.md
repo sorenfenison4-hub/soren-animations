@@ -329,6 +329,17 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   an elephant walks the bottom, its trunk tip pops up by a duck (QUACK, laugh); DEPTH 0 -> 2.0 M + SQUEEZE; X-ray YOUR CHEST (BURST) vs
   ELEPHANT CHEST (GLUED, NO TEAR); "But he still follows the elephant in." = frame 0. The wish leans on "breathe underwater" - a trunk
   is nearer weird anatomy than the top wishes: compare with the shark and the dolphin blowhole.
+- [x] U39. (made 2026-12-05, the user: "next idea": bombardier/renders/bombardier-1080x1920.mp4 - upload about 20 h after the bear)
+  What if you could blast like a bombardier beetle? WISH: a blast power you fire (a dragon's breath) - new for the channel. BACKFIRE:
+  the spray is ~100 C and comes out the back end in ~500 pops a second from a chamber with armoured walls (Aneshansley et al. 1969;
+  Dean et al. 1990; Arndt et al. 2015) - you have none: the first shot burns your own butt (an inference, voiced as "would"). Gag: toads
+  often throw swallowed beetles back up alive (Sugiura & Sato 2018). Frame 0 he blasts a toad beside the smug beetle; 3.52 SIZZLE
+  close-up; 100 C thermometer; X-ray POPS A SECOND 0 -> 500, ARMOUR; ice-bucket NO ARMOUR; toad GULP / BLEH / ALIVE; "But he still tries
+  one more shot." = frame 0. ICON is the weak check - compare with the spider (silk from the rear end) and the spiny mouse.
+- Screened 2026-12-05 (bombardier day): bombardier beetle (made, U39); bite-force ladder (teeth a 4th time, unclear human fracture
+  numbers); cold ladder (right after the bear); strength ladder (repeats the dung beetle's spine); dive ladder (after breath + trunk);
+  snail eye regrowth (weak wish); monkey tail (no verified catch); hummingbird hover (next to the rejected heart idea). NEXT: the last
+  uploads are then bombardier (rear / skin), bear (legs) and trunk (nose) - a ladder or regrowth single is allowed.
 - Screened 2026-12-04 (trunk day): elephant trunk (made, U38); goldfish without oxygen (it makes alcohol - not for this audience); wood
   frog freezing (bear 2 back); bee stinger (well known, weak wish); eagle eyes (owl's catch); endurance ladder (husky -> godwit, guts
   shrink - mixed rungs); narwhal tusk (sensing is debated); honey badger (documentary, not a study). NEXT: the last uploads are then trunk

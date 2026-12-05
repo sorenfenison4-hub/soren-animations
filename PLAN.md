@@ -336,6 +336,16 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   often throw swallowed beetles back up alive (Sugiura & Sato 2018). Frame 0 he blasts a toad beside the smug beetle; 3.52 SIZZLE
   close-up; 100 C thermometer; X-ray POPS A SECOND 0 -> 500, ARMOUR; ice-bucket NO ARMOUR; toad GULP / BLEH / ALIVE; "But he still tries
   one more shot." = frame 0. ICON is the weak check - compare with the spider (silk from the rear end) and the spiny mouse.
+- [x] U40. (made 2026-12-05, second session, the user: "next idea": tail/renders/tail-1080x1920.mp4 - upload about 20 h after the
+  bombardier, not right after it: same end of the body) What if you had a monkey's tail? WISH: a tail to hang from (another channel's
+  "What if we grow a tail?" 8.7M). BACKFIRE: one hard yank could make you wet your pants - your bladder's nerves leave the spine right
+  above the tailbone; cats with a badly pulled tail can lose bladder control (vet tail-pull injuries). Frame 0 he hangs by his tail
+  eating a banana beside a smug monkey; the monkey yanks it, UH OH + a puddle at 2.9 s; X-ray (nerves zigzag, drips); a cat's tail under
+  his foot, YOWL, PEE CONTROL 100 -> 0 %; the monkey swings by its tail (FULL WEIGHT); YOUR TAIL BONES 0 -> 4; back up = frame 0.
+- Screened 2026-12-05, second session (tail day): monkey tail (made, U40); cobra venom (venom release is voluntary - the self-bite
+  backfire does not hold); peregrine dive (10 g only modelled); snake shedding, deer antlers, lobster, naked mole rat (weak wish / icon
+  / press numbers). NEXT: the last uploads are then tail (rear), bombardier (rear) and bear (legs) - not the rear end; eyes, ears,
+  hands, breath are all 4+ back; a ladder is allowed.
 - Screened 2026-12-05 (bombardier day): bombardier beetle (made, U39); bite-force ladder (teeth a 4th time, unclear human fracture
   numbers); cold ladder (right after the bear); strength ladder (repeats the dung beetle's spine); dive ladder (after breath + trunk);
   snail eye regrowth (weak wish); monkey tail (no verified catch); hummingbird hover (next to the rejected heart idea). NEXT: the last

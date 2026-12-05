@@ -208,6 +208,9 @@ black) - compare its numbers with the animal powers before doing more topics lik
   (a day old - the chess one-off is slower than the animal powers so far); bear not up yet. Comments: yt-dlp read 2 of 6 (0 comments).
   Made next: videos/bombardier (blast boiling spray -> the first shot burns your own butt; title "What if you could blast like a
   bombardier beetle?").
+  Second session the same day: videos/tail (a monkey's tail -> one hard yank could make you wet your pants: the bladder nerves leave
+  the spine right above the tailbone, as in cats' tail-pull injuries; title "What if you had a monkey's tail?"; upload a day after
+  the bombardier).
 - LIVE COUNTS 2026-12-02 (166 subscribers, median of the latest 60: 3.35K): axolotl 35K (#1); speed 29K; starfish 27K; fly's eyes 24K;
   owl 23K; shark 19K; lizard 15K; butterfly and camel 10K; bat wings 9.3K; flea jump 8.9K; regrow ladder and beaver 8.1K; polar bear 7.9K;
   spider 7.1K; squeeze 6.8K; lifespan 6.6K; cat's eyes 6.4K; orca 5.6K (53 a day before - fast); dung beetle 5.3K; piranha 4.3K; shark

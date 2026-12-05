@@ -336,6 +336,17 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   often throw swallowed beetles back up alive (Sugiura & Sato 2018). Frame 0 he blasts a toad beside the smug beetle; 3.52 SIZZLE
   close-up; 100 C thermometer; X-ray POPS A SECOND 0 -> 500, ARMOUR; ice-bucket NO ARMOUR; toad GULP / BLEH / ALIVE; "But he still tries
   one more shot." = frame 0. ICON is the weak check - compare with the spider (silk from the rear end) and the spiny mouse.
+- [x] U40. (made 2026-12-05, second session, the user: "next idea": moose/renders/moose-1080x1920.mp4 - upload about 20 h after the
+  bombardier) What if you could grow antlers like a moose? WISH: grow bone faster than anything (regrowth theme). BACKFIRE: antlers grow
+  up to ~2.5 cm a day, a bull moose ~36 kg in one summer (Guinness), and deer pull the minerals out of their own skeleton - up to 23 % from
+  the ribs mid-growth (Banks et al. 1968) - your ribs would crack (inference, "would"). Frame 0 he chugs milk, antlers FWOOMP out beside
+  a smug moose; 3.64 X-ray close-up CRACK; DAY 1-4 time-lapse 2.5 CM A DAY; 36 KG counter, topple THUD + laugh; X-RAY: DEER calcium
+  stream, RIB MINERALS 100 -> 77 %; the antlers drop off (they shed), GLUG, new ones sprout = frame 0. The wish is softer than the top
+  wishes - compare with the regrowth singles.
+- Screened 2026-12-05, second session (moose day): moose antlers (made, U40); poison dart frog skin (its own immunity is unsettled -
+  2017 channel mutation vs 2021 toxin sponge); pufferfish puff (weak wish, stomach numbers only in press); electric eel (self-shock still
+  open); eagle eyes (the deep fovea looks 45 degrees sideways, Tucker 2000 - no body hurt); cheetah (overheating is a myth, Hetem 2013).
+  NEXT: the last uploads are then moose (ribs, head), bombardier (rear) and bear (legs) - eyes / ears / hands are all far back.
 - Screened 2026-12-05 (bombardier day): bombardier beetle (made, U39); bite-force ladder (teeth a 4th time, unclear human fracture
   numbers); cold ladder (right after the bear); strength ladder (repeats the dung beetle's spine); dive ladder (after breath + trunk);
   snail eye regrowth (weak wish); monkey tail (no verified catch); hummingbird hover (next to the rejected heart idea). NEXT: the last

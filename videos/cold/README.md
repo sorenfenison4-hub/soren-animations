@@ -67,3 +67,5 @@ frog, YOUR CELLS: the ice grows inside, 15.71 BURST, the block cracks, the frog 
 blizzard, thumbs up on "back", the clump flies in = frame 0.
 CTA 13.6-16.2; CommentAsk "Could you take minus forty?" from 16.58.
 `node scripts/check-loop.mjs Cold`: seamless loop, frame 0 vs 0.5 s 19.45 (opening moves), hidden cut 6.36.
+Pop scan: 60 flags, all on the snow wipes, the two cuts, sticker / panel pops, SOLID, BURST, the frog hop and the bubble / counter coming back for the loop.
+Render: `node scripts/render.mjs Cold work/cold-raw.mp4 1` (11.2 min on CPU), sound mixed in the composition. Final: 1080x1920, 60 fps, 18.78 s (1127 frames), -21.0 LUFS, true peak -4.2 dBFS.

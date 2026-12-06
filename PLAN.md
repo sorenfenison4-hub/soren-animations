@@ -336,6 +336,16 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   often throw swallowed beetles back up alive (Sugiura & Sato 2018). Frame 0 he blasts a toad beside the smug beetle; 3.52 SIZZLE
   close-up; 100 C thermometer; X-ray POPS A SECOND 0 -> 500, ARMOUR; ice-bucket NO ARMOUR; toad GULP / BLEH / ALIVE; "But he still tries
   one more shot." = frame 0. ICON is the weak check - compare with the spider (silk from the rear end) and the spiny mouse.
+- [x] U43. (made 2026-12-06, the user: "next idea": cold/renders/cold-1080x1920.mp4 - upload about 20 h after the bat sonar)
+  What if you could survive the cold like these animals? The seventh LADDER: emperor penguin −40 °C (huddles, Gilbert 2006) -> Arctic
+  ground squirrel, body −2.9 °C without freezing (Barnes 1989, Science) -> wood frog frozen solid, heart stopped for weeks, sugar keeps
+  the ice out of its cells (Storey; Costanzo; Larson 2014) -> in your cells the ice would grow inside and burst them (frostbite). Frame 0:
+  a snow clump WHUMPs into his chest among the penguins; huddle SQUISH / POP; burrow, frozen snore bubble CLINK; TINK TINK on the frozen
+  frog, HEART STOPPED; X-ray SUGAR / ICE STAYS OUT; YOUR CELLS BURST in an ice block, the frog hops on; back to the penguins = frame 0.
+- Screened 2026-12-06 (cold day): cold ladder (made, U43); arctic fox −40 °C rung (disputed number, dropped); eagle eyes (owl's catch);
+  cheetah, gorilla (no body hurt); mantis shrimp eyes ("it doesn't work"); lobster never-age (the crab's molting again); shrink ladder
+  (weak top-rung icon); dive ladder (after breath + trunk). NEXT: the last uploads are then cold (ladder, skin / cells), sonar (ears) and
+  moose (ribs) - a single power with eyes / hands / legs.
 - [x] U42. (made 2026-12-05, another session, the user: "next idea": sonar/renders/sonar-1080x1920.mp4 - upload about 20 h after the
   moose) What if you could see in the dark like a bat? WISH: see in total darkness with sound (echolocation). BACKFIRE: bat calls
   pass 140 dB at 10 cm from the mouth (Surlykke & Kalko 2008, PLoS ONE) - louder than a rock concert, right by your ears; bats tighten a

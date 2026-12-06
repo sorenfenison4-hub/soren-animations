@@ -203,6 +203,13 @@ black) - compare its numbers with the animal powers before doing more topics lik
 | What if you had an owl's eyes? (videos/owl, 22.3 s) | 15K (user, 2026-11-15) | ? | ? | The owl formula (Growth) worked: a body-part swap visible on the guy's face from frame 0, the animal doing the power with ease next to him while he fails at it, two X-rays (the animal's secret part + YOUR part breaking), two live counters (270 dial, NECK BONES 14 vs 7), a mid-video comedy hit made by the power itself (head whip -> dizzy), a dumb-but-funny solution that loops. Ask for swipe % + avg % viewed to confirm. |
 | What if you had a shark's teeth? (videos/shark, 18.5 s) | doing well (user, 2026-11-19) | ? | ? | First Short after the either/or voice ending was dropped, and a top wish (a killer bite + teeth that grow back) that backfires on your own body. Frame 0 = him chomping an apple beside a huge smug shark; the teeth RIP out in close-up at 2.6 s. Ask for the numbers. |
 | What if you had a turtle's shell? (videos/turtle, 20.1 s, first word-by-word captions) | 1.1K public (the user, 2026-11-19: "not doing the best") | ? | ? | Stalled like octopus (1.2K) while shark climbed to 5.4K. The captions test can't be read from one stalled video (premise and captions are tangled); likely the premise: armour is something that happens TO you, while every hit is a power you DO (see in the dark, bite, fly, breathe underwater, climb), and the catch (no deep breath) can't be seen from outside. Keep captions for 2 more videos before judging; ask for swipe % + avg % viewed. |
+- LIVE COUNTS 2026-12-06 (median of the latest 30: 4.35K): axolotl 36K; speed 29K; starfish 27K; orca 18K; breath 14K; regrow 8.3K;
+  beaver 8.1K; spider 7.2K; spiny mouse 6.7K; moose 6.4K (fast); elephant trunk 4.5K; Fool's Mate 4.3K (the chess one-off caught up with
+  the animal powers); sea slug and porcupine 3.6K; racehorse 2.8K; fly-high 2.5K; bat sonar 1.9K; bombardier 1.3K; monkey tail 9 (just up).
+  Comments (vidIQ channel comments, 5 credits; 168 left, refilled 12-06): no animal suggestions; on the chess Short a viewer points out
+  the board is set up wrong ("a1 is supposed to be black" - a1 must be a dark square). Made next: videos/cold (the seventh ladder:
+  penguin −40 °C -> ground squirrel body −2.9 °C -> wood frog frozen solid -> in your cells the ice would burst them; title "What if you
+  could survive the cold like these animals?").
 - LIVE COUNTS 2026-12-05 (171 subscribers; view counts come through the flat channel list again): axolotl 36K; orca 18K; breath 14K;
   regrow 8.3K; spider 7.2K; spiny mouse 6.2K; trunk 4.1K; porcupine 3.6K; racehorse 2.8K; sea slug 2.7K; fly-high 2.5K; Fool's Mate 1.6K
   (a day old - the chess one-off is slower than the animal powers so far); bear not up yet. Comments: yt-dlp read 2 of 6 (0 comments).
@@ -412,8 +419,7 @@ black) - compare its numbers with the animal powers before doing more topics lik
   (6) comments are ~0 on every video: in the final reply give the user a one-line channel comment to pin under the
   Short (the CommentAsk question, or "Which animal power should he try next?") and remind them to answer the first
   comments - a pinned question from the channel itself is allowed (comments from other accounts are not).
-- vidIQ connector: 3 credits left on 2026-11-19 (every call costs 5 or more), refill to 150 on 2026-12-06 - until then
-  ask the user for Studio numbers and pasted comments. Since 2026-11-19 the environment allows youtube.com and
+- vidIQ connector: refilled to 150 (+23 add-on) on 2026-12-06, 168 left after one channel-comments read; renews 2027-01-06. Since 2026-11-19 the environment allows youtube.com and
   i.ytimg.com: `research/` (README there) gets live public view counts for our Shorts and other channels' Shorts, plus
   frames, for free; most article sites are still blocked (web search summaries work).
 - CADENCE (2026-11-19): at most ONE Short a day, about 20 h or more apart. 17 Shorts were made in 6 days (11-13 to

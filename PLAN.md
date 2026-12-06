@@ -346,6 +346,19 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   cheetah, gorilla (no body hurt); mantis shrimp eyes ("it doesn't work"); lobster never-age (the crab's molting again); shrink ladder
   (weak top-rung icon); dive ladder (after breath + trunk). NEXT: the last uploads are then cold (ladder, skin / cells), sonar (ears) and
   moose (ribs) - a single power with eyes / hands / legs.
+- [x] U44. (made 2026-12-06, another session, the user: "next idea": eat/renders/eat-1080x1920.mp4 - upload about 20 h after the cold
+  ladder, better with one single power in between: two ladders back to back)
+  What if you could eat like these animals? The seventh LADDER. WISH: eat as much as you want and never get fat. Rungs: PANDA up to 14
+  HOURS a day of bamboo -> BLUE WHALE 16 tonnes of krill in a day (Savoca et al. 2021, Nature) -> SHREW: about half its weight a day
+  (45-77 % measured in captivity), 35 KG for you, and it starves after a few hours without food (Max Planck; Gebczynski 1971).
+  BACKFIRE: one night's sleep and you'd starve (inference). Frame 0 both chomp bamboo (CRUNCH); bubble wipe -> the whale lunges, GULP,
+  burp gag; the tiny shrew + a ghost shrew filled to HALF ITS WEIGHT; he shovels a 35 KG heap; the shrew zips about (NONSTOP); X-RAY:
+  SHREW furnace, ENERGY -> EMPTY; night, ASLEEP battery drains, close-up growl STARVING, he bolts up; leaf wipe back = frame 0.
+  Stomach / eating is new; ICON is weak only at the top rung (like the speed ladder's tiger beetle). Compare with the other ladders.
+- Screened 2026-12-06 (eat day): eat ladder (made, U44); flying-squirrel glide (crash landings at car speed - "it doesn't work" + falls
+  again); swim-speed ladder (fish speeds unreliable, cavitation pain only in press); bite-force ladder (the "one set of teeth" catch a
+  third time); fly-fast ladder (peregrine g only modelled); mongoose venom immunity (no hurt); eagle eyes (owl's catch). NEXT: the last
+  uploads are then eat (stomach), cold (cells) and sonar (ears) - a single with eyes / hands / legs; no ladder next.
 - [x] U42. (made 2026-12-05, another session, the user: "next idea": sonar/renders/sonar-1080x1920.mp4 - upload about 20 h after the
   moose) What if you could see in the dark like a bat? WISH: see in total darkness with sound (echolocation). BACKFIRE: bat calls
   pass 140 dB at 10 cm from the mouth (Surlykke & Kalko 2008, PLoS ONE) - louder than a rock concert, right by your ears; bats tighten a

@@ -57,3 +57,6 @@ drains (A FEW HOURS), 16.21 EMPTY; 16.90 night: he sleeps, the clock spins, ASLE
 18.95 he bolts upright; 19.40 leaf wipe back to the panda = frame 0.
 CTA 13.05-15.65; CommentAsk "Could you eat all day?" from 19.45. DURATION 21.15 s (1269 frames, so the frame before the last has the
 same boil phase as frame 0). `node scripts/check-loop.mjs Eat` = seamless loop, hook OK (13.8), hidden cut (2.1).
+Render: `node scripts/render.mjs Eat work/eat-raw.mp4 1` (13.3 min on CPU), sound from the composition's SoundLayer (voice + cues).
+Final: 1080x1920, 60 fps, 21.15 s (1269 frames), -22.0 LUFS, peak -6.1 dBFS. Pop scan: 80 flags, all on the wipes, the cuts, the
+chomp mouth swaps, the sticker pops, the counter bumps and the close-up / bolt-upright moves.

@@ -113,6 +113,7 @@ voice, beds -26 to -33 dB). All were checked on spectrograms (each is the sound 
 | `batchirp.wav` | three quick bat calls pitched down into hearing, 10 -> 3 kHz sweeps (synthesized, 2026-12-05, videos/sonar) | 0.28 | 0.00 | 0.02 | 0, 0.11 | -9 |
 | `echo_ping.wav` | a soft returning sonar ping + a faint repeat (synthesized, 2026-12-05, videos/sonar) | 0.31 | 0.00 | 0.00 | 0 | -10 |
 | `tinnitus.wav` | a bang, then a piercing 6.4 kHz ear ring that fades (synthesized, 2026-12-05, videos/sonar) | 1.60 | 0.00 | 0.00 | 0 | -15 |
+| `growl.wav` | a hungry stomach growl: a low wobbling gurgle with bubbly pops (synthesized, 2026-12-06, videos/eat/scripts/sfx_growl.py) | 1.40 | 0.00 | 0.25 | 0.25, 0.52, 0.80, 1.05 | -12 |
 | `blast.wav` | bombardier blast: a hard crack, a popping train and a fading steam hiss (synthesized, 2026-12-05, videos/bombardier) | 1.10 | 0.00 | 0.05 | 0 | -15 |
 | `blast_short.wav` | the same blast cut short, 0.45 s (synthesized, 2026-12-05, videos/bombardier) | 0.45 | 0.00 | 0.00 | 0 | -15 |
 

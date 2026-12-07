@@ -34,3 +34,17 @@ toes. One flex, and they snap loose and burst through the skin. Eight claws, eig
 get ten holes in your fingertips... but he still pops them out."
 Voice: James, eleven_v4, one take (23.1 s, 328 credits; ElevenLabs flow SEpX9HdKlHNRnGy8wBVx). Word times saved in
 `public/frogclaws/vo/words-take.json`. The take's audio still has to be downloaded to `public/frogclaws/vo/take.mp3`.
+Tightened with `scripts/vsplice.py` (line 1 at 1.22, then 1.14 / 1.12, the end 1.08 / 1.06) -> `public/frogclaws/vo/tight.mp3` (18.3 s),
+first word 0.18 s (hook OK); word times in `src/data/words.json`.
+
+## Build
+Scene `src/Frog.tsx` (rig `src/rig.tsx` from videos/sonar). All in code: a jungle stream bank with a log, the horror frog (moods,
+"hair" strands, toe claws, red dots, shrug, melon toss), bone claws on his fingertips (`HisClaws`, blood drops), a watermelon that
+splits, an X-ray of a frog toe (bone claw + nodule + collagen ties + muscle: FLEX, SNAP, BURST), two hands with ten plasters.
+Shots: 0 A frame 0 he slashes a flying melon (SHING) beside the smug frog - 1.55 B close-up, the claws rip out of his fingertips at 2.50
+(RIP, OUCH, tears, STAB, YOUR OWN SKIN) - 4.85 C X-RAY: FROG TOE (BARE BONE, NO SHEATH) - 7.75 D closer: FLEX, SNAP 8.85, BURST 9.76 -
+10.75 E the frog's feet: CLAWS 0 -> 8, 8 HOLES, it shrugs - 12.5 F he pushes a claw back (NOPE), scratches his head: POKE, BOING, dizzy,
+laugh, ??? - 14.6 G YOUR HOLES 0 -> 10 (plasters slap on) - 16.85 H he grins, the frog tosses a new melon, SHING = frame 0.
+CTA 10.95; CommentAsk "Would you still pop them?" 14.7-17.7. 1128 frames (18.8 s; the frame before the last on boil wobble 0).
+`check-loop.mjs`: seamless loop, hook OK (31.4), hidden cut (1.6). Note: the z=1000 layer is not drawn above camera k 3.9.
+Thumbnails: the rip moment - claws through his bloody fingertips, eyes popping, the frog laughing: "THROUGH / HIS SKIN".

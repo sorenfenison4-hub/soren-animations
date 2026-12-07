@@ -303,7 +303,7 @@ export const stateAt = (t: number): ST => {
 /** thumbnail state: the moment after the rip - claws out of bloody fingertips, eyes popping, the frog laughing */
 export const thumbState = (): Partial<ST> => {
   const st = stateAt(RIP + 0.3);
-  return {him: {...st.him, mood: 'pop', sq: 0, tilt: 0, tears: 0, hA: [-86, -150], hB: [86, -150]}, claw: 1, blood: 1, frog: {...FROG_HOME, mood: 'laugh'}};
+  return {him: {...st.him, mood: 'pop', sq: 0, tilt: 0, tears: 0, hA: [-118, -170], hB: [118, -170]}, claw: 1, blood: 1, frog: {...FROG_HOME, mood: 'laugh'}};
 };
 
 // ====================================================================================================================

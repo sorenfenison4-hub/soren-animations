@@ -14,15 +14,15 @@ const Title: React.FC<{size: number; style: React.CSSProperties; lines: string[]
 const TB = T.pop + 0.5;
 export const ThumbTall: React.FC = () => (
   <AbsoluteFill style={{overflow: 'hidden'}}>
-    <Boil t={0}><FrogScene t={TB} thumb uid="tt" camK={{x: 10, y: -230, k: 3.1}} thumbS={thumbState()} /></Boil>
+    <Boil t={0}><FrogScene t={TB} thumb uid="tt" camK={{x: 5, y: -185, k: 2.75}} thumbS={thumbState()} /></Boil>
     <Title size={150} lines={['THROUGH']} style={{left: 0, right: 0, top: 110, textAlign: 'center'}} />
     <Title size={120} lines={['HIS SKIN']} style={{left: 0, right: 0, top: 270, textAlign: 'center', color: '#FFFFFF'}} />
   </AbsoluteFill>
 );
 export const ThumbWide: React.FC = () => (
   <AbsoluteFill style={{overflow: 'hidden'}}>
-    <WideFit.Provider value={0.9}><Boil t={0}><FrogScene t={TB} thumb uid="tw" camK={{x: 60, y: -250, k: 2.5}} thumbS={thumbState()} /></Boil></WideFit.Provider>
-    <Title size={110} lines={['THROUGH']} style={{left: 50, top: 40}} />
-    <Title size={88} lines={['HIS SKIN']} style={{left: 54, top: 160, color: '#FFFFFF'}} />
+    <WideFit.Provider value={0.9}><Boil t={0}><FrogScene t={TB} thumb uid="tw" camK={{x: 120, y: -230, k: 2.0}} thumbS={thumbState()} /></Boil></WideFit.Provider>
+    <Title size={100} lines={["THROUGH"]} style={{right: 50, top: 60}} />
+    <Title size={84} lines={["HIS SKIN"]} style={{right: 54, top: 170, color: '#FFFFFF'}} />
   </AbsoluteFill>
 );

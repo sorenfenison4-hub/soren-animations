@@ -359,6 +359,17 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   again); swim-speed ladder (fish speeds unreliable, cavitation pain only in press); bite-force ladder (the "one set of teeth" catch a
   third time); fly-fast ladder (peregrine g only modelled); mongoose venom immunity (no hurt); eagle eyes (owl's catch). NEXT: the last
   uploads are then eat (stomach), cold (cells) and sonar (ears) - a single with eyes / hands / legs; no ladder next.
+- [x] U45. (made 2026-12-07, the user: "next idea": frogclaws/renders/frogclaws-1080x1920.mp4 - upload about 20 h after the cold
+  ladder, before the eat ladder: the single between the two ladders) What if you had a horror frog's claws? WISH: claws that pop out of your hands (the Wolverine wish). BACKFIRE: the claws are
+  bare bone (no keratin) on toes II-V of each hind foot (8); a muscle pulls each one loose from a little nodule and it pierces the skin
+  of the toe tip (Blackburn, Hanken & Jenkins 2008, Biology Letters); how they go back in and how the skin heals "remains to be seen" -
+  you'd get ten holes in your fingertips (inference, "would"). Frame 0 he slashes a flying melon (SHING) beside a smug frog on a log;
+  2.50 close-up RIP through his fingertips; X-RAY: FROG TOE (BARE BONE, FLEX, SNAP, BURST); CLAWS 0 -> 8, 8 HOLES; POKE gag; YOUR HOLES
+  0 -> 10 plasters; SHING again = frame 0. ICON is the weak check - compare with the spiny mouse, sea slug and bombardier.
+- Screened 2026-12-07 (frog claws day): horror frog claws (made, U45); immortal jellyfish (the lifespan ladder's top rung already);
+  basilisk lizard run on water ("it doesn't work" catch); eagle / mantis shrimp eyes (no body hurt); cat claws (no verified backfire);
+  kangaroo legs (no body hurt); strength ladder (repeats the dung beetle). NEXT: the last uploads are then eat (stomach), frog claws
+  (hands) and cold (cells) - a single with eyes, legs or breath; no ladder next.
 - [x] U42. (made 2026-12-05, another session, the user: "next idea": sonar/renders/sonar-1080x1920.mp4 - upload about 20 h after the
   moose) What if you could see in the dark like a bat? WISH: see in total darkness with sound (echolocation). BACKFIRE: bat calls
   pass 140 dB at 10 cm from the mouth (Surlykke & Kalko 2008, PLoS ONE) - louder than a rock concert, right by your ears; bats tighten a

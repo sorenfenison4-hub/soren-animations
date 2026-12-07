@@ -1,0 +1,382 @@
+{
+"words": [
+{
+"text": "Get",
+"type": "word",
+"start": 0.0,
+"end": 0.16
+},
+{
+"text": "a",
+"type": "word",
+"start": 0.24,
+"end": 0.32
+},
+{
+"text": "horror",
+"type": "word",
+"start": 0.4,
+"end": 0.64
+},
+{
+"text": "frog's",
+"type": "word",
+"start": 0.72,
+"end": 1.12
+},
+{
+"text": "claws,",
+"type": "word",
+"start": 1.16,
+"end": 1.76
+},
+{
+"text": "and",
+"type": "word",
+"start": 1.88,
+"end": 2.0
+},
+{
+"text": "every",
+"type": "word",
+"start": 2.08,
+"end": 2.32
+},
+{
+"text": "time",
+"type": "word",
+"start": 2.44,
+"end": 2.56
+},
+{
+"text": "you",
+"type": "word",
+"start": 2.64,
+"end": 2.72
+},
+{
+"text": "pop",
+"type": "word",
+"start": 2.88,
+"end": 3.04
+},
+{
+"text": "them,",
+"type": "word",
+"start": 3.16,
+"end": 3.52
+},
+{
+"text": "they'd",
+"type": "word",
+"start": 3.6,
+"end": 3.84
+},
+{
+"text": "stab",
+"type": "word",
+"start": 3.92,
+"end": 4.24
+},
+{
+"text": "out",
+"type": "word",
+"start": 4.32,
+"end": 4.48
+},
+{
+"text": "through",
+"type": "word",
+"start": 4.56,
+"end": 4.64
+},
+{
+"text": "your",
+"type": "word",
+"start": 4.72,
+"end": 4.88
+},
+{
+"text": "own",
+"type": "word",
+"start": 5.0,
+"end": 5.12
+},
+{
+"text": "skin.",
+"type": "word",
+"start": 5.2,
+"end": 5.96
+},
+{
+"text": "Its",
+"type": "word",
+"start": 6.24,
+"end": 6.48
+},
+{
+"text": "claws",
+"type": "word",
+"start": 6.56,
+"end": 6.88
+},
+{
+"text": "are",
+"type": "word",
+"start": 7.0,
+"end": 7.12
+},
+{
+"text": "bare",
+"type": "word",
+"start": 7.24,
+"end": 7.36
+},
+{
+"text": "bones",
+"type": "word",
+"start": 7.52,
+"end": 7.84
+},
+{
+"text": "inside",
+"type": "word",
+"start": 7.92,
+"end": 8.24
+},
+{
+"text": "its",
+"type": "word",
+"start": 8.36,
+"end": 8.48
+},
+{
+"text": "toes.",
+"type": "word",
+"start": 8.56,
+"end": 9.44
+},
+{
+"text": "One",
+"type": "word",
+"start": 9.56,
+"end": 9.68
+},
+{
+"text": "flex,",
+"type": "word",
+"start": 9.76,
+"end": 10.32
+},
+{
+"text": "and",
+"type": "word",
+"start": 10.36,
+"end": 10.4
+},
+{
+"text": "they",
+"type": "word",
+"start": 10.48,
+"end": 10.64
+},
+{
+"text": "snap",
+"type": "word",
+"start": 10.72,
+"end": 11.04
+},
+{
+"text": "loose",
+"type": "word",
+"start": 11.12,
+"end": 11.44
+},
+{
+"text": "and",
+"type": "word",
+"start": 11.56,
+"end": 11.68
+},
+{
+"text": "burst",
+"type": "word",
+"start": 11.76,
+"end": 12.0
+},
+{
+"text": "through",
+"type": "word",
+"start": 12.08,
+"end": 12.16
+},
+{
+"text": "the",
+"type": "word",
+"start": 12.24,
+"end": 12.28
+},
+{
+"text": "skin.",
+"type": "word",
+"start": 12.32,
+"end": 13.28
+},
+{
+"text": "Eight",
+"type": "word",
+"start": 13.36,
+"end": 13.52
+},
+{
+"text": "claws,",
+"type": "word",
+"start": 13.6,
+"end": 14.4
+},
+{
+"text": "eight",
+"type": "word",
+"start": 14.48,
+"end": 14.56
+},
+{
+"text": "holes.",
+"type": "word",
+"start": 14.64,
+"end": 15.6
+},
+{
+"text": "How",
+"type": "word",
+"start": 15.68,
+"end": 15.76
+},
+{
+"text": "do",
+"type": "word",
+"start": 15.8,
+"end": 15.84
+},
+{
+"text": "they",
+"type": "word",
+"start": 15.92,
+"end": 16.0
+},
+{
+"text": "go",
+"type": "word",
+"start": 16.08,
+"end": 16.16
+},
+{
+"text": "back",
+"type": "word",
+"start": 16.28,
+"end": 16.4
+},
+{
+"text": "in?",
+"type": "word",
+"start": 16.48,
+"end": 17.28
+},
+{
+"text": "No",
+"type": "word",
+"start": 17.36,
+"end": 17.52
+},
+{
+"text": "one",
+"type": "word",
+"start": 17.6,
+"end": 17.68
+},
+{
+"text": "knows.",
+"type": "word",
+"start": 17.8,
+"end": 18.64
+},
+{
+"text": "You'd",
+"type": "word",
+"start": 18.72,
+"end": 18.8
+},
+{
+"text": "get",
+"type": "word",
+"start": 18.88,
+"end": 19.12
+},
+{
+"text": "ten",
+"type": "word",
+"start": 19.28,
+"end": 19.44
+},
+{
+"text": "holes",
+"type": "word",
+"start": 19.52,
+"end": 19.84
+},
+{
+"text": "in",
+"type": "word",
+"start": 19.88,
+"end": 19.92
+},
+{
+"text": "your",
+"type": "word",
+"start": 20.0,
+"end": 20.16
+},
+{
+"text": "fingertips...",
+"type": "word",
+"start": 20.213,
+"end": 21.44
+},
+{
+"text": "but",
+"type": "word",
+"start": 21.48,
+"end": 21.52
+},
+{
+"text": "he",
+"type": "word",
+"start": 21.6,
+"end": 21.76
+},
+{
+"text": "still",
+"type": "word",
+"start": 21.84,
+"end": 22.16
+},
+{
+"text": "pops",
+"type": "word",
+"start": 22.2,
+"end": 22.48
+},
+{
+"text": "them",
+"type": "word",
+"start": 22.56,
+"end": 22.64
+},
+{
+"text": "out.",
+"type": "word",
+"start": 22.72,
+"end": 23.2
+}
+]
+}

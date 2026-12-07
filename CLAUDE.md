@@ -213,6 +213,8 @@ black) - compare its numbers with the animal powers before doing more topics lik
   videos/eat (an eighth ladder: panda 14 hours -> blue whale 16 tonnes -> shrew half its weight a day, starves in a few hours -> one
   night's sleep and you'd starve; title "What if you could eat like these animals?"; upload after the cold ladder, ideally with a single
   in between). yt-dlp comments hit the sign-in check in that session.
+  A third session the same day: videos/frogclaws (Wolverine claws -> they stab out through your own skin, 8 holes for the frog, 10
+  fingertips for you; title "What if you had a horror frog's claws?"; upload between the cold and the eat ladders).
 - LIVE COUNTS 2026-12-05 (171 subscribers; view counts come through the flat channel list again): axolotl 36K; orca 18K; breath 14K;
   regrow 8.3K; spider 7.2K; spiny mouse 6.2K; trunk 4.1K; porcupine 3.6K; racehorse 2.8K; sea slug 2.7K; fly-high 2.5K; Fool's Mate 1.6K
   (a day old - the chess one-off is slower than the animal powers so far); bear not up yet. Comments: yt-dlp read 2 of 6 (0 comments).

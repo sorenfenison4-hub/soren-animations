@@ -207,6 +207,8 @@ black) - compare its numbers with the animal powers before doing more topics lik
   the whale eat backwards" (check how the whale faces in the next whale shot). Made next: videos/dive (dive like a sperm whale -> at
   1 km the water squeezes the air in you 100x, the whale's chest folds and its lungs go flat, yours can't; title "What if you could dive
   like a sperm whale?").
+  Another session the same day: videos/kangaroo (super hops -> a fast hop pulls the heel tendons past half their breaking point,
+  yours would snap; title "What if you had a kangaroo's legs?"; upload after the dive).
 - LIVE COUNTS 2026-12-06 (median of the latest 30: 4.35K): axolotl 36K; speed 29K; starfish 27K; orca 18K; breath 14K; regrow 8.3K;
   beaver 8.1K; spider 7.2K; spiny mouse 6.7K; moose 6.4K (fast); elephant trunk 4.5K; Fool's Mate 4.3K (the chess one-off caught up with
   the animal powers); sea slug and porcupine 3.6K; racehorse 2.8K; fly-high 2.5K; bat sonar 1.9K; bombardier 1.3K; monkey tail 9 (just up).
@@ -428,7 +430,7 @@ black) - compare its numbers with the animal powers before doing more topics lik
   (6) comments are ~0 on every video: in the final reply give the user a one-line channel comment to pin under the
   Short (the CommentAsk question, or "Which animal power should he try next?") and remind them to answer the first
   comments - a pinned question from the channel itself is allowed (comments from other accounts are not).
-- vidIQ connector: refilled to 150 (+23 add-on) on 2026-12-06, 168 left after one channel-comments read; renews 2027-01-06. Since 2026-11-19 the environment allows youtube.com and
+- vidIQ connector: refilled to 150 (+23 add-on) on 2026-12-06, 163 left on 2026-12-08; renews 2027-01-06. Since 2026-11-19 the environment allows youtube.com and
   i.ytimg.com: `research/` (README there) gets live public view counts for our Shorts and other channels' Shorts, plus
   frames, for free; most article sites are still blocked (web search summaries work).
 - CADENCE (2026-11-19): at most ONE Short a day, about 20 h or more apart. 17 Shorts were made in 6 days (11-13 to

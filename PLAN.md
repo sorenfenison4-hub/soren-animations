@@ -16,6 +16,23 @@ From #7 on, the list is rewritten in the "what if" lane (your body / animals fir
   foolsmate/renders/foolsmate-1080x1920.mp4) What's the fastest checkmate in chess? Fool's Mate 1.f3 e5 2.g4 Qh4#, the owl plays black,
   his face slams the board at 2.56 s. Upload about 20 h after the elephant trunk.
 
+## W. Wider "what if" test (made 2026-12-08, the user: "we need a new niche that more people are gonna watch"; CLAUDE.md top)
+Upload one a day in this order (strongest wishes first, types mixed); compare with the animal powers before making more.
+- [x] W1. What if you turned invisible? - made: invisible/renders/invisible-1080x1920.mp4
+- [x] W2. What if you could stop time? - made: stoptime/renders/stoptime-1080x1920.mp4
+- [x] W3. What if friction disappeared for 5 seconds? - made: friction/renders/friction-1080x1920.mp4
+- [x] W4. What if you could never feel pain? - made: nopain/renders/nopain-1080x1920.mp4
+- [x] W5. What if Earth stopped spinning for one second? - made: earthstop/renders/earthstop-1080x1920.mp4
+- [x] W6. What if you had super strength? - made: strength/renders/strength-1080x1920.mp4
+- [x] W7. What if you got struck by lightning? - made: lightning/renders/lightning-1080x1920.mp4
+- [x] W8. What if you could breathe in space? - made: spacebreath/renders/spacebreath-1080x1920.mp4
+- [x] W9. What if you shrank to the size of an ant? - made: antsize/renders/antsize-1080x1920.mp4
+- [x] W10. What if you fell through a hole in the Earth? - made: earthhole/renders/earthhole-1080x1920.mp4
+- [x] W11. What if you never slept? - made: nosleep/renders/nosleep-1080x1920.mp4
+- [x] W12. What if you drank seawater? - made: seawater/renders/seawater-1080x1920.mp4
+- [x] W13. What if your hiccups never stopped? - made: hiccups/renders/hiccups-1080x1920.mp4
+- [x] W14. What if you never cut your hair? - made: hair/renders/hair-1080x1920.mp4
+
 ## UP NEXT (screened 2026-11-19 with the PREMISE SCREEN in CLAUDE.md, Growth) - do these first, in this order
 Each passed WISH -> BACKFIRE -> ICON -> FEEL IT NOW -> SHOW IT -> NUMBER on a quick check; still verify every fact
 against the primary study before scripting (core facts below were spot-checked on 2026-11-19, numbers marked "verify"

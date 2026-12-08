@@ -359,6 +359,17 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   again); swim-speed ladder (fish speeds unreliable, cavitation pain only in press); bite-force ladder (the "one set of teeth" catch a
   third time); fly-fast ladder (peregrine g only modelled); mongoose venom immunity (no hurt); eagle eyes (owl's catch). NEXT: the last
   uploads are then eat (stomach), cold (cells) and sonar (ears) - a single with eyes / hands / legs; no ladder next.
+- [x] U46. (made 2026-12-08, the user: "next idea": kangaroo/renders/kangaroo-1080x1920.mp4 - upload about 20 h after the eat ladder)
+  What if you had a kangaroo's legs? WISH: super jumping, faster without getting tired. BACKFIRE: the hop runs on heel-tendon springs
+  (hopping faster costs no extra energy, Dawson & Taylor 1973), and a fast hop already pulls them past half their breaking point (safety
+  factor under 2: Bennett & Taylor 1995; McGowan et al. 2008; Snelling et al. 2017) - yours would snap (inference, "would"). Frame 0 he
+  hops over a red car beside a smug kangaroo; 3.0 close-up SNAP on the landing; X-RAY: KANGAROO LEG spring; STRETCH / FLING; SPEED
+  10 -> 22 vs flat ENERGY + WHOOSH spin gag; OVER HALF meter; X-RAY: YOUR HEEL SNAP; both hop again = frame 0. Legs are new within 3.
+- Screened 2026-12-08 (kangaroo day): kangaroo legs (made, U46 - the "no body hurt" from earlier screens is fixed by the tendon
+  safety-factor studies); cheetah (no verified body backfire); eagle / tarsier eyes (the owl's catch); jumping-spider legs on blood
+  pressure (weak picture); water strider / basilisk ("it doesn't work"); naked mole rat "no pain" (only acid / chili); elephant 2-hour
+  sleep (no verified hurt). NEXT: the last uploads are then kangaroo (legs), eat (stomach) and frog claws (hands) - a ladder is allowed
+  again, or a single with eyes / ears / breath.
 - [x] U45. (made 2026-12-07, the user: "next idea": frogclaws/renders/frogclaws-1080x1920.mp4 - upload about 20 h after the cold
   ladder, before the eat ladder: the single between the two ladders) What if you had a horror frog's claws? WISH: claws that pop out of your hands (the Wolverine wish). BACKFIRE: the claws are
   bare bone (no keratin) on toes II-V of each hind foot (8); a muscle pulls each one loose from a little nodule and it pierces the skin

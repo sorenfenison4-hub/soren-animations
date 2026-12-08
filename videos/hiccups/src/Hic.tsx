@@ -144,6 +144,9 @@ export const HicScene: React.FC<{t: number; uid?: string; thumb?: boolean}> = ({
   const count = Math.round(430e6 * seg(t, T.four, T.million + 0.3));
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: sh === 'F' ? `linear-gradient(#FFD9A0, ${SKY})` : SKY}}>
+      <svg width={0} height={0} style={{position: 'absolute'}}><defs>
+        <radialGradient id="rgFace" cx="0.38" cy="0.32" r="0.8"><stop offset="0" stopColor="#FFFFFF" /><stop offset="0.7" stopColor="#F4F2EE" /><stop offset="1" stopColor="#D5D2CC" /></radialGradient>
+      </defs></svg>
       <Layer cam={cam} z={1000}><W>
         {sh === 'F' ? <g transform={`translate(230 ${lerp(60, -520, sunUp)})`}><circle r={130} fill="#FFD43B" stroke={INK} strokeWidth={10} /></g> : null}
         <rect x={-4000} y={0} width={8000} height={3000} fill={GRASS} stroke={INK} strokeWidth={8} />

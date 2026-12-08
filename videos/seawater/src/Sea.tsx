@@ -183,6 +183,9 @@ export const SeaScene: React.FC<{t: number; uid?: string; thumb?: boolean}> = ({
   const inFill = 0.85, outFill = 0.95 * seg(t, T.pee2, T.more + 0.4);
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: SKY}}>
+      <svg width={0} height={0} style={{position: 'absolute'}}><defs>
+        <radialGradient id="rgFace" cx="0.38" cy="0.32" r="0.8"><stop offset="0" stopColor="#FFFFFF" /><stop offset="0.7" stopColor="#F4F2EE" /><stop offset="1" stopColor="#D5D2CC" /></radialGradient>
+      </defs></svg>
       <Layer cam={cam} z={1000}><W>
         <rect x={-4000} y={-4000} width={8000} height={4000} fill={SKY} />
         <Sun t={t} />

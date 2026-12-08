@@ -216,6 +216,9 @@ export const BoltScene: React.FC<{t: number; uid?: string; thumb?: boolean}> = (
   const showWorld = sh !== 'C' && sh !== 'D' && sh !== 'E';
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: SKY}}>
+      <svg width={0} height={0} style={{position: 'absolute'}}><defs>
+        <radialGradient id="rgFace" cx="0.38" cy="0.32" r="0.8"><stop offset="0" stopColor="#FFFFFF" /><stop offset="0.7" stopColor="#F4F2EE" /><stop offset="1" stopColor="#D5D2CC" /></radialGradient>
+      </defs></svg>
       {striking ? <AbsoluteFill style={{background: BOLT, opacity: xr ? 0.22 : 0.08}} /> : null}
       <Layer cam={cam} z={1000}><W>
         <rect x={-4000} y={0} width={8000} height={3000} fill="#6E8B5B" stroke={INK} strokeWidth={8} />

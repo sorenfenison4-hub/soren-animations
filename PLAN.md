@@ -39,6 +39,7 @@ Upload one a day in this order (strongest wishes first, types mixed); compare wi
 - [x] W19. What if you stared at the sun? - made: sun/renders/sun-1080x1920.mp4
 - [x] W20. What if you stood perfectly still for too long? - made: standstill/renders/standstill-1080x1920.mp4
 - [x] W21. What if you ate the world's hottest pepper? - made: pepper/renders/pepper-1080x1920.mp4
+- [x] W22. What if you swallowed two tiny magnets? - made: magnets/renders/magnets-1080x1920.mp4
 
 ## UP NEXT (screened 2026-11-19 with the PREMISE SCREEN in CLAUDE.md, Growth) - do these first, in this order
 Each passed WISH -> BACKFIRE -> ICON -> FEEL IT NOW -> SHOW IT -> NUMBER on a quick check; still verify every fact

@@ -34,14 +34,20 @@ strider (the "it doesn't work" catch); crocodile bite (no body hurt).
 hundred meters. But it launches at four hundred G. Ejection seats hit about twenty... and one pilot in four cracks his spine. The bug is
 tiny, so it barely feels it. You'd fold in half. But he still wants one more jump."
 Voice: James, eleven_v4, one take (26.2 s, 354 credits; ElevenLabs flow JW0XV9IhL2gssLQm7Z9m, generation CLG9leZKt6td2teP7Q6E). Word
-times saved in `public/hopper/vo/words-take.json`. The take's audio still has to be downloaded to `public/hopper/vo/take.mp3` (the
-download was refused by the session's permission check on 2026-12-08), then tightened to about 21 s with `scripts/vsplice.py` /
-`scripts/tighten.py`.
+times in `public/hopper/vo/words-take.json`. Tightened with `scripts/vsplice.py` (line 1 at 1.2, then 1.14 / 1.12, the end 1.10 / 1.06)
+-> `public/hopper/vo/tight.mp3` (21.3 s), first word 0.12 s (hook OK); word times in `src/data/words.json`.
 
-## Build plan (from videos/frogclaws: rig.tsx with XGuy, scene layout, LoopOut cut loop)
-A 0.0 frame 0: low angle, he and the smug froghopper launch off the grass together (BOING, dust), HookTitle-style comment bubble
-"what if you could jump like a froghopper??"; B ~1.5 close-up crouch -> takeoff at "back" (~2.8 tightened): X-ray flash, spine zigzags,
-CRUNCH, eyes pop, he crumples (BROKEN BACK); C bug's jump arc, counter 0 -> 115 X ITS LENGTH; D him vs a 200 m tower (200 M, tiny dot);
-E G-meter 0 -> 400 (the bug's needle), F ejection seat pops a pilot doodle out (20 G, 1 IN 4 cracked spine X-ray), CTA here;
-G the tiny bug shrugs (EASY) vs him folded like a lawn chair (FOLD) + laugh; H he crouches for one more jump = frame 0.
-CommentAsk "Would you still jump?".
+## Build
+Scene `src/Hop.tsx` (rig `src/rig.tsx` from videos/frogclaws, plus a `noLegs` flag so his froghopper legs replace the rig's legs). All in
+code: a garden lawn (hedge, flowers, tall blades), his green spiky bug legs (`HisLegs`, folded / kicked straight), the froghopper
+(wedge body, frog face, jump legs, moods), a ruler, a 200 m tower panel, a G-meter, a jet with an ejection seat, an X-ray panel of four
+pilot spines.
+Shots: 0 A frame 0 he and the bug launch off the lawn (BOING, dust) - 1.45 B close-up crouch, 2.58 the kick CRUNCHes his spine (XGuy
+flash, red crack), he crumples (YOUR BACK) - 3.45 C the bug at real size jumps a ruler: 6 MM, 70 CM, counter 0 -> 115x ITS LENGTH - 6.05
+D FOR YOU: a tiny you shoots up beside a tower, METERS 0 -> 200 - 8.2 E G-meter, the bug launches (ZOOM), needle 0 -> 400 (400 G) - 10.8 F
+the ejection seat fires him out of a jet (BANG), small gauge 20 G - 12.8 G X-RAY: EJECTED PILOTS, four spines, 1 IN 4, one CRACKs (CTA
+12.85) - 15.25 H the bug POOFs to real size, a 400 G arrow bounces off it (TINY, EASY) - 17.75 I he tries again: FOLD (X-ray flash,
+accordion squash, dizzy, laugh), IN HALF - 19.15 J he springs back up, ONE MORE, crouches beside the bug and launches = frame 0.
+CommentAsk "Would you still jump?" 15.55-19.1. 1307 frames (21.78 s; the frame before the last on boil wobble 0; the kick finishes one
+frame before frame 0). `check-loop.mjs`: seamless loop, hook OK (53.8), hidden cut (7.2).
+Thumbnails: the crunch - X-ray zigzag spine, the bug laughing: "400 G / SNAPS HIM".

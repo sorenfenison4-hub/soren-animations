@@ -125,7 +125,7 @@ export const Face: React.FC<{t: number; m: Mood; look: P2; lidC: string; noMouth
 
 export type GS = {x: number; y: number; s: number; mood: Mood; look: P2; tilt: number; sq: number; rot: number;
   hA: P2; hB: P2; fA: P2; fB: P2; wig: number; puff: number; tears: number; noMouth: boolean; legW?: number; legPh?: number; armW?: number;
-  skinB?: number; handB?: boolean; body?: string; noHead?: boolean; bodyK?: number; shine?: number};
+  skinB?: number; handB?: boolean; body?: string; noHead?: boolean; bodyK?: number; shine?: number; noLegs?: boolean};
 export const SKIN_PINK = '#F5A3B5', SKIN_PINK_DK = '#E07F97';
 export const SHX = 38, SHY = -90, NECK = -165, LEG = 40, ARM = 77, HIPY = -84;
 export const SA: P2 = [-SHX, SHY], SB: P2 = [SHX, SHY];
@@ -205,10 +205,10 @@ export const Guy: React.FC<{t: number; g: GS; arms?: 'front' | 'back'}> = ({t, g
     <W><g transform={`translate(${g.x.toFixed(1)} ${g.y.toFixed(1)}) rotate(${g.rot.toFixed(2)}) scale(${g.s.toFixed(4)})`}>
       <g transform={bodyTf(g.bodyK ?? 1)}>
       {arms === 'back' ? <g>{armA}{armB}</g> : null}
-      <Tube d={legD(g, -1)} w={30} fill={body} />
+      {g.noLegs ? null : <g><Tube d={legD(g, -1)} w={30} fill={body} />
       <ellipse cx={g.fA[0] - 2} cy={g.fA[1] + 5} rx={23} ry={9.5} fill={body} stroke={INK} strokeWidth={6} />
       <Tube d={legD(g, 1)} w={30} fill={body} />
-      <ellipse cx={g.fB[0] + 2} cy={g.fB[1] + 5} rx={23} ry={9.5} fill={body} stroke={INK} strokeWidth={6} />
+      <ellipse cx={g.fB[0] + 2} cy={g.fB[1] + 5} rx={23} ry={9.5} fill={body} stroke={INK} strokeWidth={6} /></g>}
       <path d={torsoD(47, -112, 13)} fill={body} stroke={INK} strokeWidth={6.5} strokeLinejoin="round" />
       {(g.shine ?? 0) > 0.01 ? <path d="M -30 -96 Q -36 -60 -28 -24" stroke="#FFFFFF" strokeWidth={9} fill="none" strokeLinecap="round" opacity={g.shine} /> : null}
       {g.noHead ? <g><ellipse cx={0} cy={-114} rx={24} ry={9} fill={SKIN_PINK} stroke={INK} strokeWidth={5} />

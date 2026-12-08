@@ -6,7 +6,7 @@ One-off outside the niche at the user's request (2026-12-04): videos/foolsmate (
 black) - compare its numbers with the animal powers before doing more topics like it.
 WIDER "WHAT IF" TEST (the user, 2026-12-08: "we need a new niche that more people are gonna watch" -> "test that" -> "make as many as
 you can before 10am"): research/2026-12-08-findings.md - the big small-channel what-if Shorts are about YOUR body and the world (real
-superpowers, "X disappeared for 5 seconds", falling through the Earth), not animal anatomy. 16 test Shorts made 2026-12-08, same kit,
+superpowers, "X disappeared for 5 seconds", falling through the Earth), not animal anatomy. 17 test Shorts made 2026-12-08, same kit,
 style and rules (PLAN.md "W" list, upload one a day). Compare their swipe % / average % viewed / views with the animal powers before
 switching the channel's niche; until then animals stay one lane inside the wider "what if".
 

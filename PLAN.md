@@ -35,6 +35,7 @@ Upload one a day in this order (strongest wishes first, types mixed); compare wi
 - [x] W15. What if all the ice on Earth melted? - made: icemelt/renders/icemelt-1080x1920.mp4
 - [x] W16. What if you fell out of a plane without a parachute? - made: freefall/renders/freefall-1080x1920.mp4
 - [x] W17. What if you drank too much water? - made: water/renders/water-1080x1920.mp4
+- [x] W18. What if you held in a sneeze? - made: sneeze/renders/sneeze-1080x1920.mp4
 
 ## UP NEXT (screened 2026-11-19 with the PREMISE SCREEN in CLAUDE.md, Growth) - do these first, in this order
 Each passed WISH -> BACKFIRE -> ICON -> FEEL IT NOW -> SHOW IT -> NUMBER on a quick check; still verify every fact

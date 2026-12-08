@@ -37,6 +37,7 @@ Upload one a day in this order (strongest wishes first, types mixed); compare wi
 - [x] W17. What if you drank too much water? - made: water/renders/water-1080x1920.mp4
 - [x] W18. What if you held in a sneeze? - made: sneeze/renders/sneeze-1080x1920.mp4
 - [x] W19. What if you stared at the sun? - made: sun/renders/sun-1080x1920.mp4
+- [x] W20. What if you stood perfectly still for too long? - made: standstill/renders/standstill-1080x1920.mp4
 
 ## UP NEXT (screened 2026-11-19 with the PREMISE SCREEN in CLAUDE.md, Growth) - do these first, in this order
 Each passed WISH -> BACKFIRE -> ICON -> FEEL IT NOW -> SHOW IT -> NUMBER on a quick check; still verify every fact

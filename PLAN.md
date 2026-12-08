@@ -359,6 +359,18 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   again); swim-speed ladder (fish speeds unreliable, cavitation pain only in press); bite-force ladder (the "one set of teeth" catch a
   third time); fly-fast ladder (peregrine g only modelled); mongoose venom immunity (no hurt); eagle eyes (owl's catch). NEXT: the last
   uploads are then eat (stomach), cold (cells) and sonar (ears) - a single with eyes / hands / legs; no ladder next.
+- [x] U46. (made 2026-12-08, the user: "next idea": dive/renders/dive-1080x1920.mp4 - upload about 20 h after the eat ladder, ideally
+  with another single in between: the eat ladder has a blue whale rung) What if you could dive like a sperm whale? WISH: dive to the
+  deep ocean on one breath. BACKFIRE: at a kilometer down the water squeezes the air in you ~100x; the whale's chest folds and its lungs
+  collapse on purpose, your stiff ribs can't - the deep sea would crush your lungs; breath-hold divers already cough up blood from lung
+  squeeze at a few dozen meters (DAN 2023 survey, mean 43 m). Frame 0 he dives head first beside a smug sperm whale (SPLASH); 2.42
+  close-up CRUNCH, the air bursts out; DEPTH 0 -> 1,000 M + squid CHOMP; beach ball SQUEEZE x1 -> x100 to a marble (laugh); X-RAY: SPERM
+  WHALE (hinged ribs FOLD IN, LUNGS FLAT); X-RAY: YOU (STIFF RIBS, CRACK); gauge ~40 M vs 1000 M, COUGH, BLOOD; GULP at the surface and
+  dives = frame 0.
+- Screened 2026-12-08 (dive day): sperm whale dive (made, U46); eagle / mantis shrimp eyes (no body hurt); kangaroo, cheetah (no body
+  hurt); crocodile bite (teeth a 5th time); pit-viper heat vision ("it doesn't work"); horned-lizard blood squirt (no wish); penguin salt
+  gland (weak wish). NEXT: the last uploads are then dive (lungs, chest), eat (stomach) and frog claws (hands) - eyes or legs if a body
+  backfire turns up, or a ladder (two singles since the eat ladder by then).
 - [x] U45. (made 2026-12-07, the user: "next idea": frogclaws/renders/frogclaws-1080x1920.mp4 - upload about 20 h after the cold
   ladder, before the eat ladder: the single between the two ladders) What if you had a horror frog's claws? WISH: claws that pop out of your hands (the Wolverine wish). BACKFIRE: the claws are
   bare bone (no keratin) on toes II-V of each hind foot (8); a muscle pulls each one loose from a little nodule and it pierces the skin

@@ -370,7 +370,7 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   basilisk lizard run on water ("it doesn't work" catch); eagle / mantis shrimp eyes (no body hurt); cat claws (no verified backfire);
   kangaroo legs (no body hurt); strength ladder (repeats the dung beetle). NEXT: the last uploads are then eat (stomach), frog claws
   (hands) and cold (cells) - a single with eyes, legs or breath; no ladder next.
-- [x] U46. (made 2026-12-08, the user: "next idea": hopper/renders/hopper-1080x1920.mp4 - upload about 20 h after the eat ladder;
+- [x] U46. (made 2026-12-08, the user: "next idea": hopper/renders/hopper-1080x1920.mp4 (21.8 s, 60 fps, -21.0 LUFS) - upload about 20 h after the eat ladder;
   frame 0 both launch off the lawn on bug legs (BOING); 2.58 CRUNCH X-ray close-up; ruler 115x ITS LENGTH; 200 m tower; G-meter 400 vs
   ejection seat 20 G; X-ray pilots 1 IN 4; tiny bug EASY; FOLD gag; ONE MORE = frame 0) What if you could jump like a froghopper? WISH: super jump (single).
   BACKFIRE: it takes off at about 400 g (Burrows 2003); ejection seats at 15-25 g crack the spine of about one pilot in four - the

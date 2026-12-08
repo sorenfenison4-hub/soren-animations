@@ -393,6 +393,14 @@ were not). One a day at most, no same body part / animal within 3 uploads (CLAUD
   basilisk lizard run on water ("it doesn't work" catch); eagle / mantis shrimp eyes (no body hurt); cat claws (no verified backfire);
   kangaroo legs (no body hurt); strength ladder (repeats the dung beetle). NEXT: the last uploads are then eat (stomach), frog claws
   (hands) and cold (cells) - a single with eyes, legs or breath; no ladder next.
+- [x] U46. (made 2026-12-08, the user: "next idea": hopper/renders/hopper-1080x1920.mp4 (21.8 s, 60 fps, -21.0 LUFS) - upload about 20 h after the eat ladder;
+  frame 0 both launch off the lawn on bug legs (BOING); 2.58 CRUNCH X-ray close-up; ruler 115x ITS LENGTH; 200 m tower; G-meter 400 vs
+  ejection seat 20 G; X-ray pilots 1 IN 4; tiny bug EASY; FOLD gag; ONE MORE = frame 0) What if you could jump like a froghopper? WISH: super jump (single).
+  BACKFIRE: it takes off at about 400 g (Burrows 2003); ejection seats at 15-25 g crack the spine of about one pilot in four - the
+  takeoff alone would break your back. 70 cm = over 100x its 6 mm length -> 200 m for you. ICON is the weak check.
+- Screened 2026-12-08 (froghopper day): froghopper jump (U46); bee UV eyes (weak wish, shaky link); eagle eyes (no hurt); electric
+  eel (self-shock open); chameleon colour (social, not body); naked mole rat (right after the breath ladder); water strider and
+  crocodile bite (no body hurt / "it doesn't work").
 - [x] U42. (made 2026-12-05, another session, the user: "next idea": sonar/renders/sonar-1080x1920.mp4 - upload about 20 h after the
   moose) What if you could see in the dark like a bat? WISH: see in total darkness with sound (echolocation). BACKFIRE: bat calls
   pass 140 dB at 10 cm from the mouth (Surlykke & Kalko 2008, PLoS ONE) - louder than a rock concert, right by your ears; bats tighten a

@@ -99,9 +99,12 @@ base = ["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-i", os.path.join("f
         "-i", os.path.join("audio", "mix.m4a")]
 enc = ["-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "copy", "-t", f"{dur:.3f}",
        "-movflags", "+faststart"]
-subprocess.run(base + enc + [os.path.join("out", "final_nocaptions.mp4")], check=True)
+from PIL import Image as _Im
+_w = _Im.open(os.path.join("frames", sorted(os.listdir("frames"))[0])).size[0]
+UP = "" if _w >= 1080 else "hqdn3d=1.5:1.5:4:4,scale=1080:1920:flags=lanczos,"
+subprocess.run(base + (["-vf", UP.rstrip(",")] if UP else []) + enc + [os.path.join("out", "final_nocaptions.mp4")], check=True)
 if not o.no_captions:
-    subprocess.run(base + ["-vf", "ass=captions.ass"] + enc + [os.path.join("out", "final.mp4")], check=True)
+    subprocess.run(base + ["-vf", UP + "ass=captions.ass"] + enc + [os.path.join("out", "final.mp4")], check=True)
 # 4. phone copy (under ~25 MB so it can be sent to a phone)
 src_v = os.path.join("out", "final.mp4" if not o.no_captions else "final_nocaptions.mp4")
 vbr = max(800, int(25 * 8 * 1024 / dur) - 160)

@@ -1,0 +1,366 @@
+[
+ {
+  "t": 0.0,
+  "name": "whoosh",
+  "vol": 1.0,
+  "shot": 1
+ },
+ {
+  "t": 0.18,
+  "name": "thud",
+  "vol": 0.7,
+  "shot": 1
+ },
+ {
+  "t": 2.307,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 3
+ },
+ {
+  "t": 2.557,
+  "name": "snore",
+  "vol": 0.6,
+  "shot": 3
+ },
+ {
+  "t": 3.209,
+  "name": "rise",
+  "vol": 0.7,
+  "shot": 4
+ },
+ {
+  "t": 4.632,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 5
+ },
+ {
+  "t": 5.065,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 6
+ },
+ {
+  "t": 5.323,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 7
+ },
+ {
+  "t": 5.523,
+  "name": "crowd",
+  "vol": 0.4,
+  "dur": 0.5,
+  "shot": 7
+ },
+ {
+  "t": 5.89,
+  "name": "snore",
+  "vol": 1.0,
+  "shot": 8
+ },
+ {
+  "t": 8.53,
+  "name": "crickets",
+  "vol": 0.5,
+  "dur": 1.2,
+  "shot": 10
+ },
+ {
+  "t": 9.245,
+  "name": "snore",
+  "vol": 0.7,
+  "shot": 11
+ },
+ {
+  "t": 10.38,
+  "name": "clink",
+  "vol": 0.7,
+  "shot": 12
+ },
+ {
+  "t": 10.852,
+  "name": "clink",
+  "vol": 0.4,
+  "shot": 13
+ },
+ {
+  "t": 11.032,
+  "name": "clink",
+  "vol": 0.4,
+  "shot": 13
+ },
+ {
+  "t": 11.212,
+  "name": "clink",
+  "vol": 0.4,
+  "shot": 13
+ },
+ {
+  "t": 11.392,
+  "name": "clink",
+  "vol": 0.4,
+  "shot": 13
+ },
+ {
+  "t": 12.558,
+  "name": "buzzer",
+  "vol": 0.6,
+  "shot": 15
+ },
+ {
+  "t": 13.66,
+  "name": "click",
+  "vol": 0.5,
+  "shot": 16
+ },
+ {
+  "t": 14.839,
+  "name": "alarm",
+  "vol": 0.4,
+  "dur": 0.6,
+  "shot": 18
+ },
+ {
+  "t": 15.639,
+  "name": "whoosh",
+  "vol": 0.6,
+  "shot": 18
+ },
+ {
+  "t": 16.297,
+  "name": "cheer",
+  "vol": 0.4,
+  "dur": 1.0,
+  "shot": 19
+ },
+ {
+  "t": 17.846,
+  "name": "crowd",
+  "vol": 0.6,
+  "dur": 1.0,
+  "shot": 20
+ },
+ {
+  "t": 18.948,
+  "name": "footsteps",
+  "vol": 0.6,
+  "dur": 0.8,
+  "shot": 21
+ },
+ {
+  "t": 22.527,
+  "name": "rise",
+  "vol": 0.8,
+  "shot": 24
+ },
+ {
+  "t": 23.15,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 25
+ },
+ {
+  "t": 23.568,
+  "name": "snore",
+  "vol": 1.0,
+  "shot": 26
+ },
+ {
+  "t": 24.418,
+  "name": "snore",
+  "vol": 0.8,
+  "shot": 26
+ },
+ {
+  "t": 25.25,
+  "name": "gasp",
+  "vol": 0.6,
+  "shot": 27
+ },
+ {
+  "t": 27.194,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 29
+ },
+ {
+  "t": 27.529,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 30
+ },
+ {
+  "t": 28.297,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 31
+ },
+ {
+  "t": 28.98,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 32
+ },
+ {
+  "t": 29.13,
+  "name": "thud",
+  "vol": 0.7,
+  "shot": 32
+ },
+ {
+  "t": 30.334,
+  "name": "thud",
+  "vol": 0.6,
+  "shot": 33
+ },
+ {
+  "t": 31.377,
+  "name": "whoosh",
+  "vol": 0.6,
+  "shot": 35
+ },
+ {
+  "t": 31.877,
+  "name": "splat",
+  "vol": 0.7,
+  "shot": 35
+ },
+ {
+  "t": 34.422,
+  "name": "rise",
+  "vol": 0.5,
+  "shot": 39
+ },
+ {
+  "t": 35.128,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 40
+ },
+ {
+  "t": 35.343,
+  "name": "crickets",
+  "vol": 0.6,
+  "dur": 1.6,
+  "shot": 41
+ },
+ {
+  "t": 35.643,
+  "name": "snore",
+  "vol": 0.4,
+  "shot": 41
+ },
+ {
+  "t": 38.205,
+  "name": "crickets",
+  "vol": 0.5,
+  "dur": 1.0,
+  "shot": 43
+ },
+ {
+  "t": 39.626,
+  "name": "door",
+  "vol": 1.0,
+  "shot": 44
+ },
+ {
+  "t": 40.324,
+  "name": "footsteps",
+  "vol": 0.6,
+  "dur": 1.2,
+  "shot": 45
+ },
+ {
+  "t": 41.303,
+  "name": "coin",
+  "vol": 0.8,
+  "shot": 46
+ },
+ {
+  "t": 41.503,
+  "name": "cashier",
+  "vol": 0.5,
+  "shot": 46
+ },
+ {
+  "t": 43.201,
+  "name": "snore",
+  "vol": 1.0,
+  "shot": 48
+ },
+ {
+  "t": 44.035,
+  "name": "snort",
+  "vol": 0.7,
+  "shot": 49
+ },
+ {
+  "t": 45.962,
+  "name": "ding",
+  "vol": 0.7,
+  "shot": 51
+ },
+ {
+  "t": 49.763,
+  "name": "rise",
+  "vol": 1.0,
+  "shot": 53
+ },
+ {
+  "t": 50.363,
+  "name": "wind",
+  "vol": 0.8,
+  "dur": 0.7,
+  "shot": 54
+ },
+ {
+  "t": 51.174,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 55
+ },
+ {
+  "t": 51.254,
+  "name": "coin",
+  "vol": 0.6,
+  "shot": 55
+ },
+ {
+  "t": 51.621,
+  "name": "snore",
+  "vol": 1.0,
+  "shot": 56
+ },
+ {
+  "t": 52.521,
+  "name": "snore",
+  "vol": 0.8,
+  "shot": 56
+ },
+ {
+  "t": 52.958,
+  "name": "cheer",
+  "vol": 1.0,
+  "shot": 57
+ },
+ {
+  "t": 53.058,
+  "name": "confetti",
+  "vol": 1.0,
+  "shot": 57
+ },
+ {
+  "t": 54.758,
+  "name": "sparkle",
+  "vol": 1.0,
+  "shot": 58
+ },
+ {
+  "t": 56.832,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 61
+ }
+]

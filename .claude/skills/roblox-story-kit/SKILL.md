@@ -29,13 +29,24 @@ The kit's code lives next to this file; videos are made in a separate **workspac
 Read `PLAYBOOK.md` in the workspace before writing anything: the numbers to hit, beat sheet,
 hook checklist, shot grammar, camera, acting, captions and sound rules distilled from 9 popular
 reference videos. Worked examples: `videos/laugh_float/shots.py` (73 shots, 88s, "laughing makes
-you float") and `videos/sneeze_teleport/shots.py` (66 shots, 71s, "sneezing teleports you").
+you float"), `videos/yawn_sleep/shots.py` (61 shots, 57s, "if you see someone yawn you fall asleep";
+instanced crowds that topple row by row, Zzz text, a bank, a robber, a money bag) and `videos/sneeze_teleport/shots.py` (66 shots, 71s, "sneezing teleports you").
 Copy their style. They ship with their voice already processed, so
 `$PY tools/blend.py sneeze_teleport final` then `$PY tools/finish.py sneeze_teleport` makes a real
 video with no ElevenLabs credits: a good first test if the user wants to see the system work.
 
 Stories must be original: our own characters, our own sets, no real Roblox UI, logos, avatars,
 game sounds or copied plots of other creators' videos.
+
+## Cloud session (Linux, no GPU) - tested 2026-12-14
+- Blender: `curl -L https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz | tar xJ -C ~/blender`,
+  put its path in `config.json` as `"blender"`, and `apt-get install -y libegl1 libegl-mesa0 libgles2` (EEVEE runs on
+  software OpenGL). Setup's music download fails there: copy a bed into `music/` (e.g. `kit/public/library/music/happy.mp3`).
+- Full quality (100 %, 24 samples) is ~110 s a frame on 4 CPUs. Render finals at 720p with 2 samples:
+  `RS_PCT=67 $PY tools/blend.py <slug> final all 2` (~5 s a frame, ~2.5 h for 57 s); `finish.py` denoises and upscales
+  frames narrower than 1080 to 1080x1920 automatically. Start it detached (`setsid nohup ... &`) so it outlives the tool timeout.
+- The config voice `skghcThhrhzKre1Ny7M7` is not in the user's ElevenLabs account; yawn_sleep used James
+  (`c1rY2UegY9FCAFayo2PO`, eleven_v4) through the connector, ~660 credits for 245 words.
 
 ## The pipeline
 

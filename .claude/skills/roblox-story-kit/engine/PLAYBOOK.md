@@ -116,7 +116,7 @@ weather tied to feelings, body swap by handshake, limited daily powers, wealth =
 living on the sun.
 
 Made so far: `laugh_float` (laughing makes you float, 88s), `sneeze_teleport` (sneezing
-teleports you + anything you touch, 71s).
+teleports you + anything you touch, 71s), `yawn_sleep` ("In this town, if you see someone yawn, you fall asleep", 57s).
 Next ideas: hiccups make you shrink; every lie grows your hair a foot; yawning is contagious
 and puts the whole town to sleep; your shadow does what you really want to do; burping swaps
 your voice with the nearest animal; the floor is actually lava one day a year; whatever you

@@ -10,6 +10,10 @@ superpowers, "X disappeared for 5 seconds", falling through the Earth), not anim
 style and rules (PLAN.md "W" list, upload one a day). Compare their swipe % / average % viewed / views with the animal powers before
 switching the channel's niche; until then animals stay one lane inside the wider "what if".
 
+ROBLOX STORIES ARE SEPARATE (the user, 2026-12-14): the `roblox-story-kit` skill (`.claude/skills/roblox-story-kit/`) makes a
+different kind of video, not Soren Animations Shorts. None of the rules below (niche, kit, notebook style, comment bubble, length,
+loop, voice) apply to it - follow that skill's own SKILL.md and PLAYBOOK.md, and keep its videos out of PLAN.md and the results log.
+
 ## How every video is made
 - Use the `cutout-cartoon-shorts` skill (in `.claude/skills/`) and its section 12 daily workflow.
 - Start a new video by copying `kit/` to `videos/<short-name>/` (the kit is a Remotion 4 project: `src/lib/kit.tsx`,

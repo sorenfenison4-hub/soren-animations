@@ -131,6 +131,10 @@ blender_ok = bool(b and ver and ver[0] >= 5)
 # ---- 6. music -----------------------------------------------------------------------------
 mdir = os.path.join(ws, "music")
 have = [f for f in os.listdir(mdir) if f.lower().endswith(AUDIO_EXT)]
+bed = os.path.join(os.path.dirname(os.path.abspath(__file__)), "engine", "music", "suspense_tick.m4a")
+if not have and os.path.exists(bed):
+    shutil.copy(bed, mdir)   # house bed: original suspense track (tools/make_music_suspense.py)
+    have = [f for f in os.listdir(mdir) if f.lower().endswith(AUDIO_EXT)]
 if not have and "--no-music" not in flags and ff and deps_ok:
     print("          downloading the music bed ...")
     subprocess.run([py, "-m", "yt_dlp", "--no-playlist", "-q", "--no-warnings", "-f", "bestaudio", "-x",
@@ -141,7 +145,7 @@ if have:
     say(True, f"music: {have[0]} (sped up 1.5x, same pitch, on every video)")
 else:
     say(None, "no music yet: videos will finish without it",
-        f"put any audio file in {mdir} (the house track is TEMPOREX - Numbers)")
+        f"put any audio file in {mdir} (the house bed is engine/music/suspense_tick.m4a)")
 
 # ---- 7. ElevenLabs --------------------------------------------------------------------------
 if kit.api_key():

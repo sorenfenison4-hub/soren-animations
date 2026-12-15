@@ -1,0 +1,74 @@
+# Roblox animation memory
+
+Everything learned about the Roblox story videos so far. Read this first in any session that makes one.
+These are NOT Soren Animations Shorts: none of the CLAUDE.md Shorts rules apply. Follow the
+`roblox-story-kit` skill (`.claude/skills/roblox-story-kit/SKILL.md` + `engine/PLAYBOOK.md`) and this file.
+
+## House sound (set 2026-12-15 from the reference Short)
+- **Voice:** ElevenLabs "Chase - Digital Content & Storytelling", voice_id `6AeMEyThQGg0j3LDTqnQ`, model
+  `eleven_v4` (now the kit default in `engine/tools/kit.py`, PLAYBOOK §8 and the workspace config). It is the
+  closest library voice to the reference narrator (young American male, fast, suspenseful storytelling);
+  the reference's exact voice is not named anywhere, so this is a match, not the same voice. An old
+  character's quoted line (a grandma) can use a second, older voice. Before: James `c1rY2UegY9FCAFayo2PO`
+  (yawn_sleep). The kit's original id `skghcThhrhzKre1Ny7M7` is not in this ElevenLabs account.
+  Sample: `roblox-videos/samples/voice_chase.mp3` (62 credits, 7.8 s).
+- **Music:** `engine/music/suspense_tick.m4a`, an original 3-minute bed made in code
+  (`engine/tools/make_music_suspense.py`): ticking clock on every beat, low drone, sparse minor piano
+  (Am-F-Dm-E), heartbeat pulse from bar 16, a bell every 16 bars, 84 bpm -> ~126 bpm after the kit's 1.5x
+  tempo. Made in the style of the reference's music (its track is not named, so it can't be reused).
+  `setup.py` copies it into the workspace `music/`; `finish.py` uses the first audio file there, ~13 dB under
+  the voice and ducked. Samples: `roblox-videos/samples/music_sample.mp3`, `voice_plus_music.mp3`.
+
+## Reference Short studied (2026-12-15, vidIQ, 20 credits)
+"In This Town, You Forget Everything When You Turn 12 | Roblox Story" (channel "In This Town", posted
+2026-12-08): 50 s, 873K views, 11.3K likes, 284 comments, 35.6x its channel's median.
+- Hook: the rule line at 0:00 ("In this town, you forget everything the night you turn 12."), the next line
+  makes it personal ("I turned 12 at midnight..."), centred title text at the start, clock-tick sound.
+- Structure: rule -> example (best friend forgot him and owes $5) -> his plan (dog's name written on his arm)
+  -> the threat (lantern men take anyone who still remembers) -> moment of truth (the midnight bell) ->
+  confrontation (a lantern man asks the dog's name, he pretends) -> close call -> twist (grandma pulls his
+  sleeve down: "You blink too much. I've been pretending for 60 years. I'll teach you.").
+- Tone: mysterious / emotional with a warm twist, less slapstick than ours.
+- Captions: 1-4 words at a time, white bold with a black outline, the spoken word in yellow, lower third.
+  (Our kit shows one uppercase word at a time; a yellow active word is worth trying next time.)
+- Narrator young, fast, crisp, compressed; music dark ambient, ~20-25 % under the voice, slightly sped up.
+
+## Made so far
+### yawn_sleep (2026-12-14) - `roblox-videos/yawn_sleep/`
+"In this town, if you see someone yawn, you fall asleep on the spot." 57.0 s, 245 words, 258 wpm after
+processing (68 words by 15 s), 61 shots, 1717 frames at 30 fps, 1080x1920. Files: `yawn_sleep.mp4`
+(captions), `yawn_sleep_nocaptions.mp4`, `script.txt`, `description.txt`. Working files in the skill:
+`engine/videos/yawn_sleep/` (shots.py, words.json, sentences.json, cues.json, voice.wav).
+- Formula: rule + result at once (whole town asleep at the mayor's speech) -> rule -> 3 society examples
+  (no boring lessons, pilots drink ten coffees, grandma banned from golf) -> "But" pivot (up until 4 a.m.)
+  -> chain reaction ladder (mayor, front row, street, dog, pigeon, best friend Leo) -> robber -> "Then I
+  noticed something" (the rule as a weapon) -> payoff -> button (the mayor yawns again).
+- Voice: James, ~660 ElevenLabs credits (657 actual) for 245 words; `voice_run.py --speed 1.15`,
+  `tighten.py --max-gap 0.45`, `retempo.py --wpm 258`.
+- Built: town set with stage, podium, mic and banner; bank with opening doors; house; instanced crowd rows
+  (ROWS = -28..-43); `fall()` / `lie()` (rotation x -95 -> -89), `zzz()` text Z's, `yawn()`; robber in
+  stripes with a money bag; cop; medal. New textures (`engine/tools/make_textures_yawn.py`, copied to
+  `engine/assets/tex/`): banner_speech, bank_sign, no_golf, tv_golf, clock_400, game_screen, dollar,
+  chalk_boring. New sound: `engine/sfx/snore.wav` (synthesized; pack.json gain -3).
+- Fixes the preview needed: cameras inside the crowd / podium, hats over the mayor's face, dim blue light
+  (`W.sun(3.5)` in the town set); missing imports `from rbx.sets import wood, planks`, `from rbx.story import _live`.
+- The user said "that was great".
+
+## Making one in this cloud container (no GPU) - what works
+- Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
+  `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.
+- Workspace `/root/RobloxStories` (made by `setup.py`, pointer in `~/.roblox-story-kit.json`, python
+  `/root/RobloxStories/.venv/bin/python`). The container is wiped between sessions: re-run setup.
+- Render times: full quality ~110 s/frame (too slow); `RS_PCT=67 ... final all 2` ~5 s/frame (crowd shots
+  slower) -> ~2.5 h for a 57 s video; `finish.py` denoises and upscales 720p frames to 1080x1920.
+- Start long renders detached (`setsid nohup ... & disown`); the container restarted twice mid-render and
+  killed waiters. Frames survive: resume by shot range (`final 37-61`).
+- yt-dlp hits YouTube's sign-in check (music download, reference videos): don't bypass it; study references
+  with vidIQ (metadata 5, transcript 5, watch 10 credits).
+- Local Blender over Remote Control didn't connect (no shared folders were listed); the cloud path works.
+
+## Rules from the user
+- Roblox videos are separate from Soren Animations (2026-12-14); keep them out of PLAN.md and the results log.
+- Openings start with "In this town, ..." (2026-12-14).
+- Give the credit cost before starting a video when asked; one video only when asked ("don't make another").
+- Stories must be original: learn the pattern from references, never copy their plot, Roblox logos/UI or sounds.

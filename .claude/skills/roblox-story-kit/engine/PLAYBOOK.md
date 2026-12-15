@@ -102,12 +102,15 @@ on screen from the word's start until the next word. Font: Montserrat Black (Seg
 stand-in). Keep faces and signs in the upper half, captions own the lower third.
 
 ## 8. Sound
-- Voice: ElevenLabs voice `skghcThhrhzKre1Ny7M7`, model `eleven_v4`. Then
+- Voice: ElevenLabs "Chase - Digital Content & Storytelling" `6AeMEyThQGg0j3LDTqnQ` (young American
+  storyteller, the closest library match to the "In This Town" reference), model `eleven_v4`; an old
+  character's quoted line can use a second, older voice. Then
   `tools/voice_run.py` (speed up, cut silences to ~0.10s inside sentences and ~0.22s between
   sentences, then timestamp). Target 255-280 wpm after processing.
 - SFX on every onomatopoeia, every impact, every whoosh/whip pan, every reveal (riser or
   sting). Library in `sfx/`, new sounds via ElevenLabs `eleven_text_to_sound_v2`.
-- Music: TEMPOREX "Numbers" (setup.py downloads it), sped up 1.5x at the same pitch, ~14 dB
+- Music: `music/suspense_tick.m4a` (original: clock tick, low drone, sparse minor piano, heartbeat
+  pulse, a bell every 16 bars; remake with `tools/make_music_suspense.py`), sped up 1.5x at the same pitch, ~14 dB
   under the voice and ducked while it talks (`tools/mix.py`).
 
 ## 9. Story ideas bank (format: everyday thing + one impossible rule)

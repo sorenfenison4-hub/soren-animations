@@ -131,21 +131,11 @@ blender_ok = bool(b and ver and ver[0] >= 5)
 # ---- 6. music -----------------------------------------------------------------------------
 mdir = os.path.join(ws, "music")
 have = [f for f in os.listdir(mdir) if f.lower().endswith(AUDIO_EXT)]
-bed = os.path.join(os.path.dirname(os.path.abspath(__file__)), "engine", "music", "suspense_tick.m4a")
-if not have and os.path.exists(bed):
-    shutil.copy(bed, mdir)   # house bed: original suspense track (tools/make_music_suspense.py)
-    have = [f for f in os.listdir(mdir) if f.lower().endswith(AUDIO_EXT)]
-if not have and "--no-music" not in flags and ff and deps_ok:
-    print("          downloading the music bed ...")
-    subprocess.run([py, "-m", "yt_dlp", "--no-playlist", "-q", "--no-warnings", "-f", "bestaudio", "-x",
-                    "--audio-format", "m4a", "-o", os.path.join(mdir, "music.%(ext)s"),
-                    kit.DEFAULTS["music_url"]], capture_output=True, text=True)
-    have = [f for f in os.listdir(mdir) if f.lower().endswith(AUDIO_EXT)]
 if have:
-    say(True, f"music: {have[0]} (sped up 1.5x, same pitch, on every video)")
+    say(True, f"music: {have[0]} (sped up, same pitch, on every video)")
 else:
-    say(None, "no music yet: videos will finish without it",
-        f"put any audio file in {mdir} (the house bed is engine/music/suspense_tick.m4a)")
+    say(None, "no music yet: the house bed is Fallen Down by Toby Fox",
+        f"put the user's own copy of it in {mdir} (any name containing 'fallen', e.g. fallen_down.mp3)")
 
 # ---- 7. ElevenLabs --------------------------------------------------------------------------
 if kit.api_key():

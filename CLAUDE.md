@@ -13,7 +13,7 @@ switching the channel's niche; until then animals stay one lane inside the wider
 ROBLOX STORIES ARE SEPARATE (the user, 2026-12-14): the `roblox-story-kit` skill (`.claude/skills/roblox-story-kit/`) makes a
 different kind of video, not Soren Animations Shorts. None of the rules below (niche, kit, notebook style, comment bubble, length,
 loop, voice) apply to it - follow that skill's own SKILL.md and PLAYBOOK.md, and keep its videos out of PLAN.md and the results log.
-Roblox memory (everything learned, house voice + music, the reference Short studied): `roblox-videos/MEMORY.md` - read it first.
+Roblox memory (everything learned, house voice = Adam sped up + pitched up, house music = Fallen Down by Toby Fox): `roblox-videos/MEMORY.md` - read it first.
 
 ## How every video is made
 - Use the `cutout-cartoon-shorts` skill (in `.claude/skills/`) and its section 12 daily workflow.

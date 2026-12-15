@@ -38,12 +38,12 @@ video with no ElevenLabs credits: a good first test if the user wants to see the
 Stories must be original: our own characters, our own sets, no real Roblox UI, logos, avatars,
 game sounds or copied plots of other creators' videos.
 
-Read `roblox-videos/MEMORY.md` (repo root) first: house voice (Chase), house music bed, past videos, lessons.
+Read `roblox-videos/MEMORY.md` (repo root) first: house voice (Adam, sped up + pitched up), house music (Fallen Down by Toby Fox), past videos, lessons.
 
 ## Cloud session (Linux, no GPU) - tested 2026-12-14
 - Blender: `curl -L https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz | tar xJ -C ~/blender`,
   put its path in `config.json` as `"blender"`, and `apt-get install -y libegl1 libegl-mesa0 libgles2` (EEVEE runs on
-  software OpenGL). Setup copies the house bed `engine/music/suspense_tick.m4a` into `music/`.
+  software OpenGL). The music bed (Fallen Down by Toby Fox) is not in the repo: the user supplies the file, put it in `music/`.
 - Full quality (100 %, 24 samples) is ~110 s a frame on 4 CPUs. Render finals at 720p with 2 samples:
   `RS_PCT=67 $PY tools/blend.py <slug> final all 2` (~5 s a frame, ~2.5 h for 57 s); `finish.py` denoises and upscales
   frames narrower than 1080 to 1080x1920 automatically. Start it detached (`setsid nohup ... &`) so it outlives the tool timeout.
@@ -72,7 +72,7 @@ Read `roblox-videos/MEMORY.md` (repo root) first: house voice (Chase), house mus
    Library, or pick their own voice and put its id in `config.json`.
 3. **Voice processing** (from the workspace):
    ```
-   $PY tools/voice_run.py --video <slug> --voice videos/<slug>/audio/raw.mp3 --speed 1.15
+   $PY tools/voice_run.py --video <slug> --voice videos/<slug>/audio/raw.mp3 --speed 1.25 --pitch 1.12
    $PY tools/tighten.py <slug> --max-gap 0.45
    $PY tools/retempo.py <slug> --wpm 258
    ```
@@ -118,8 +118,8 @@ Read `roblox-videos/MEMORY.md` (repo root) first: house voice (Chase), house mus
    laptop GPU (~1h for 80s), much slower without a GPU; never run two finals at once.
 8. **Finish**: `$PY tools/finish.py <slug>` mixes voice + SFX + music, burns one-word captions,
    writes `out/final.mp4`, `out/final_nocaptions.mp4` and `out/final_phone.mp4` (720p, ~25 MB,
-   small enough to send to a phone). Music: the first audio file in `music/` (setup downloads
-   TEMPOREX "Numbers"), sped up 1.5x at the same pitch, ~14 dB under the voice and ducked while
+   small enough to send to a phone). Music: Fallen Down by Toby Fox (a file in `music/` whose
+   name contains "fallen" wins, else the first audio file; the user supplies it), sped up 1.5x at the same pitch, ~14 dB under the voice and ducked while
    it talks. `--music-mode speed` pitches it up instead; `--no-music` skips it.
 9. **QA the final file**, not just previews: a contact sheet of the real encode
    (`ffmpeg -i videos/<slug>/out/final.mp4 -vf "fps=1/1.8,scale=216:384,tile=10x4" -frames:v 1 videos/<slug>/qa.jpg`).

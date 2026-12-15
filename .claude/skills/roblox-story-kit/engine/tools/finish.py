@@ -37,7 +37,8 @@ if not src and not o.no_music:
     mdir = os.path.join(STUDIO, "music")
     cands = sorted(f for f in glob.glob(os.path.join(mdir, "*"))
                    if os.path.splitext(f)[1].lower() in (".mp3", ".wav", ".m4a", ".mp4", ".aac", ".ogg", ".flac", ".webm"))
-    src = cands[0] if cands else ""
+    fallen = [f for f in cands if "fallen" in os.path.basename(f).lower()]   # house bed: Fallen Down (Toby Fox)
+    src = (fallen or cands or [""])[0]
 for f in glob.glob(os.path.join(adir, "music.*")):
     os.remove(f)
 if src and not o.no_music:

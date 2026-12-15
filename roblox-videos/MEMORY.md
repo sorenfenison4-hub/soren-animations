@@ -4,20 +4,17 @@ Everything learned about the Roblox story videos so far. Read this first in any 
 These are NOT Soren Animations Shorts: none of the CLAUDE.md Shorts rules apply. Follow the
 `roblox-story-kit` skill (`.claude/skills/roblox-story-kit/SKILL.md` + `engine/PLAYBOOK.md`) and this file.
 
-## House sound (set 2026-12-15 from the reference Short)
-- **Voice:** ElevenLabs "Chase - Digital Content & Storytelling", voice_id `6AeMEyThQGg0j3LDTqnQ`, model
-  `eleven_v4` (now the kit default in `engine/tools/kit.py`, PLAYBOOK §8 and the workspace config). It is the
-  closest library voice to the reference narrator (young American male, fast, suspenseful storytelling);
-  the reference's exact voice is not named anywhere, so this is a match, not the same voice. An old
-  character's quoted line (a grandma) can use a second, older voice. Before: James `c1rY2UegY9FCAFayo2PO`
-  (yawn_sleep). The kit's original id `skghcThhrhzKre1Ny7M7` is not in this ElevenLabs account.
-  Sample: `roblox-videos/samples/voice_chase.mp3` (62 credits, 7.8 s).
-- **Music:** `engine/music/suspense_tick.m4a`, an original 3-minute bed made in code
-  (`engine/tools/make_music_suspense.py`): ticking clock on every beat, low drone, sparse minor piano
-  (Am-F-Dm-E), heartbeat pulse from bar 16, a bell every 16 bars, 84 bpm -> ~126 bpm after the kit's 1.5x
-  tempo. Made in the style of the reference's music (its track is not named, so it can't be reused).
-  `setup.py` copies it into the workspace `music/`; `finish.py` uses the first audio file there, ~13 dB under
-  the voice and ducked. Samples: `roblox-videos/samples/music_sample.mp3`, `voice_plus_music.mp3`.
+## House sound (the user, 2026-12-15 - every Roblox video)
+- **Voice:** ElevenLabs "Adam - Dominant, Firm", voice_id `pNInz6obpgDQGcFmaJgB` (the premade Adam), model
+  `eleven_v4`, SPED UP AND PITCHED UP: `tools/voice_run.py --speed 1.25 --pitch 1.12` (pitch 1.12 = about two
+  semitones higher; 1.08 is subtler, 1.18 squeakier). Kit default in `engine/tools/kit.py`, PLAYBOOK §8 and the
+  workspace config. (There is also a "professional" copy of Adam, `eGSd0uV8dNQnZuEEX9lu`, a bit deeper.)
+  Samples: `roblox-videos/samples/adam_raw.mp3` and `adam_fast_pitch1.08/1.12/1.18.mp3` (62 credits).
+  Earlier voices: James `c1rY2UegY9FCAFayo2PO` (yawn_sleep); Chase was tried briefly and replaced.
+- **Music:** "Fallen Down" by Toby Fox on every video. It is NOT in the repo, and it can't be downloaded here
+  (YouTube's sign-in check). The user supplies the file: put it in the workspace `music/` with "fallen" in the
+  name (e.g. `fallen_down.mp3`); `finish.py` picks it first, speeds it up 1.5x at the same pitch, ~13 dB under
+  the voice and ducked. It's a copyrighted track, so YouTube may put a Content ID claim on the video.
 
 ## Reference Short studied (2026-12-15, vidIQ, 20 credits)
 "In This Town, You Forget Everything When You Turn 12 | Roblox Story" (channel "In This Town", posted
@@ -31,7 +28,7 @@ These are NOT Soren Animations Shorts: none of the CLAUDE.md Shorts rules apply.
 - Tone: mysterious / emotional with a warm twist, less slapstick than ours.
 - Captions: 1-4 words at a time, white bold with a black outline, the spoken word in yellow, lower third.
   (Our kit shows one uppercase word at a time; a yellow active word is worth trying next time.)
-- Narrator young, fast, crisp, compressed; music dark ambient, ~20-25 % under the voice, slightly sped up.
+- Narrator young, fast, crisp, compressed; music ~20-25 % under the voice, slightly sped up.
 
 ## Made so far
 ### yawn_sleep (2026-12-14) - `roblox-videos/yawn_sleep/`

@@ -9,12 +9,12 @@ SYSTEM = platform.system()  # Windows / Darwin / Linux
 
 DEFAULTS = {
     "blender": "",                        # Blender executable; empty = auto-detect
-    "voice_id": "6AeMEyThQGg0j3LDTqnQ",   # ElevenLabs narrator: Chase - Digital Content & Storytelling (closest to the reference Short, 2026-12-15)
+    "voice_id": "pNInz6obpgDQGcFmaJgB",   # ElevenLabs narrator: Adam - Dominant, Firm (the user, 2026-12-15); voice_run.py speeds it up and pitches it up
     "tts_model": "eleven_v4",
     "sfx_model": "eleven_text_to_sound_v2",
     "whisper_python": "",                 # a python that has faster-whisper; empty = the python running the tool
     "whisper_model": "medium.en",
-    "music_url": "https://www.youtube.com/watch?v=ecvbCDTcAco",  # old bed (TEMPOREX - Numbers); setup now copies engine/music/suspense_tick.m4a first
+    "music_url": "",                      # no download: the house bed is Fallen Down (Toby Fox), the user supplies the file
     "music_speed": 1.5,
     "music_mode": "tempo",                # tempo = same pitch, speed = pitched up
     "caption_font": "",                   # empty = Segoe UI Black on Windows, Arial Black elsewhere

@@ -51,6 +51,27 @@ processing (68 words by 15 s), 61 shots, 1717 frames at 30 fps, 1080x1920. Files
   (`W.sun(3.5)` in the town set); missing imports `from rbx.sets import wood, planks`, `from rbx.story import _live`.
 - The user said "that was great".
 
+### superpower (2026-12-15) - `roblox-videos/superpower/`
+"In this town, everyone gets a superpower on their twelfth birthday. Mine was untying shoelaces." 52.9 s,
+227 words, 258 wpm after processing (71 words by 15 s), 53 shots, 1584 frames at 30 fps, 1080x1920, with the
+house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `superpower_nocaptions.mp4`,
+`script.txt`, `description.txt`. Working files: `engine/videos/superpower/`.
+- Formula: result-first hook (the giant already falling behind Eddie) -> rule -> 3 society examples (mom flies
+  to the grocery store, the mailman delivers before you order, grandma's laser eyes banned from bingo) -> the
+  useless power reveal (Leo's laces) + laughter -> rival (Leo, super strength) -> giant ladder (flyers swatted,
+  lasers bounce, the bus thrown back) -> "Then I noticed something" (the giant's laces) -> Timber into the
+  fountain -> Leo admits it -> button: the whole town switches to velcro.
+- Credits: voice ~618 (Adam, house settings), 5 new sounds ~42 (fwip, laser, splash, crash, swat; in
+  `engine/sfx/` + pack.json). New textures: `engine/tools/make_textures_super.py` (bday banner, bingo sign,
+  grocery sign, phone order, bingo card).
+- Built: `shoes()` with torus bow loops and long animated lace strands (untie times per foot), velcro straps;
+  `giant()` (Char at scale 6) with `stomp`/`topple`/`lying`; `sparkle`, world-space laser `beam`, bus held in
+  the giant's hand placed from `shR.matrix_world`; birthday and climax crowds.
+- Fixes the preview needed: missing `from rbx.story import _live`; fast flyers vanish in motion blur (shorter
+  travel); cameras blocked by crowds (leave a gap in the ring toward the lens); the hook first showed the back
+  of Eddie's head - turn him to the camera; sparkle light too bright (600*s, ring instead).
+- Render: `RS_PCT=67 ... final all 2`, ~6 s/frame, ~2.5 h.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

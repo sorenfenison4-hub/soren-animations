@@ -51,6 +51,25 @@ processing (68 words by 15 s), 61 shots, 1717 frames at 30 fps, 1080x1920. Files
   (`W.sun(3.5)` in the town set); missing imports `from rbx.sets import wood, planks`, `from rbx.story import _live`.
 - The user said "that was great".
 
+### hiccup_shrink (2026-12-15) - `roblox-videos/hiccup_shrink/`
+"In this town, every time you hiccup, you shrink to half your size." ~55.9 s, 238 words, 258 wpm after
+processing (69 words by 15 s), 48 shots, 1080x1920. The first video with the house voice (Adam sped up 1.25x and
+pitched up 1.12x, 596 credits for 1194 characters, raw take 87 s -> 55.3 s). No music file was supplied.
+- Formula: rule + result (Eddie pops to half size on picture day) -> 3 society examples (a chained NO SODA vending
+  machine, lunch one crumb at a time, grandpa in a dollhouse since his wedding) -> "But" pivot (Leo's old soda dare)
+  -> ladder (chair, backpack, cat, mouse, pencil) -> the cure (a big scare pops you back) -> chase under the desks,
+  dead end -> "Then I noticed something" (jump into the cat's mouth for the biggest scare) -> pops back with the
+  cat on his head -> photo -> button (Leo drinks the soda: Hic!).
+- Built: `hic()` (body jolt + scale pop with overshoot + poof + HIC! sticker), `grow()`, picture-day room
+  (`photo_room`: backdrop, PICTURE DAY banner, tripod camera with `flash()`, seated class), `school_cat` (W2.cat in
+  grey + an opening mouth with fangs, `cat_mouth`, `cat_head`), garage set, living room with a dollhouse, a chained
+  vending machine, soda can. Textures: `tools/make_textures_hiccup.py`.
+- Lessons: whisper misses short shouted words ("Hic!", "Pop!", "Click!") and spreads them wrongly, and the LAST word can
+  come out zero-length at the very end (V.end then cuts it off). Check `words.json` against the voice envelope and fix
+  start/end by hand before building shots. Root scale on a Char shrinks everything (feet stay on the floor); tiny
+  characters need cameras 0.6-1 unit away, at floor height, lens 22-28. The tripod and the photographer blocked the
+  lens in several shots: `tripod=False` for close shots.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

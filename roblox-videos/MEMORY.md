@@ -11,10 +11,10 @@ These are NOT Soren Animations Shorts: none of the CLAUDE.md Shorts rules apply.
   workspace config. (There is also a "professional" copy of Adam, `eGSd0uV8dNQnZuEEX9lu`, a bit deeper.)
   Samples: `roblox-videos/samples/adam_raw.mp3` and `adam_fast_pitch1.08/1.12/1.18.mp3` (62 credits).
   Earlier voices: James `c1rY2UegY9FCAFayo2PO` (yawn_sleep); Chase was tried briefly and replaced.
-- **Music:** "Fallen Down" by Toby Fox on every video. It is NOT in the repo, and it can't be downloaded here
-  (YouTube's sign-in check). The user supplies the file: put it in the workspace `music/` with "fallen" in the
-  name (e.g. `fallen_down.mp3`); `finish.py` picks it first, speeds it up 1.5x at the same pitch, ~13 dB under
-  the voice and ducked. It's a copyrighted track, so YouTube may put a Content ID claim on the video.
+- **Music:** "Fallen Down" by Toby Fox on EVERY video (the user, 2026-12-15: "remember this because it's for every
+  video"). The user uploaded their copy; it is kept in the repo at `roblox-videos/music/fallen_down.mp3` (150 s), and
+  `setup.py` copies it into the workspace `music/` automatically. `finish.py` picks it first (name contains
+  "fallen"), speeds it up 1.5x at the same pitch, ~13 dB under the voice and ducked. It's a copyrighted track, so YouTube may put a Content ID claim on the video.
 
 ## Reference Short studied (2026-12-15, vidIQ, 20 credits)
 "In This Town, You Forget Everything When You Turn 12 | Roblox Story" (channel "In This Town", posted

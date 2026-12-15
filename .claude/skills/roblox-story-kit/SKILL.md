@@ -43,7 +43,7 @@ Read `roblox-videos/MEMORY.md` (repo root) first: house voice (Adam, sped up + p
 ## Cloud session (Linux, no GPU) - tested 2026-12-14
 - Blender: `curl -L https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz | tar xJ -C ~/blender`,
   put its path in `config.json` as `"blender"`, and `apt-get install -y libegl1 libegl-mesa0 libgles2` (EEVEE runs on
-  software OpenGL). The music bed (Fallen Down by Toby Fox) is not in the repo: the user supplies the file, put it in `music/`.
+  software OpenGL). The music bed (Fallen Down by Toby Fox, the user's own copy) is in the repo at `roblox-videos/music/fallen_down.mp3`; setup.py copies it into the workspace `music/`.
 - Full quality (100 %, 24 samples) is ~110 s a frame on 4 CPUs. Render finals at 720p with 2 samples:
   `RS_PCT=67 $PY tools/blend.py <slug> final all 2` (~5 s a frame, ~2.5 h for 57 s); `finish.py` denoises and upscales
   frames narrower than 1080 to 1080x1920 automatically. Start it detached (`setsid nohup ... &`) so it outlives the tool timeout.
@@ -119,7 +119,7 @@ Read `roblox-videos/MEMORY.md` (repo root) first: house voice (Adam, sped up + p
 8. **Finish**: `$PY tools/finish.py <slug>` mixes voice + SFX + music, burns one-word captions,
    writes `out/final.mp4`, `out/final_nocaptions.mp4` and `out/final_phone.mp4` (720p, ~25 MB,
    small enough to send to a phone). Music: Fallen Down by Toby Fox (a file in `music/` whose
-   name contains "fallen" wins, else the first audio file; the user supplies it), sped up 1.5x at the same pitch, ~14 dB under the voice and ducked while
+   name contains "fallen" wins, else the first audio file; the repo copy in `roblox-videos/music/`), sped up 1.5x at the same pitch, ~14 dB under the voice and ducked while
    it talks. `--music-mode speed` pitches it up instead; `--no-music` skips it.
 9. **QA the final file**, not just previews: a contact sheet of the real encode
    (`ffmpeg -i videos/<slug>/out/final.mp4 -vf "fps=1/1.8,scale=216:384,tile=10x4" -frames:v 1 videos/<slug>/qa.jpg`).

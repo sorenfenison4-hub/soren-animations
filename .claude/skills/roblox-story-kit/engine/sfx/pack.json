@@ -53,5 +53,25 @@
   },
   "snore": {
     "gain": -3
+  },
+  "fwip": {
+    "gain": -1,
+    "lead": 0.17
+  },
+  "laser": {
+    "gain": -4,
+    "lead": 0.07
+  },
+  "splash": {
+    "gain": 0,
+    "lead": 0.32
+  },
+  "crash": {
+    "gain": -1,
+    "lead": 0.06
+  },
+  "swat": {
+    "gain": -1,
+    "lead": 0.04
   }
 }

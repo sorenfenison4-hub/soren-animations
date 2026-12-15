@@ -108,8 +108,8 @@ stand-in). Keep faces and signs in the upper half, captions own the lower third.
   sentences, then timestamp). Target 255-280 wpm after processing.
 - SFX on every onomatopoeia, every impact, every whoosh/whip pan, every reveal (riser or
   sting). Library in `sfx/`, new sounds via ElevenLabs `eleven_text_to_sound_v2`.
-- Music: "Fallen Down" by Toby Fox on every video (the user, 2026-12-15; the user supplies the file,
-  put it in `music/`), sped up 1.5x at the same pitch, ~14 dB
+- Music: "Fallen Down" by Toby Fox on every video (the user, 2026-12-15; their copy is in the repo at `roblox-videos/music/fallen_down.mp3`,
+  copied into `music/` by setup.py), sped up 1.5x at the same pitch, ~14 dB
   under the voice and ducked while it talks (`tools/mix.py`).
 
 ## 9. Story ideas bank (format: everyday thing + one impossible rule)

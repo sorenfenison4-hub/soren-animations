@@ -130,7 +130,12 @@ blender_ok = bool(b and ver and ver[0] >= 5)
 
 # ---- 6. music -----------------------------------------------------------------------------
 mdir = os.path.join(ws, "music")
-have = [f for f in os.listdir(mdir) if f.lower().endswith(AUDIO_EXT)]
+repo_music = os.path.join(KIT, "..", "..", "..", "roblox-videos", "music")   # the user's copy, kept in the repo
+if os.path.isdir(repo_music):
+    for f in os.listdir(repo_music):
+        if f.lower().endswith(AUDIO_EXT) and not os.path.exists(os.path.join(mdir, f)):
+            shutil.copy2(os.path.join(repo_music, f), os.path.join(mdir, f))
+have =[f for f in os.listdir(mdir) if f.lower().endswith(AUDIO_EXT)]
 if have:
     say(True, f"music: {have[0]} (sped up, same pitch, on every video)")
 else:

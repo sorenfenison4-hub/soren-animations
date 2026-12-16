@@ -72,6 +72,19 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
   of Eddie's head - turn him to the camera; sparkle light too bright (600*s, ring instead).
 - Render: `RS_PCT=67 ... final all 2`, ~6 s/frame, ~2.5 h.
 
+### highfive (2026-12-16) - `roblox-videos/highfive/`
+- "In this town, when two people high-five, whoever raised their hand first steals the other one's superpower." Narrator's
+  only power is raising his hand fast (class laughs); villain Slappy Sam steals the mayor's flying, the firefighter's ice
+  breath and Leo's strength and lifts the school; "Up top, kid!" - his hand goes up first, he takes every power, gives them
+  back one high-five at a time; loop-ish button: "Who wants extra homework?" - his hand goes up first.
+- 189 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 44.0 s, 41 shots, 64 cues. Voice 535 credits (one take).
+- New: `sfx/smack.wav` (numpy, free) in pack.json; shots.py helpers high_five / power_orb / aura / ice_breath / mitts /
+  school_lift (parents SCHOOL_EXT to an empty and lifts it) - reuse for any "touch to swap" story.
+- Preview fixes: cameras inside the shopfront / board wall / kids (check yaw from the street side, pitch up over desks);
+  the school fence hides the school lift (shoot from x -12); gloves over faces; a sed/replace IndentationError made a
+  preview silently not render - check the log.
+- Final: RS_PCT=67, 2 workers, ~2 h for 1,326 frames.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

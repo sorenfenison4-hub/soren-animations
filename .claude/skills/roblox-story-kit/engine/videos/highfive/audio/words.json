@@ -1,0 +1,947 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.106
+},
+{
+"word": "this",
+"start": 0.106,
+"end": 0.257
+},
+{
+"word": "town,",
+"start": 0.257,
+"end": 0.498
+},
+{
+"word": "when",
+"start": 0.619,
+"end": 0.709
+},
+{
+"word": "two",
+"start": 0.709,
+"end": 0.845
+},
+{
+"word": "people",
+"start": 0.845,
+"end": 1.026
+},
+{
+"word": "high-five,",
+"start": 1.026,
+"end": 1.418
+},
+{
+"word": "whoever",
+"start": 1.569,
+"end": 1.705
+},
+{
+"word": "raised",
+"start": 1.705,
+"end": 1.931
+},
+{
+"word": "their",
+"start": 1.931,
+"end": 2.082
+},
+{
+"word": "hand",
+"start": 2.082,
+"end": 2.263
+},
+{
+"word": "first",
+"start": 2.263,
+"end": 2.535
+},
+{
+"word": "steals",
+"start": 2.535,
+"end": 2.791
+},
+{
+"word": "the",
+"start": 2.791,
+"end": 2.957
+},
+{
+"word": "other",
+"start": 2.957,
+"end": 3.093
+},
+{
+"word": "one's",
+"start": 3.093,
+"end": 3.35
+},
+{
+"word": "superpower.",
+"start": 3.35,
+"end": 3.667
+},
+{
+"word": "And",
+"start": 3.893,
+"end": 3.938
+},
+{
+"word": "I",
+"start": 3.938,
+"end": 4.044
+},
+{
+"word": "just",
+"start": 4.044,
+"end": 4.18
+},
+{
+"word": "stole",
+"start": 4.18,
+"end": 4.406
+},
+{
+"word": "every",
+"start": 4.413,
+"end": 4.708
+},
+{
+"word": "power",
+"start": 4.723,
+"end": 4.964
+},
+{
+"word": "in",
+"start": 4.964,
+"end": 5.191
+},
+{
+"word": "town.",
+"start": 5.191,
+"end": 5.417
+},
+{
+"word": "Smack!",
+"start": 5.704,
+"end": 6.005
+},
+{
+"word": "Hands",
+"start": 6.201,
+"end": 6.337
+},
+{
+"word": "are",
+"start": 6.337,
+"end": 6.458
+},
+{
+"word": "dangerous",
+"start": 6.458,
+"end": 6.73
+},
+{
+"word": "here.",
+"start": 6.73,
+"end": 6.971
+},
+{
+"word": "Superheroes",
+"start": 7.243,
+"end": 7.605
+},
+{
+"word": "wear",
+"start": 7.605,
+"end": 7.695
+},
+{
+"word": "oven",
+"start": 7.695,
+"end": 7.906
+},
+{
+"word": "mitts.",
+"start": 7.906,
+"end": 8.178
+},
+{
+"word": "My",
+"start": 8.359,
+"end": 8.465
+},
+{
+"word": "dad",
+"start": 8.465,
+"end": 8.631
+},
+{
+"word": "waved",
+"start": 8.631,
+"end": 8.842
+},
+{
+"word": "at",
+"start": 8.842,
+"end": 8.948
+},
+{
+"word": "the",
+"start": 8.948,
+"end": 9.023
+},
+{
+"word": "baby",
+"start": 9.023,
+"end": 9.174
+},
+{
+"word": "by",
+"start": 9.174,
+"end": 9.34
+},
+{
+"word": "accident,",
+"start": 9.34,
+"end": 9.642
+},
+{
+"word": "and",
+"start": 9.747,
+"end": 9.853
+},
+{
+"word": "now",
+"start": 9.853,
+"end": 9.974
+},
+{
+"word": "the",
+"start": 9.974,
+"end": 10.079
+},
+{
+"word": "baby",
+"start": 10.079,
+"end": 10.245
+},
+{
+"word": "flies.",
+"start": 10.245,
+"end": 10.532
+},
+{
+"word": "And",
+"start": 10.834,
+"end": 10.909
+},
+{
+"word": "my",
+"start": 10.909,
+"end": 11.045
+},
+{
+"word": "grandma",
+"start": 11.045,
+"end": 11.256
+},
+{
+"word": "lost",
+"start": 11.256,
+"end": 11.498
+},
+{
+"word": "her",
+"start": 11.498,
+"end": 11.664
+},
+{
+"word": "laser",
+"start": 11.664,
+"end": 11.86
+},
+{
+"word": "eyes",
+"start": 11.86,
+"end": 12.056
+},
+{
+"word": "to",
+"start": 12.056,
+"end": 12.177
+},
+{
+"word": "a",
+"start": 12.177,
+"end": 12.343
+},
+{
+"word": "waiter.",
+"start": 12.343,
+"end": 12.493
+},
+{
+"word": "My",
+"start": 12.765,
+"end": 12.886
+},
+{
+"word": "power?",
+"start": 12.886,
+"end": 13.112
+},
+{
+"word": "Raising",
+"start": 13.323,
+"end": 13.504
+},
+{
+"word": "my",
+"start": 13.504,
+"end": 13.67
+},
+{
+"word": "hand",
+"start": 13.67,
+"end": 13.821
+},
+{
+"word": "really",
+"start": 13.821,
+"end": 14.078
+},
+{
+"word": "fast.",
+"start": 14.085,
+"end": 14.395
+},
+{
+"word": "Teachers",
+"start": 14.636,
+"end": 14.817
+},
+{
+"word": "love",
+"start": 14.817,
+"end": 15.074
+},
+{
+"word": "me.",
+"start": 15.074,
+"end": 15.255
+},
+{
+"word": "Everyone",
+"start": 15.451,
+"end": 15.632
+},
+{
+"word": "else",
+"start": 15.632,
+"end": 15.813
+},
+{
+"word": "laughs.",
+"start": 15.813,
+"end": 16.07
+},
+{
+"word": "But",
+"start": 16.341,
+"end": 16.417
+},
+{
+"word": "then",
+"start": 16.417,
+"end": 16.613
+},
+{
+"word": "Slappy",
+"start": 16.914,
+"end": 17.035
+},
+{
+"word": "Sam",
+"start": 17.035,
+"end": 17.292
+},
+{
+"word": "came",
+"start": 17.292,
+"end": 17.488
+},
+{
+"word": "to",
+"start": 17.488,
+"end": 17.593
+},
+{
+"word": "town.",
+"start": 17.593,
+"end": 17.82
+},
+{
+"word": "He",
+"start": 17.986,
+"end": 18.061
+},
+{
+"word": "had",
+"start": 18.061,
+"end": 18.152
+},
+{
+"word": "the",
+"start": 18.152,
+"end": 18.333
+},
+{
+"word": "fastest",
+"start": 18.423,
+"end": 18.544
+},
+{
+"word": "hand",
+"start": 18.544,
+"end": 18.785
+},
+{
+"word": "anyone",
+"start": 18.785,
+"end": 19.072
+},
+{
+"word": "had",
+"start": 19.072,
+"end": 19.223
+},
+{
+"word": "ever",
+"start": 19.223,
+"end": 19.404
+},
+{
+"word": "seen.",
+"start": 19.404,
+"end": 19.691
+},
+{
+"word": "Smack!",
+"start": 19.917,
+"end": 20.279
+},
+{
+"word": "He",
+"start": 20.445,
+"end": 20.521
+},
+{
+"word": "took",
+"start": 20.521,
+"end": 20.611
+},
+{
+"word": "the",
+"start": 20.611,
+"end": 20.762
+},
+{
+"word": "mayor's",
+"start": 20.762,
+"end": 21.004
+},
+{
+"word": "flying.",
+"start": 21.004,
+"end": 21.245
+},
+{
+"word": "Smack!",
+"start": 21.456,
+"end": 21.818
+},
+{
+"word": "The",
+"start": 21.886,
+"end": 22.06
+},
+{
+"word": "firefighter's",
+"start": 22.06,
+"end": 22.543
+},
+{
+"word": "ice",
+"start": 22.543,
+"end": 22.648
+},
+{
+"word": "breath.",
+"start": 22.648,
+"end": 22.859
+},
+{
+"word": "Smack!",
+"start": 23.101,
+"end": 23.418
+},
+{
+"word": "Leo's",
+"start": 23.644,
+"end": 23.976
+},
+{
+"word": "super",
+"start": 23.976,
+"end": 24.112
+},
+{
+"word": "strength.",
+"start": 24.112,
+"end": 24.383
+},
+{
+"word": "He",
+"start": 24.61,
+"end": 24.7
+},
+{
+"word": "lifted",
+"start": 24.7,
+"end": 24.836
+},
+{
+"word": "the",
+"start": 24.836,
+"end": 25.002
+},
+{
+"word": "whole",
+"start": 25.002,
+"end": 25.138
+},
+{
+"word": "school",
+"start": 25.138,
+"end": 25.409
+},
+{
+"word": "off",
+"start": 25.409,
+"end": 25.575
+},
+{
+"word": "the",
+"start": 25.575,
+"end": 25.696
+},
+{
+"word": "ground.",
+"start": 25.696,
+"end": 25.907
+},
+{
+"word": "Everyone",
+"start": 26.149,
+"end": 26.345
+},
+{
+"word": "hid",
+"start": 26.345,
+"end": 26.496
+},
+{
+"word": "their",
+"start": 26.496,
+"end": 26.647
+},
+{
+"word": "hands",
+"start": 26.647,
+"end": 26.843
+},
+{
+"word": "in",
+"start": 26.843,
+"end": 26.933
+},
+{
+"word": "their",
+"start": 26.933,
+"end": 27.054
+},
+{
+"word": "pockets.",
+"start": 27.054,
+"end": 27.296
+},
+{
+"word": "Then",
+"start": 27.537,
+"end": 27.658
+},
+{
+"word": "he",
+"start": 27.658,
+"end": 27.763
+},
+{
+"word": "landed",
+"start": 27.763,
+"end": 27.959
+},
+{
+"word": "right",
+"start": 27.959,
+"end": 28.171
+},
+{
+"word": "in",
+"start": 28.171,
+"end": 28.322
+},
+{
+"word": "front",
+"start": 28.322,
+"end": 28.397
+},
+{
+"word": "of",
+"start": 28.397,
+"end": 28.488
+},
+{
+"word": "me.",
+"start": 28.488,
+"end": 28.654
+},
+{
+"word": "Up",
+"start": 28.804,
+"end": 28.91
+},
+{
+"word": "top,",
+"start": 28.91,
+"end": 29.076
+},
+{
+"word": "kid!",
+"start": 29.197,
+"end": 29.287
+},
+{
+"word": "Then",
+"start": 29.438,
+"end": 29.574
+},
+{
+"word": "I",
+"start": 29.574,
+"end": 29.664
+},
+{
+"word": "noticed",
+"start": 29.664,
+"end": 29.861
+},
+{
+"word": "something.",
+"start": 29.861,
+"end": 30.117
+},
+{
+"word": "My",
+"start": 30.283,
+"end": 30.419
+},
+{
+"word": "hand",
+"start": 30.419,
+"end": 30.555
+},
+{
+"word": "was",
+"start": 30.555,
+"end": 30.69
+},
+{
+"word": "already",
+"start": 30.69,
+"end": 30.947
+},
+{
+"word": "moving.",
+"start": 30.947,
+"end": 31.219
+},
+{
+"word": "Whoosh!",
+"start": 31.445,
+"end": 31.747
+},
+{
+"word": "Smack!",
+"start": 31.943,
+"end": 32.26
+},
+{
+"word": "My",
+"start": 32.441,
+"end": 32.577
+},
+{
+"word": "hand",
+"start": 32.577,
+"end": 32.758
+},
+{
+"word": "went",
+"start": 32.758,
+"end": 32.848
+},
+{
+"word": "up",
+"start": 32.848,
+"end": 32.999
+},
+{
+"word": "first.",
+"start": 32.999,
+"end": 33.225
+},
+{
+"word": "Every",
+"start": 33.467,
+"end": 33.678
+},
+{
+"word": "single",
+"start": 33.678,
+"end": 33.919
+},
+{
+"word": "power",
+"start": 33.919,
+"end": 34.146
+},
+{
+"word": "flew",
+"start": 34.161,
+"end": 34.312
+},
+{
+"word": "straight",
+"start": 34.312,
+"end": 34.583
+},
+{
+"word": "into",
+"start": 34.583,
+"end": 34.795
+},
+{
+"word": "me.",
+"start": 34.795,
+"end": 34.976
+},
+{
+"word": "Flying,",
+"start": 35.217,
+"end": 35.413
+},
+{
+"word": "ice",
+"start": 35.609,
+"end": 35.775
+},
+{
+"word": "breath,",
+"start": 35.775,
+"end": 35.926
+},
+{
+"word": "super",
+"start": 36.153,
+"end": 36.303
+},
+{
+"word": "strength,",
+"start": 36.303,
+"end": 36.545
+},
+{
+"word": "even",
+"start": 36.651,
+"end": 36.817
+},
+{
+"word": "Sam's",
+"start": 36.817,
+"end": 37.164
+},
+{
+"word": "fast",
+"start": 37.164,
+"end": 37.299
+},
+{
+"word": "hand.",
+"start": 37.299,
+"end": 37.586
+},
+{
+"word": "Sam",
+"start": 37.843,
+"end": 38.009
+},
+{
+"word": "had",
+"start": 38.009,
+"end": 38.159
+},
+{
+"word": "nothing.",
+"start": 38.273,
+"end": 38.401
+},
+{
+"word": "So",
+"start": 38.612,
+"end": 38.718
+},
+{
+"word": "I",
+"start": 38.718,
+"end": 38.823
+},
+{
+"word": "gave",
+"start": 38.823,
+"end": 38.929
+},
+{
+"word": "everyone",
+"start": 38.929,
+"end": 39.201
+},
+{
+"word": "their",
+"start": 39.201,
+"end": 39.367
+},
+{
+"word": "powers",
+"start": 39.367,
+"end": 39.548
+},
+{
+"word": "back.",
+"start": 39.548,
+"end": 39.804
+},
+{
+"word": "One",
+"start": 40.0,
+"end": 40.166
+},
+{
+"word": "high-five",
+"start": 40.166,
+"end": 40.513
+},
+{
+"word": "at",
+"start": 40.513,
+"end": 40.619
+},
+{
+"word": "a",
+"start": 40.619,
+"end": 40.724
+},
+{
+"word": "time.",
+"start": 40.724,
+"end": 40.906
+},
+{
+"word": "The",
+"start": 41.087,
+"end": 41.162
+},
+{
+"word": "next",
+"start": 41.162,
+"end": 41.283
+},
+{
+"word": "day,",
+"start": 41.283,
+"end": 41.449
+},
+{
+"word": "my",
+"start": 41.509,
+"end": 41.6
+},
+{
+"word": "teacher",
+"start": 41.6,
+"end": 41.751
+},
+{
+"word": "asked,",
+"start": 41.751,
+"end": 42.007
+},
+{
+"word": "Who",
+"start": 42.098,
+"end": 42.173
+},
+{
+"word": "wants",
+"start": 42.173,
+"end": 42.339
+},
+{
+"word": "extra",
+"start": 42.339,
+"end": 42.58
+},
+{
+"word": "homework?",
+"start": 42.58,
+"end": 42.837
+},
+{
+"word": "My",
+"start": 43.033,
+"end": 43.244
+},
+{
+"word": "hand",
+"start": 43.244,
+"end": 43.44
+},
+{
+"word": "went",
+"start": 43.44,
+"end": 43.576
+},
+{
+"word": "up",
+"start": 43.576,
+"end": 43.712
+},
+{
+"word": "first.",
+"start": 43.712,
+"end": 43.953
+}
+]

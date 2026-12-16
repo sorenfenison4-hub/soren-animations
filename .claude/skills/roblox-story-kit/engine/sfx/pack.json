@@ -73,5 +73,8 @@
   "swat": {
     "gain": -1,
     "lead": 0.04
+  },
+  "smack": {
+    "gain": 1
   }
 }

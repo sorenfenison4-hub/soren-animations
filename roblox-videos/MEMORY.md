@@ -101,6 +101,8 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Preview fixes: `sets.checker_mat` takes hex strings, not hexc tuples (kitchen shots failed); balloon covered Greg's face;
   panic arms over the face - wiggle arms out instead; ice-breath cone pointed at the lens hid the fireman (shoot from the side);
   over-the-shoulder POV camera inside the big guy's head; clouds in front of the subject.
+- Final: 1347 frames at RS_PCT=67 / 2 samples, two workers (shots 1-24, 25-47) ~6.5 s a frame each, about 75 min;
+  finish.py 44.8 s, 64 cues. QA sheet of the encode clean. Not heard (watch with sound).
 
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace

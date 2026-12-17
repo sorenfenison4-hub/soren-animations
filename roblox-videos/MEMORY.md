@@ -117,7 +117,8 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Preview fixes: cheeks first too big and pale (radius 0.25, 38 % red); fireman shot from behind (orbit yaw = his facing + 35);
   class camera inside the back wall (distance 11 -> 7.6); crowds between lens and subject (ring angles 20-160 = behind him);
   Eddie lying in Grandma's arms hid her face (lower him to z 1.5); hook too small (start Eddie 6 units from the lens).
-- Final: RS_PCT=67 / 2 samples, two workers, ~7.5 s a frame each.
+- Final: RS_PCT=67 / 2 samples, two workers (shots 1-23 and 24-45) side by side, ~7.5 s a frame each, 1,354 frames in ~90 min;
+  finish.py mix peak -1.2 dBFS. QA sheet of the encode clean (`roblox-videos/breath/qa.jpg`). Output 44.97 s.
 
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace

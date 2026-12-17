@@ -1,0 +1,464 @@
+[
+ {
+  "text": "In this town, your superpower is the last thing you ate.",
+  "start": 0.0,
+  "end": 2.18,
+  "startFrame": 0,
+  "endFrame": 65,
+  "words": [
+   0,
+   10
+  ]
+ },
+ {
+  "text": "And I just made a monster float into space with one piece of gum!",
+  "start": 2.411,
+  "end": 4.56,
+  "startFrame": 72,
+  "endFrame": 137,
+  "words": [
+   11,
+   24
+  ]
+ },
+ {
+  "text": "Pop!",
+  "start": 4.867,
+  "end": 4.944,
+  "startFrame": 146,
+  "endFrame": 148,
+  "words": [
+   25,
+   25
+  ]
+ },
+ {
+  "text": "Breakfast is serious here.",
+  "start": 5.29,
+  "end": 6.234,
+  "startFrame": 159,
+  "endFrame": 187,
+  "words": [
+   26,
+   29
+  ]
+ },
+ {
+  "text": "Firefighters eat ice cubes before work.",
+  "start": 6.526,
+  "end": 7.877,
+  "startFrame": 196,
+  "endFrame": 236,
+  "words": [
+   30,
+   35
+  ]
+ },
+ {
+  "text": "My dad ate a chili pepper and set the kitchen on fire.",
+  "start": 8.077,
+  "end": 9.904,
+  "startFrame": 242,
+  "endFrame": 297,
+  "words": [
+   36,
+   47
+  ]
+ },
+ {
+  "text": "And my grandma ate a rocket popsicle, so now she's on the roof.",
+  "start": 9.996,
+  "end": 12.161,
+  "startFrame": 300,
+  "endFrame": 365,
+  "words": [
+   48,
+   60
+  ]
+ },
+ {
+  "text": "My breakfast?",
+  "start": 12.407,
+  "end": 12.76,
+  "startFrame": 372,
+  "endFrame": 383,
+  "words": [
+   61,
+   62
+  ]
+ },
+ {
+  "text": "Toast.",
+  "start": 13.051,
+  "end": 13.19,
+  "startFrame": 392,
+  "endFrame": 396,
+  "words": [
+   63,
+   63
+  ]
+ },
+ {
+  "text": "My power?",
+  "start": 13.497,
+  "end": 13.85,
+  "startFrame": 405,
+  "endFrame": 416,
+  "words": [
+   64,
+   65
+  ]
+ },
+ {
+  "text": "Every five seconds, I pop straight up.",
+  "start": 14.065,
+  "end": 15.523,
+  "startFrame": 422,
+  "endFrame": 466,
+  "words": [
+   66,
+   72
+  ]
+ },
+ {
+  "text": "Boing!",
+  "start": 15.738,
+  "end": 16.03,
+  "startFrame": 472,
+  "endFrame": 481,
+  "words": [
+   73,
+   73
+  ]
+ },
+ {
+  "text": "Everyone laughed.",
+  "start": 16.322,
+  "end": 16.875,
+  "startFrame": 490,
+  "endFrame": 506,
+  "words": [
+   74,
+   75
+  ]
+ },
+ {
+  "text": "But then Gulping Greg came to town.",
+  "start": 17.074,
+  "end": 18.533,
+  "startFrame": 512,
+  "endFrame": 556,
+  "words": [
+   76,
+   82
+  ]
+ },
+ {
+  "text": "He ate anything he could find.",
+  "start": 18.656,
+  "end": 19.715,
+  "startFrame": 560,
+  "endFrame": 591,
+  "words": [
+   83,
+   88
+  ]
+ },
+ {
+  "text": "Chomp!",
+  "start": 19.915,
+  "end": 20.145,
+  "startFrame": 597,
+  "endFrame": 604,
+  "words": [
+   89,
+   89
+  ]
+ },
+ {
+  "text": "A chili pepper.",
+  "start": 20.391,
+  "end": 20.867,
+  "startFrame": 612,
+  "endFrame": 626,
+  "words": [
+   90,
+   92
+  ]
+ },
+ {
+  "text": "Fire breath!",
+  "start": 21.174,
+  "end": 21.589,
+  "startFrame": 635,
+  "endFrame": 648,
+  "words": [
+   93,
+   94
+  ]
+ },
+ {
+  "text": "Chomp!",
+  "start": 21.788,
+  "end": 22.08,
+  "startFrame": 654,
+  "endFrame": 662,
+  "words": [
+   95,
+   95
+  ]
+ },
+ {
+  "text": "A brick.",
+  "start": 22.195,
+  "end": 22.602,
+  "startFrame": 666,
+  "endFrame": 678,
+  "words": [
+   96,
+   97
+  ]
+ },
+ {
+  "text": "Stone fists!",
+  "start": 22.947,
+  "end": 23.485,
+  "startFrame": 688,
+  "endFrame": 705,
+  "words": [
+   98,
+   99
+  ]
+ },
+ {
+  "text": "Chomp!",
+  "start": 23.83,
+  "end": 24.03,
+  "startFrame": 715,
+  "endFrame": 721,
+  "words": [
+   100,
+   100
+  ]
+ },
+ {
+  "text": "A rocket popsicle.",
+  "start": 24.199,
+  "end": 24.905,
+  "startFrame": 726,
+  "endFrame": 747,
+  "words": [
+   101,
+   103
+  ]
+ },
+ {
+  "text": "Now he could fly!",
+  "start": 25.105,
+  "end": 25.734,
+  "startFrame": 753,
+  "endFrame": 772,
+  "words": [
+   104,
+   107
+  ]
+ },
+ {
+  "text": "He smashed the bakery.",
+  "start": 25.995,
+  "end": 26.763,
+  "startFrame": 780,
+  "endFrame": 803,
+  "words": [
+   108,
+   111
+  ]
+ },
+ {
+  "text": "Everyone ran.",
+  "start": 26.993,
+  "end": 27.485,
+  "startFrame": 810,
+  "endFrame": 825,
+  "words": [
+   112,
+   113
+  ]
+ },
+ {
+  "text": "Then he landed right in front of me.",
+  "start": 27.761,
+  "end": 29.005,
+  "startFrame": 833,
+  "endFrame": 870,
+  "words": [
+   114,
+   121
+  ]
+ },
+ {
+  "text": "What did you eat, kid?",
+  "start": 29.158,
+  "end": 29.788,
+  "startFrame": 875,
+  "endFrame": 894,
+  "words": [
+   122,
+   126
+  ]
+ },
+ {
+  "text": "Boing!",
+  "start": 30.08,
+  "end": 30.356,
+  "startFrame": 902,
+  "endFrame": 911,
+  "words": [
+   127,
+   127
+  ]
+ },
+ {
+  "text": "I popped up.",
+  "start": 30.586,
+  "end": 31.078,
+  "startFrame": 918,
+  "endFrame": 932,
+  "words": [
+   128,
+   130
+  ]
+ },
+ {
+  "text": "He laughed so hard he opened his mouth.",
+  "start": 31.216,
+  "end": 32.629,
+  "startFrame": 936,
+  "endFrame": 979,
+  "words": [
+   131,
+   138
+  ]
+ },
+ {
+  "text": "Then I noticed something.",
+  "start": 32.859,
+  "end": 33.534,
+  "startFrame": 986,
+  "endFrame": 1006,
+  "words": [
+   139,
+   142
+  ]
+ },
+ {
+  "text": "There was bubble gum in my pocket.",
+  "start": 33.688,
+  "end": 34.717,
+  "startFrame": 1011,
+  "endFrame": 1042,
+  "words": [
+   143,
+   149
+  ]
+ },
+ {
+  "text": "I threw it.",
+  "start": 34.886,
+  "end": 35.362,
+  "startFrame": 1047,
+  "endFrame": 1061,
+  "words": [
+   150,
+   152
+  ]
+ },
+ {
+  "text": "Gulp!",
+  "start": 35.592,
+  "end": 35.761,
+  "startFrame": 1068,
+  "endFrame": 1073,
+  "words": [
+   153,
+   153
+  ]
+ },
+ {
+  "text": "He swallowed it whole.",
+  "start": 35.945,
+  "end": 36.651,
+  "startFrame": 1078,
+  "endFrame": 1100,
+  "words": [
+   154,
+   157
+  ]
+ },
+ {
+  "text": "Pop!",
+  "start": 36.851,
+  "end": 36.974,
+  "startFrame": 1106,
+  "endFrame": 1109,
+  "words": [
+   158,
+   158
+  ]
+ },
+ {
+  "text": "He blew up like a giant pink balloon.",
+  "start": 37.158,
+  "end": 38.509,
+  "startFrame": 1115,
+  "endFrame": 1155,
+  "words": [
+   159,
+   166
+  ]
+ },
+ {
+  "text": "And he floated up, and up, past the clouds.",
+  "start": 38.74,
+  "end": 40.521,
+  "startFrame": 1162,
+  "endFrame": 1216,
+  "words": [
+   167,
+   175
+  ]
+ },
+ {
+  "text": "Everyone cheered.",
+  "start": 40.797,
+  "end": 41.381,
+  "startFrame": 1224,
+  "endFrame": 1241,
+  "words": [
+   176,
+   177
+  ]
+ },
+ {
+  "text": "Even my grandma waved from the roof.",
+  "start": 41.58,
+  "end": 42.793,
+  "startFrame": 1247,
+  "endFrame": 1284,
+  "words": [
+   178,
+   184
+  ]
+ },
+ {
+  "text": "Somewhere up there, Greg is still chewing.",
+  "start": 43.085,
+  "end": 44.651,
+  "startFrame": 1293,
+  "endFrame": 1340,
+  "words": [
+   185,
+   191
+  ]
+ }
+]

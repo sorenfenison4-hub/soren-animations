@@ -85,6 +85,23 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
   preview silently not render - check the log.
 - Final: RS_PCT=67, 2 workers, ~2 h for 1,326 frames.
 
+### breakfast (2026-12-17) - `roblox-videos/breakfast/`
+- "In this town, your superpower is the last thing you ate." Hook: Gulping Greg already a pink balloon flying up. Examples:
+  firefighters eat ice cubes (frost breath), dad's chili sets the kitchen on fire, grandma's rocket popsicle puts her on the
+  roof. Narrator ate toast: he pops straight up every five seconds (laughed at). Greg eats a chili (fire breath), a brick (stone
+  fists), a rocket popsicle (flies), smashes the bakery, lands in front of him: "What did you eat, kid?" - Boing - Greg laughs
+  with his mouth open - "Then I noticed something": gum in my pocket - Gulp, Pop, he floats past the clouds into space.
+  Button: "Somewhere up there, Greg is still chewing."
+- 192 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 44.7 s (71 words by 15 s), 47 shots. Voice 514 credits (one take).
+- New: kitchen set, food props (`item()`: chili, brick, rocket popsicle, gum, toast, ice bowl), `bite()`, `breath_fire`,
+  `stone_fists`, `rocket_feet`, `balloon()` (pink sphere on the hip that inflates; keep its top below the chin, arms out),
+  `-Y`-facing `shop()` fronts at y -20 (bakery, fire station, grandma's house) so street cameras at y -45 see them with the
+  school behind. Sounds synthesized free with numpy (`engine/tools/sfx_breakfast.py`): chomp, gulp, flame, inflate.
+  Textures `engine/tools/make_textures_breakfast.py` (bakery sign, fire station sign).
+- Preview fixes: `sets.checker_mat` takes hex strings, not hexc tuples (kitchen shots failed); balloon covered Greg's face;
+  panic arms over the face - wiggle arms out instead; ice-breath cone pointed at the lens hid the fireman (shoot from the side);
+  over-the-shoulder POV camera inside the big guy's head; clouds in front of the subject.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

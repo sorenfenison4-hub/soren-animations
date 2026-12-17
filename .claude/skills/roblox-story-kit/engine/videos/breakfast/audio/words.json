@@ -1,0 +1,962 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.123
+},
+{
+"word": "this",
+"start": 0.123,
+"end": 0.276
+},
+{
+"word": "town,",
+"start": 0.276,
+"end": 0.507
+},
+{
+"word": "your",
+"start": 0.66,
+"end": 0.783
+},
+{
+"word": "superpower",
+"start": 0.783,
+"end": 1.121
+},
+{
+"word": "is",
+"start": 1.121,
+"end": 1.336
+},
+{
+"word": "the",
+"start": 1.336,
+"end": 1.474
+},
+{
+"word": "last",
+"start": 1.474,
+"end": 1.658
+},
+{
+"word": "thing",
+"start": 1.658,
+"end": 1.827
+},
+{
+"word": "you",
+"start": 1.827,
+"end": 1.981
+},
+{
+"word": "ate.",
+"start": 1.981,
+"end": 2.18
+},
+{
+"word": "And",
+"start": 2.411,
+"end": 2.441
+},
+{
+"word": "I",
+"start": 2.441,
+"end": 2.534
+},
+{
+"word": "just",
+"start": 2.534,
+"end": 2.641
+},
+{
+"word": "made",
+"start": 2.641,
+"end": 2.733
+},
+{
+"word": "a",
+"start": 2.733,
+"end": 2.887
+},
+{
+"word": "monster",
+"start": 2.887,
+"end": 3.117
+},
+{
+"word": "float",
+"start": 3.117,
+"end": 3.255
+},
+{
+"word": "into",
+"start": 3.255,
+"end": 3.424
+},
+{
+"word": "space",
+"start": 3.424,
+"end": 3.608
+},
+{
+"word": "with",
+"start": 3.608,
+"end": 3.777
+},
+{
+"word": "one",
+"start": 3.777,
+"end": 3.977
+},
+{
+"word": "piece",
+"start": 3.977,
+"end": 4.115
+},
+{
+"word": "of",
+"start": 4.115,
+"end": 4.33
+},
+{
+"word": "gum!",
+"start": 4.33,
+"end": 4.56
+},
+{
+"word": "Pop!",
+"start": 4.867,
+"end": 4.944
+},
+{
+"word": "Breakfast",
+"start": 5.29,
+"end": 5.42
+},
+{
+"word": "is",
+"start": 5.42,
+"end": 5.65
+},
+{
+"word": "serious",
+"start": 5.65,
+"end": 5.973
+},
+{
+"word": "here.",
+"start": 5.973,
+"end": 6.234
+},
+{
+"word": "Firefighters",
+"start": 6.526,
+"end": 6.802
+},
+{
+"word": "eat",
+"start": 6.802,
+"end": 6.956
+},
+{
+"word": "ice",
+"start": 6.956,
+"end": 7.186
+},
+{
+"word": "cubes",
+"start": 7.186,
+"end": 7.355
+},
+{
+"word": "before",
+"start": 7.363,
+"end": 7.616
+},
+{
+"word": "work.",
+"start": 7.616,
+"end": 7.877
+},
+{
+"word": "My",
+"start": 8.077,
+"end": 8.199
+},
+{
+"word": "dad",
+"start": 8.199,
+"end": 8.384
+},
+{
+"word": "ate",
+"start": 8.384,
+"end": 8.522
+},
+{
+"word": "a",
+"start": 8.522,
+"end": 8.66
+},
+{
+"word": "chili",
+"start": 8.66,
+"end": 8.798
+},
+{
+"word": "pepper",
+"start": 8.798,
+"end": 8.982
+},
+{
+"word": "and",
+"start": 8.982,
+"end": 9.121
+},
+{
+"word": "set",
+"start": 9.121,
+"end": 9.228
+},
+{
+"word": "the",
+"start": 9.228,
+"end": 9.351
+},
+{
+"word": "kitchen",
+"start": 9.351,
+"end": 9.52
+},
+{
+"word": "on",
+"start": 9.52,
+"end": 9.658
+},
+{
+"word": "fire.",
+"start": 9.658,
+"end": 9.904
+},
+{
+"word": "And",
+"start": 9.996,
+"end": 10.165
+},
+{
+"word": "my",
+"start": 10.165,
+"end": 10.303
+},
+{
+"word": "grandma",
+"start": 10.303,
+"end": 10.533
+},
+{
+"word": "ate",
+"start": 10.533,
+"end": 10.702
+},
+{
+"word": "a",
+"start": 10.702,
+"end": 10.825
+},
+{
+"word": "rocket",
+"start": 10.825,
+"end": 11.025
+},
+{
+"word": "popsicle,",
+"start": 11.025,
+"end": 11.378
+},
+{
+"word": "so",
+"start": 11.47,
+"end": 11.577
+},
+{
+"word": "now",
+"start": 11.577,
+"end": 11.685
+},
+{
+"word": "she's",
+"start": 11.685,
+"end": 11.823
+},
+{
+"word": "on",
+"start": 11.823,
+"end": 11.9
+},
+{
+"word": "the",
+"start": 11.9,
+"end": 11.992
+},
+{
+"word": "roof.",
+"start": 11.992,
+"end": 12.161
+},
+{
+"word": "My",
+"start": 12.407,
+"end": 12.514
+},
+{
+"word": "breakfast?",
+"start": 12.514,
+"end": 12.76
+},
+{
+"word": "Toast.",
+"start": 13.051,
+"end": 13.19
+},
+{
+"word": "My",
+"start": 13.497,
+"end": 13.604
+},
+{
+"word": "power?",
+"start": 13.604,
+"end": 13.85
+},
+{
+"word": "Every",
+"start": 14.065,
+"end": 14.264
+},
+{
+"word": "five",
+"start": 14.264,
+"end": 14.464
+},
+{
+"word": "seconds,",
+"start": 14.464,
+"end": 14.71
+},
+{
+"word": "I",
+"start": 14.817,
+"end": 14.909
+},
+{
+"word": "pop",
+"start": 14.909,
+"end": 15.017
+},
+{
+"word": "straight",
+"start": 15.017,
+"end": 15.293
+},
+{
+"word": "up.",
+"start": 15.293,
+"end": 15.523
+},
+{
+"word": "Boing!",
+"start": 15.738,
+"end": 16.03
+},
+{
+"word": "Everyone",
+"start": 16.322,
+"end": 16.552
+},
+{
+"word": "laughed.",
+"start": 16.552,
+"end": 16.875
+},
+{
+"word": "But",
+"start": 17.074,
+"end": 17.166
+},
+{
+"word": "then",
+"start": 17.166,
+"end": 17.366
+},
+{
+"word": "Gulping",
+"start": 17.581,
+"end": 17.796
+},
+{
+"word": "Greg",
+"start": 17.796,
+"end": 17.98
+},
+{
+"word": "came",
+"start": 17.996,
+"end": 18.195
+},
+{
+"word": "to",
+"start": 18.195,
+"end": 18.333
+},
+{
+"word": "town.",
+"start": 18.333,
+"end": 18.533
+},
+{
+"word": "He",
+"start": 18.656,
+"end": 18.794
+},
+{
+"word": "ate",
+"start": 18.794,
+"end": 18.917
+},
+{
+"word": "anything",
+"start": 18.917,
+"end": 19.209
+},
+{
+"word": "he",
+"start": 19.209,
+"end": 19.331
+},
+{
+"word": "could",
+"start": 19.331,
+"end": 19.439
+},
+{
+"word": "find.",
+"start": 19.439,
+"end": 19.715
+},
+{
+"word": "Chomp!",
+"start": 19.915,
+"end": 20.145
+},
+{
+"word": "A",
+"start": 20.391,
+"end": 20.468
+},
+{
+"word": "chili",
+"start": 20.468,
+"end": 20.667
+},
+{
+"word": "pepper.",
+"start": 20.667,
+"end": 20.867
+},
+{
+"word": "Fire",
+"start": 21.174,
+"end": 21.343
+},
+{
+"word": "breath!",
+"start": 21.343,
+"end": 21.589
+},
+{
+"word": "Chomp!",
+"start": 21.788,
+"end": 22.08
+},
+{
+"word": "A",
+"start": 22.195,
+"end": 22.372
+},
+{
+"word": "brick.",
+"start": 22.372,
+"end": 22.602
+},
+{
+"word": "Stone",
+"start": 22.947,
+"end": 23.147
+},
+{
+"word": "fists!",
+"start": 23.17,
+"end": 23.485
+},
+{
+"word": "Chomp!",
+"start": 23.83,
+"end": 24.03
+},
+{
+"word": "A",
+"start": 24.199,
+"end": 24.383
+},
+{
+"word": "rocket",
+"start": 24.383,
+"end": 24.552
+},
+{
+"word": "popsicle.",
+"start": 24.683,
+"end": 24.905
+},
+{
+"word": "Now",
+"start": 25.105,
+"end": 25.274
+},
+{
+"word": "he",
+"start": 25.274,
+"end": 25.366
+},
+{
+"word": "could",
+"start": 25.366,
+"end": 25.504
+},
+{
+"word": "fly!",
+"start": 25.504,
+"end": 25.734
+},
+{
+"word": "He",
+"start": 25.995,
+"end": 26.087
+},
+{
+"word": "smashed",
+"start": 26.087,
+"end": 26.395
+},
+{
+"word": "the",
+"start": 26.395,
+"end": 26.548
+},
+{
+"word": "bakery.",
+"start": 26.548,
+"end": 26.763
+},
+{
+"word": "Everyone",
+"start": 26.993,
+"end": 27.224
+},
+{
+"word": "ran.",
+"start": 27.224,
+"end": 27.485
+},
+{
+"word": "Then",
+"start": 27.761,
+"end": 27.915
+},
+{
+"word": "he",
+"start": 28.068,
+"end": 28.114
+},
+{
+"word": "landed",
+"start": 28.114,
+"end": 28.329
+},
+{
+"word": "right",
+"start": 28.329,
+"end": 28.529
+},
+{
+"word": "in",
+"start": 28.529,
+"end": 28.698
+},
+{
+"word": "front",
+"start": 28.698,
+"end": 28.775
+},
+{
+"word": "of",
+"start": 28.775,
+"end": 28.867
+},
+{
+"word": "me.",
+"start": 28.867,
+"end": 29.005
+},
+{
+"word": "What",
+"start": 29.158,
+"end": 29.235
+},
+{
+"word": "did",
+"start": 29.235,
+"end": 29.327
+},
+{
+"word": "you",
+"start": 29.327,
+"end": 29.419
+},
+{
+"word": "eat,",
+"start": 29.419,
+"end": 29.542
+},
+{
+"word": "kid?",
+"start": 29.726,
+"end": 29.788
+},
+{
+"word": "Boing!",
+"start": 30.08,
+"end": 30.356
+},
+{
+"word": "I",
+"start": 30.586,
+"end": 30.694
+},
+{
+"word": "popped",
+"start": 30.694,
+"end": 30.878
+},
+{
+"word": "up.",
+"start": 30.878,
+"end": 31.078
+},
+{
+"word": "He",
+"start": 31.216,
+"end": 31.339
+},
+{
+"word": "laughed",
+"start": 31.339,
+"end": 31.538
+},
+{
+"word": "so",
+"start": 31.538,
+"end": 31.753
+},
+{
+"word": "hard",
+"start": 31.753,
+"end": 31.953
+},
+{
+"word": "he",
+"start": 31.953,
+"end": 32.076
+},
+{
+"word": "opened",
+"start": 32.076,
+"end": 32.306
+},
+{
+"word": "his",
+"start": 32.306,
+"end": 32.429
+},
+{
+"word": "mouth.",
+"start": 32.429,
+"end": 32.629
+},
+{
+"word": "Then",
+"start": 32.859,
+"end": 32.982
+},
+{
+"word": "I",
+"start": 32.982,
+"end": 33.074
+},
+{
+"word": "noticed",
+"start": 33.074,
+"end": 33.289
+},
+{
+"word": "something.",
+"start": 33.289,
+"end": 33.534
+},
+{
+"word": "There",
+"start": 33.688,
+"end": 33.811
+},
+{
+"word": "was",
+"start": 33.811,
+"end": 33.964
+},
+{
+"word": "bubble",
+"start": 33.964,
+"end": 34.179
+},
+{
+"word": "gum",
+"start": 34.179,
+"end": 34.302
+},
+{
+"word": "in",
+"start": 34.302,
+"end": 34.41
+},
+{
+"word": "my",
+"start": 34.41,
+"end": 34.548
+},
+{
+"word": "pocket.",
+"start": 34.548,
+"end": 34.717
+},
+{
+"word": "I",
+"start": 34.886,
+"end": 35.039
+},
+{
+"word": "threw",
+"start": 35.039,
+"end": 35.193
+},
+{
+"word": "it.",
+"start": 35.193,
+"end": 35.362
+},
+{
+"word": "Gulp!",
+"start": 35.592,
+"end": 35.761
+},
+{
+"word": "He",
+"start": 35.945,
+"end": 36.022
+},
+{
+"word": "swallowed",
+"start": 36.022,
+"end": 36.283
+},
+{
+"word": "it",
+"start": 36.283,
+"end": 36.452
+},
+{
+"word": "whole.",
+"start": 36.452,
+"end": 36.651
+},
+{
+"word": "Pop!",
+"start": 36.851,
+"end": 36.974
+},
+{
+"word": "He",
+"start": 37.158,
+"end": 37.312
+},
+{
+"word": "blew",
+"start": 37.312,
+"end": 37.45
+},
+{
+"word": "up",
+"start": 37.45,
+"end": 37.573
+},
+{
+"word": "like",
+"start": 37.573,
+"end": 37.665
+},
+{
+"word": "a",
+"start": 37.734,
+"end": 37.864
+},
+{
+"word": "giant",
+"start": 37.864,
+"end": 38.033
+},
+{
+"word": "pink",
+"start": 38.033,
+"end": 38.218
+},
+{
+"word": "balloon.",
+"start": 38.218,
+"end": 38.509
+},
+{
+"word": "And",
+"start": 38.74,
+"end": 38.847
+},
+{
+"word": "he",
+"start": 38.847,
+"end": 38.939
+},
+{
+"word": "floated",
+"start": 38.939,
+"end": 39.124
+},
+{
+"word": "up,",
+"start": 39.131,
+"end": 39.369
+},
+{
+"word": "and",
+"start": 39.377,
+"end": 39.569
+},
+{
+"word": "up,",
+"start": 39.569,
+"end": 39.814
+},
+{
+"word": "past",
+"start": 39.853,
+"end": 40.075
+},
+{
+"word": "the",
+"start": 40.075,
+"end": 40.26
+},
+{
+"word": "clouds.",
+"start": 40.26,
+"end": 40.521
+},
+{
+"word": "Everyone",
+"start": 40.797,
+"end": 41.058
+},
+{
+"word": "cheered.",
+"start": 41.058,
+"end": 41.381
+},
+{
+"word": "Even",
+"start": 41.58,
+"end": 41.734
+},
+{
+"word": "my",
+"start": 41.734,
+"end": 41.918
+},
+{
+"word": "grandma",
+"start": 41.918,
+"end": 42.133
+},
+{
+"word": "waved",
+"start": 42.133,
+"end": 42.394
+},
+{
+"word": "from",
+"start": 42.394,
+"end": 42.532
+},
+{
+"word": "the",
+"start": 42.532,
+"end": 42.64
+},
+{
+"word": "roof.",
+"start": 42.64,
+"end": 42.793
+},
+{
+"word": "Somewhere",
+"start": 43.085,
+"end": 43.285
+},
+{
+"word": "up",
+"start": 43.285,
+"end": 43.454
+},
+{
+"word": "there,",
+"start": 43.454,
+"end": 43.653
+},
+{
+"word": "Greg",
+"start": 43.853,
+"end": 43.945
+},
+{
+"word": "is",
+"start": 43.945,
+"end": 44.129
+},
+{
+"word": "still",
+"start": 44.129,
+"end": 44.375
+},
+{
+"word": "chewing.",
+"start": 44.375,
+"end": 44.651
+}
+]

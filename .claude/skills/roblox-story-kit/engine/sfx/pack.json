@@ -92,5 +92,13 @@
  "inflate": {
   "lead": 0.0,
   "gain": -4
+ },
+ "deflate": {
+  "gain": -3,
+  "lead": 0.0
+ },
+ "spray": {
+  "gain": -8,
+  "lead": 0.0
  }
 }

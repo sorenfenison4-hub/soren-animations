@@ -104,6 +104,21 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Final: 1347 frames at RS_PCT=67 / 2 samples, two workers (shots 1-24, 25-47) ~6.5 s a frame each, about 75 min;
   finish.py 44.8 s, 64 cues. QA sheet of the encode clean. Not heard (watch with sound).
 
+### breath (2026-12-17) - `roblox-videos/breath/`
+- "In this town, you only have a superpower while you're holding your breath." Built to go viral: frame 0 = Eddie flying at the
+  lens with puffed cheeks (big, crash zoom), the danger in line 2 ("forty feet up, out of air!") that is only paid off at the end
+  (the same high wide comes back as a callback), numbers as pictures (stopwatches 0:03 / 10:00 / 60:00), a villain (Bubble Brad,
+  champion diver, swim cap + goggles + medal), a silly win (a pigeon feather -> sneeze -> he deflates like a let-go balloon into the
+  fountain) and a button (Grandma catches him - "She hadn't breathed since lunch").
+- 193 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 44.9 s (71 words by 15 s), 45 shots, 63 cues. Voice 524 credits (one take).
+- New: `cheeks()` / `cheeks_off()` / `gasp()` (puffed-cheek spheres on the head, reddened skin), `water_jet`, `air_jet`, `spiral`
+  (deflating-balloon flight), `stopwatch` (textures watch_3s/10m/60m), `pizza_box`, `feather`, `swimcap`, `medal`, `puff_people`.
+  Sounds synthesized free (`engine/tools/sfx_breath.py`): deflate, spray. Textures `engine/tools/make_textures_breath.py`.
+- Preview fixes: cheeks first too big and pale (radius 0.25, 38 % red); fireman shot from behind (orbit yaw = his facing + 35);
+  class camera inside the back wall (distance 11 -> 7.6); crowds between lens and subject (ring angles 20-160 = behind him);
+  Eddie lying in Grandma's arms hid her face (lower him to z 1.5); hook too small (start Eddie 6 units from the lens).
+- Final: RS_PCT=67 / 2 samples, two workers, ~7.5 s a frame each.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

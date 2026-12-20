@@ -120,6 +120,26 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Final: RS_PCT=67 / 2 samples, two workers (shots 1-23 and 24-45) side by side, ~7.5 s a frame each, 1,354 frames in ~90 min;
   finish.py mix peak -1.2 dBFS. QA sheet of the encode clean (`roblox-videos/breath/qa.jpg`). Output 44.97 s.
 
+### lie_hair (2026-12-20) - `roblox-videos/lie_hair/`
+- "In this town, every time you tell a lie, your hair grows a foot." Hook: Eddie (big, low angle) with his hair wrapped three
+  times around the school and Fred tied to the flagpole (the end state, paid off by the callback). Examples: barbers are the
+  richest people in town, "my dog ate my homework" kid's afro jams in the school door, Grandma "twenty-nine" with a braid longer
+  than the bus. Eddie's one lie (Leo's drawing - "Yes." Fwoomp, class laughs) -> Fibbing Fred robs the bank, lies, swings his hair
+  like a rope (cops tied, bus lassoed) -> "Lies make hair. And hair makes rope." -> Eddie lies on purpose (broccoli, homework,
+  "Leo is taller than me!" "Hey!") -> throws his hair around the school, ties Fred to the flagpole -> button: Mom "Did you clean
+  your room?" "Yes." Fwoomp.
+- 185 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 43.1 s (69 words by 15 s), 45 shots, 38 cues. Voice 493 credits (one take).
+- New: `rope()` (NURBS tube through points, bevel_factor_end keys grow it along its length - lassos, coils, braids, the hair
+  around the school), `helix()`, `ring()`, `mane()` (hair box hanging from the back of the head, scale-z keys with overshoot),
+  `pile()` (hair heap at the feet), `afro()`, `fwoomp()` burst, `big_rope()` (Eddie -> 3 loops round the school -> flagpole coil),
+  `flagpole()`, `barber_shop()`, `money_rain()`, `broccoli()`, `messy_room()`. Sound `sfx/fwoomp.wav` synthesized free
+  (`engine/tools/sfx_lie.py`); textures `engine/tools/make_textures_lie.py` (barber sign, Leo's crayon drawing).
+- Preview fixes: camera inside the bank (bank body is y -69.5..-60.5; keep cameras at y > -59); a bus between the lens and the
+  braid; the crowd ring between lens and Eddie (angles 20-160 = behind him); hair pile scale 3 swallowed the lens (1.5-1.6 near the
+  camera); coils over faces (keep coil tops under the chin); a bag held up over the face; `facing()` rot 90 = faces +X.
+- Final: RS_PCT=67 / 2 samples, two workers (1-23, 24-45) + a helper on 20-23 at the end, ~8 s a frame each, 1,298 frames in
+  ~1 h 50 min. Killing a worker mid-shot lost one frame (616): check for gaps before finish.py. QA sheet clean. Not heard.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

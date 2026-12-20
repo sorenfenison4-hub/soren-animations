@@ -140,6 +140,28 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Final: RS_PCT=67 / 2 samples, two workers (1-23, 24-45) + a helper on 20-23 at the end, ~8 s a frame each, 1,298 frames in
   ~1 h 50 min. Killing a worker mid-shot lost one frame (616): check for gaps before finish.py. QA sheet clean. Not heard.
 
+### sorry_shrink (2026-12-20) - `roblox-videos/sorry_shrink/`
+- "In this town, every time you say sorry, you shrink to half your size." Hook = the last shot (loops): tiny Eddie beside a giant
+  pigeon, Zip, he shrinks again. Examples: waiters spill soup on you and walk away, bumper cars are banned (sign slams down),
+  Grandma said sorry once in 1970 and lives in a dollhouse. Eddie says sorry for everything (bumps Leo, steps on a cat: Zip, Zip,
+  pigeon-sized, the hallway laughs) -> Stompy Stan (scale 1.6, never said sorry) kicks over the bus, steals the mayor's top hat,
+  smashes the bakery, steps on Eddie: "Ow!" "Oh, sorry!" Zip -> "Then I noticed something": when you step on someone, you say
+  sorry -> Eddie runs under his feet three times (Stan 0.8 -> 0.1) -> "Now Stan was smaller than me." -> callback: still smaller
+  than a pigeon -> button: the pigeon stares, "Sorry." Zip.
+- 183 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 42.6 s (72 words by 15 s), 45 shots, 56 cues. Voice 486 credits (one take).
+- New: `shrink()` (root-scale squash + overshoot, feet stay down) + `zip_fx()` (sparkles fly IN + closing ring), `squash()`
+  (flattened under a foot), `stomp()` (puts a character's foot on a world point at t, any scale), `pigeon2()` (big pigeon with legs,
+  orange eyes, head pivot; `bob_head`), `dollhouse()`, `bumper_car()`, `top_hat()`, `soup_bowl()`, `cafe()`, `hall_set()`.
+  Sound `sfx/zip.wav` synthesized free (`engine/tools/sfx_sorry.py`); textures `engine/tools/make_textures_sorry.py` (banned
+  bumper cars, 1970 calendar, soup cafe sign).
+- Preview fixes: classroom cameras inside seated kids (desks fill the room) -> moved shots 12-19 to `W.hallway_day()` with standing
+  kids; a character between lens and face (separate the pair, front camera); `rot = facing(a, b) + 40` turned a man away from the
+  lens (use -40); dollhouse roof made a V (rot sign); a lifted boot in front of the lens; missing import `set_obj_visible`
+  (from rbx.sets). Tiny characters need the camera 2-4 units away at their head height (z 0.5-1.0).
+- Setup this time: `apt-get update` was needed before libegl1; whisper model download hit HuggingFace 429 rate limits (retried
+  every ~2 min until it went through).
+- Final: RS_PCT=67 / 2 samples, two workers (1-23, 24-45), ~10 s a frame each, 1,284 frames in ~1 h 50 min. QA sheet clean. Not heard.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

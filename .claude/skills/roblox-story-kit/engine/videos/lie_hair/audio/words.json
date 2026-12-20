@@ -1,0 +1,927 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.112
+},
+{
+"word": "this",
+"start": 0.112,
+"end": 0.287
+},
+{
+"word": "town,",
+"start": 0.287,
+"end": 0.543
+},
+{
+"word": "every",
+"start": 0.654,
+"end": 0.814
+},
+{
+"word": "time",
+"start": 0.814,
+"end": 0.99
+},
+{
+"word": "you",
+"start": 0.99,
+"end": 1.101
+},
+{
+"word": "tell",
+"start": 1.101,
+"end": 1.245
+},
+{
+"word": "a",
+"start": 1.245,
+"end": 1.405
+},
+{
+"word": "lie,",
+"start": 1.405,
+"end": 1.596
+},
+{
+"word": "your",
+"start": 1.804,
+"end": 1.883
+},
+{
+"word": "hair",
+"start": 1.883,
+"end": 2.107
+},
+{
+"word": "grows",
+"start": 2.107,
+"end": 2.314
+},
+{
+"word": "a",
+"start": 2.314,
+"end": 2.49
+},
+{
+"word": "foot.",
+"start": 2.49,
+"end": 2.65
+},
+{
+"word": "And",
+"start": 2.905,
+"end": 2.953
+},
+{
+"word": "my",
+"start": 2.953,
+"end": 3.112
+},
+{
+"word": "hair",
+"start": 3.112,
+"end": 3.24
+},
+{
+"word": "was",
+"start": 3.24,
+"end": 3.368
+},
+{
+"word": "wrapped",
+"start": 3.368,
+"end": 3.543
+},
+{
+"word": "around",
+"start": 3.543,
+"end": 3.719
+},
+{
+"word": "the",
+"start": 3.719,
+"end": 3.847
+},
+{
+"word": "whole",
+"start": 3.847,
+"end": 4.006
+},
+{
+"word": "school!",
+"start": 4.006,
+"end": 4.341
+},
+{
+"word": "You",
+"start": 4.613,
+"end": 4.645
+},
+{
+"word": "see,",
+"start": 4.645,
+"end": 4.804
+},
+{
+"word": "nobody",
+"start": 5.163,
+"end": 5.211
+},
+{
+"word": "here",
+"start": 5.211,
+"end": 5.403
+},
+{
+"word": "lies.",
+"start": 5.403,
+"end": 5.754
+},
+{
+"word": "Barbers",
+"start": 6.073,
+"end": 6.329
+},
+{
+"word": "are",
+"start": 6.329,
+"end": 6.504
+},
+{
+"word": "the",
+"start": 6.504,
+"end": 6.664
+},
+{
+"word": "richest",
+"start": 6.664,
+"end": 6.839
+},
+{
+"word": "people",
+"start": 6.839,
+"end": 7.079
+},
+{
+"word": "in",
+"start": 7.079,
+"end": 7.254
+},
+{
+"word": "town.",
+"start": 7.254,
+"end": 7.494
+},
+{
+"word": "Kids",
+"start": 7.717,
+"end": 7.845
+},
+{
+"word": "who",
+"start": 7.845,
+"end": 7.957
+},
+{
+"word": "say,",
+"start": 7.957,
+"end": 8.164
+},
+{
+"word": "\"My",
+"start": 8.324,
+"end": 8.388
+},
+{
+"word": "dog",
+"start": 8.388,
+"end": 8.611
+},
+{
+"word": "ate",
+"start": 8.611,
+"end": 8.707
+},
+{
+"word": "my",
+"start": 8.707,
+"end": 8.882
+},
+{
+"word": "homework,\"",
+"start": 8.882,
+"end": 9.17
+},
+{
+"word": "can't",
+"start": 9.361,
+"end": 9.521
+},
+{
+"word": "fit",
+"start": 9.521,
+"end": 9.633
+},
+{
+"word": "through",
+"start": 9.633,
+"end": 9.76
+},
+{
+"word": "the",
+"start": 9.76,
+"end": 9.872
+},
+{
+"word": "door.",
+"start": 9.872,
+"end": 10.143
+},
+{
+"word": "And",
+"start": 10.335,
+"end": 10.463
+},
+{
+"word": "Grandma",
+"start": 10.463,
+"end": 10.67
+},
+{
+"word": "says",
+"start": 10.67,
+"end": 10.878
+},
+{
+"word": "she's",
+"start": 10.878,
+"end": 11.101
+},
+{
+"word": "twenty-nine,",
+"start": 11.101,
+"end": 11.42
+},
+{
+"word": "so",
+"start": 11.66,
+"end": 11.771
+},
+{
+"word": "her",
+"start": 11.771,
+"end": 11.915
+},
+{
+"word": "braid",
+"start": 11.915,
+"end": 12.138
+},
+{
+"word": "is",
+"start": 12.138,
+"end": 12.282
+},
+{
+"word": "longer",
+"start": 12.282,
+"end": 12.49
+},
+{
+"word": "than",
+"start": 12.49,
+"end": 12.617
+},
+{
+"word": "the",
+"start": 12.617,
+"end": 12.745
+},
+{
+"word": "bus.",
+"start": 12.745,
+"end": 12.952
+},
+{
+"word": "I",
+"start": 13.208,
+"end": 13.351
+},
+{
+"word": "never",
+"start": 13.351,
+"end": 13.639
+},
+{
+"word": "lie.",
+"start": 13.639,
+"end": 13.942
+},
+{
+"word": "Then",
+"start": 14.181,
+"end": 14.293
+},
+{
+"word": "Leo",
+"start": 14.293,
+"end": 14.469
+},
+{
+"word": "showed",
+"start": 14.469,
+"end": 14.66
+},
+{
+"word": "me",
+"start": 14.66,
+"end": 14.756
+},
+{
+"word": "his",
+"start": 14.756,
+"end": 14.868
+},
+{
+"word": "drawing.",
+"start": 14.868,
+"end": 15.139
+},
+{
+"word": "\"Do",
+"start": 15.363,
+"end": 15.41
+},
+{
+"word": "you",
+"start": 15.41,
+"end": 15.506
+},
+{
+"word": "like",
+"start": 15.506,
+"end": 15.618
+},
+{
+"word": "it?\"",
+"start": 15.618,
+"end": 15.794
+},
+{
+"word": "\"Yes.\"",
+"start": 15.937,
+"end": 16.177
+},
+{
+"word": "Fwoomp!",
+"start": 16.496,
+"end": 16.815
+},
+{
+"word": "The",
+"start": 16.975,
+"end": 17.039
+},
+{
+"word": "whole",
+"start": 17.039,
+"end": 17.262
+},
+{
+"word": "class",
+"start": 17.262,
+"end": 17.565
+},
+{
+"word": "laughed.",
+"start": 17.565,
+"end": 17.916
+},
+{
+"word": "Then",
+"start": 18.172,
+"end": 18.347
+},
+{
+"word": "Fibbing",
+"start": 18.363,
+"end": 18.667
+},
+{
+"word": "Fred",
+"start": 18.667,
+"end": 18.858
+},
+{
+"word": "robbed",
+"start": 18.858,
+"end": 19.113
+},
+{
+"word": "the",
+"start": 19.113,
+"end": 19.241
+},
+{
+"word": "bank.",
+"start": 19.241,
+"end": 19.433
+},
+{
+"word": "\"I'm",
+"start": 19.64,
+"end": 19.784
+},
+{
+"word": "not",
+"start": 19.784,
+"end": 19.896
+},
+{
+"word": "a",
+"start": 19.896,
+"end": 20.039
+},
+{
+"word": "robber!\"",
+"start": 20.039,
+"end": 20.247
+},
+{
+"word": "Fwoomp!",
+"start": 20.542,
+"end": 20.869
+},
+{
+"word": "\"This",
+"start": 21.013,
+"end": 21.156
+},
+{
+"word": "isn't",
+"start": 21.156,
+"end": 21.38
+},
+{
+"word": "money!\"",
+"start": 21.38,
+"end": 21.619
+},
+{
+"word": "Fwoomp!",
+"start": 21.875,
+"end": 22.21
+},
+{
+"word": "He",
+"start": 22.37,
+"end": 22.449
+},
+{
+"word": "swung",
+"start": 22.449,
+"end": 22.625
+},
+{
+"word": "his",
+"start": 22.625,
+"end": 22.769
+},
+{
+"word": "hair",
+"start": 22.769,
+"end": 22.944
+},
+{
+"word": "like",
+"start": 22.944,
+"end": 23.072
+},
+{
+"word": "a",
+"start": 23.072,
+"end": 23.215
+},
+{
+"word": "rope.",
+"start": 23.215,
+"end": 23.391
+},
+{
+"word": "He",
+"start": 23.495,
+"end": 23.646
+},
+{
+"word": "tied",
+"start": 23.646,
+"end": 23.838
+},
+{
+"word": "up",
+"start": 23.838,
+"end": 23.95
+},
+{
+"word": "the",
+"start": 23.95,
+"end": 24.045
+},
+{
+"word": "cops.",
+"start": 24.045,
+"end": 24.285
+},
+{
+"word": "He",
+"start": 24.524,
+"end": 24.54
+},
+{
+"word": "lassoed",
+"start": 24.54,
+"end": 24.907
+},
+{
+"word": "the",
+"start": 24.907,
+"end": 24.987
+},
+{
+"word": "bus.",
+"start": 24.987,
+"end": 25.211
+},
+{
+"word": "Nobody",
+"start": 25.53,
+"end": 25.721
+},
+{
+"word": "could",
+"start": 25.721,
+"end": 25.913
+},
+{
+"word": "stop",
+"start": 25.913,
+"end": 26.104
+},
+{
+"word": "him.",
+"start": 26.104,
+"end": 26.248
+},
+{
+"word": "Then",
+"start": 26.472,
+"end": 26.551
+},
+{
+"word": "I",
+"start": 26.551,
+"end": 26.663
+},
+{
+"word": "noticed",
+"start": 26.663,
+"end": 26.918
+},
+{
+"word": "something.",
+"start": 26.918,
+"end": 27.206
+},
+{
+"word": "Lies",
+"start": 27.493,
+"end": 27.685
+},
+{
+"word": "make",
+"start": 27.685,
+"end": 27.924
+},
+{
+"word": "hair.",
+"start": 27.924,
+"end": 28.211
+},
+{
+"word": "And",
+"start": 28.483,
+"end": 28.531
+},
+{
+"word": "hair",
+"start": 28.531,
+"end": 28.786
+},
+{
+"word": "makes",
+"start": 28.786,
+"end": 29.009
+},
+{
+"word": "rope.",
+"start": 29.009,
+"end": 29.249
+},
+{
+"word": "So",
+"start": 29.456,
+"end": 29.568
+},
+{
+"word": "I",
+"start": 29.568,
+"end": 29.712
+},
+{
+"word": "lied",
+"start": 29.712,
+"end": 29.935
+},
+{
+"word": "as",
+"start": 29.935,
+"end": 30.079
+},
+{
+"word": "fast",
+"start": 30.079,
+"end": 30.286
+},
+{
+"word": "as",
+"start": 30.286,
+"end": 30.43
+},
+{
+"word": "I",
+"start": 30.43,
+"end": 30.526
+},
+{
+"word": "could.",
+"start": 30.526,
+"end": 30.701
+},
+{
+"word": "\"I",
+"start": 30.941,
+"end": 31.02
+},
+{
+"word": "love",
+"start": 31.02,
+"end": 31.276
+},
+{
+"word": "broccoli!\"",
+"start": 31.276,
+"end": 31.659
+},
+{
+"word": "Fwoomp!",
+"start": 32.01,
+"end": 32.249
+},
+{
+"word": "\"I",
+"start": 32.409,
+"end": 32.489
+},
+{
+"word": "did",
+"start": 32.489,
+"end": 32.585
+},
+{
+"word": "my",
+"start": 32.585,
+"end": 32.728
+},
+{
+"word": "homework!\"",
+"start": 32.728,
+"end": 33.0
+},
+{
+"word": "Fwoomp!",
+"start": 33.303,
+"end": 33.622
+},
+{
+"word": "\"Leo",
+"start": 33.83,
+"end": 33.957
+},
+{
+"word": "is",
+"start": 33.957,
+"end": 34.149
+},
+{
+"word": "taller",
+"start": 34.149,
+"end": 34.372
+},
+{
+"word": "than",
+"start": 34.372,
+"end": 34.5
+},
+{
+"word": "me!\"",
+"start": 34.5,
+"end": 34.676
+},
+{
+"word": "\"Hey!\"",
+"start": 34.915,
+"end": 35.138
+},
+{
+"word": "Fwoomp!",
+"start": 35.434,
+"end": 35.777
+},
+{
+"word": "I",
+"start": 35.952,
+"end": 36.016
+},
+{
+"word": "threw",
+"start": 36.016,
+"end": 36.192
+},
+{
+"word": "my",
+"start": 36.192,
+"end": 36.351
+},
+{
+"word": "hair",
+"start": 36.351,
+"end": 36.463
+},
+{
+"word": "around",
+"start": 36.463,
+"end": 36.671
+},
+{
+"word": "the",
+"start": 36.671,
+"end": 36.782
+},
+{
+"word": "school",
+"start": 36.782,
+"end": 36.958
+},
+{
+"word": "and",
+"start": 36.958,
+"end": 37.118
+},
+{
+"word": "tied",
+"start": 37.118,
+"end": 37.325
+},
+{
+"word": "Fred",
+"start": 37.341,
+"end": 37.501
+},
+{
+"word": "to",
+"start": 37.501,
+"end": 37.644
+},
+{
+"word": "the",
+"start": 37.644,
+"end": 37.756
+},
+{
+"word": "flagpole.",
+"start": 37.884,
+"end": 38.123
+},
+{
+"word": "Got",
+"start": 38.395,
+"end": 38.506
+},
+{
+"word": "him!",
+"start": 38.506,
+"end": 38.65
+},
+{
+"word": "That's",
+"start": 38.825,
+"end": 39.001
+},
+{
+"word": "how",
+"start": 39.001,
+"end": 39.081
+},
+{
+"word": "my",
+"start": 39.081,
+"end": 39.225
+},
+{
+"word": "hair",
+"start": 39.225,
+"end": 39.336
+},
+{
+"word": "got",
+"start": 39.336,
+"end": 39.48
+},
+{
+"word": "wrapped",
+"start": 39.48,
+"end": 39.624
+},
+{
+"word": "around",
+"start": 39.624,
+"end": 39.799
+},
+{
+"word": "the",
+"start": 39.799,
+"end": 39.927
+},
+{
+"word": "whole",
+"start": 39.927,
+"end": 40.07
+},
+{
+"word": "school.",
+"start": 40.07,
+"end": 40.39
+},
+{
+"word": "Then",
+"start": 40.645,
+"end": 40.757
+},
+{
+"word": "Mom",
+"start": 40.757,
+"end": 40.932
+},
+{
+"word": "asked,",
+"start": 40.932,
+"end": 41.188
+},
+{
+"word": "\"Did",
+"start": 41.299,
+"end": 41.363
+},
+{
+"word": "you",
+"start": 41.363,
+"end": 41.475
+},
+{
+"word": "clean",
+"start": 41.475,
+"end": 41.635
+},
+{
+"word": "your",
+"start": 41.635,
+"end": 41.778
+},
+{
+"word": "room?\"",
+"start": 41.778,
+"end": 41.986
+},
+{
+"word": "\"Yes.\"",
+"start": 42.273,
+"end": 42.449
+},
+{
+"word": "Fwoomp.",
+"start": 42.768,
+"end": 43.023
+}
+]

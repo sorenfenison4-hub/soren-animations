@@ -100,5 +100,9 @@
  "spray": {
   "gain": -8,
   "lead": 0.0
+ },
+ "fwoomp": {
+  "gain": -2,
+  "lead": 0.08
  }
 }

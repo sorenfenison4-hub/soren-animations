@@ -1,0 +1,917 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.118
+},
+{
+"word": "this",
+"start": 0.118,
+"end": 0.251
+},
+{
+"word": "town,",
+"start": 0.251,
+"end": 0.487
+},
+{
+"word": "every",
+"start": 0.605,
+"end": 0.753
+},
+{
+"word": "time",
+"start": 0.753,
+"end": 0.9
+},
+{
+"word": "you",
+"start": 0.9,
+"end": 1.004
+},
+{
+"word": "say",
+"start": 1.004,
+"end": 1.166
+},
+{
+"word": "sorry,",
+"start": 1.166,
+"end": 1.417
+},
+{
+"word": "you",
+"start": 1.624,
+"end": 1.683
+},
+{
+"word": "shrink",
+"start": 1.683,
+"end": 1.875
+},
+{
+"word": "to",
+"start": 1.875,
+"end": 2.052
+},
+{
+"word": "half",
+"start": 2.052,
+"end": 2.17
+},
+{
+"word": "your",
+"start": 2.17,
+"end": 2.318
+},
+{
+"word": "size.",
+"start": 2.318,
+"end": 2.613
+},
+{
+"word": "And",
+"start": 2.849,
+"end": 2.893
+},
+{
+"word": "I",
+"start": 2.893,
+"end": 2.982
+},
+{
+"word": "was",
+"start": 2.982,
+"end": 3.115
+},
+{
+"word": "smaller",
+"start": 3.115,
+"end": 3.321
+},
+{
+"word": "than",
+"start": 3.321,
+"end": 3.454
+},
+{
+"word": "a",
+"start": 3.454,
+"end": 3.602
+},
+{
+"word": "pigeon!",
+"start": 3.602,
+"end": 3.779
+},
+{
+"word": "You",
+"start": 4.059,
+"end": 4.104
+},
+{
+"word": "see,",
+"start": 4.104,
+"end": 4.237
+},
+{
+"word": "nobody",
+"start": 4.429,
+"end": 4.591
+},
+{
+"word": "here",
+"start": 4.591,
+"end": 4.842
+},
+{
+"word": "ever",
+"start": 4.842,
+"end": 5.093
+},
+{
+"word": "apologizes.",
+"start": 5.152,
+"end": 5.639
+},
+{
+"word": "Waiters",
+"start": 5.949,
+"end": 6.17
+},
+{
+"word": "spill",
+"start": 6.17,
+"end": 6.362
+},
+{
+"word": "soup",
+"start": 6.362,
+"end": 6.569
+},
+{
+"word": "on",
+"start": 6.569,
+"end": 6.717
+},
+{
+"word": "you",
+"start": 6.717,
+"end": 6.805
+},
+{
+"word": "and",
+"start": 6.805,
+"end": 6.909
+},
+{
+"word": "just",
+"start": 6.909,
+"end": 7.012
+},
+{
+"word": "walk",
+"start": 7.012,
+"end": 7.189
+},
+{
+"word": "away.",
+"start": 7.189,
+"end": 7.455
+},
+{
+"word": "Bumper",
+"start": 7.72,
+"end": 7.883
+},
+{
+"word": "cars",
+"start": 7.883,
+"end": 8.06
+},
+{
+"word": "are",
+"start": 8.06,
+"end": 8.208
+},
+{
+"word": "banned.",
+"start": 8.208,
+"end": 8.518
+},
+{
+"word": "And",
+"start": 8.739,
+"end": 8.813
+},
+{
+"word": "Grandma",
+"start": 8.813,
+"end": 9.019
+},
+{
+"word": "said",
+"start": 9.019,
+"end": 9.182
+},
+{
+"word": "sorry",
+"start": 9.182,
+"end": 9.418
+},
+{
+"word": "once",
+"start": 9.418,
+"end": 9.669
+},
+{
+"word": "in",
+"start": 9.669,
+"end": 9.861
+},
+{
+"word": "nineteen",
+"start": 9.861,
+"end": 10.121
+},
+{
+"word": "seventy,",
+"start": 10.121,
+"end": 10.348
+},
+{
+"word": "so",
+"start": 10.451,
+"end": 10.555
+},
+{
+"word": "now",
+"start": 10.555,
+"end": 10.658
+},
+{
+"word": "she",
+"start": 10.658,
+"end": 10.776
+},
+{
+"word": "lives",
+"start": 10.776,
+"end": 10.879
+},
+{
+"word": "in",
+"start": 10.879,
+"end": 10.953
+},
+{
+"word": "a",
+"start": 10.953,
+"end": 11.086
+},
+{
+"word": "dollhouse.",
+"start": 11.086,
+"end": 11.411
+},
+{
+"word": "But",
+"start": 11.647,
+"end": 11.721
+},
+{
+"word": "I",
+"start": 11.721,
+"end": 11.868
+},
+{
+"word": "say",
+"start": 11.868,
+"end": 12.031
+},
+{
+"word": "sorry",
+"start": 12.031,
+"end": 12.267
+},
+{
+"word": "for",
+"start": 12.267,
+"end": 12.488
+},
+{
+"word": "everything.",
+"start": 12.488,
+"end": 12.813
+},
+{
+"word": "I",
+"start": 13.079,
+"end": 13.138
+},
+{
+"word": "bumped",
+"start": 13.138,
+"end": 13.271
+},
+{
+"word": "into",
+"start": 13.271,
+"end": 13.433
+},
+{
+"word": "Leo.",
+"start": 13.433,
+"end": 13.596
+},
+{
+"word": "\"Sorry!\"",
+"start": 13.832,
+"end": 14.009
+},
+{
+"word": "Zip!",
+"start": 14.26,
+"end": 14.393
+},
+{
+"word": "I",
+"start": 14.585,
+"end": 14.658
+},
+{
+"word": "stepped",
+"start": 14.658,
+"end": 14.791
+},
+{
+"word": "on",
+"start": 14.791,
+"end": 14.865
+},
+{
+"word": "a",
+"start": 14.865,
+"end": 14.968
+},
+{
+"word": "cat.",
+"start": 14.968,
+"end": 15.101
+},
+{
+"word": "\"Sorry!\"",
+"start": 15.308,
+"end": 15.515
+},
+{
+"word": "Zip!",
+"start": 15.721,
+"end": 15.898
+},
+{
+"word": "The",
+"start": 16.076,
+"end": 16.164
+},
+{
+"word": "whole",
+"start": 16.164,
+"end": 16.371
+},
+{
+"word": "class",
+"start": 16.371,
+"end": 16.681
+},
+{
+"word": "laughed.",
+"start": 16.681,
+"end": 17.035
+},
+{
+"word": "Then",
+"start": 17.271,
+"end": 17.448
+},
+{
+"word": "Stompy",
+"start": 17.463,
+"end": 17.847
+},
+{
+"word": "Stan",
+"start": 17.847,
+"end": 18.068
+},
+{
+"word": "came",
+"start": 18.068,
+"end": 18.26
+},
+{
+"word": "to",
+"start": 18.26,
+"end": 18.378
+},
+{
+"word": "town.",
+"start": 18.378,
+"end": 18.585
+},
+{
+"word": "Biggest",
+"start": 18.836,
+"end": 19.087
+},
+{
+"word": "bully",
+"start": 19.087,
+"end": 19.323
+},
+{
+"word": "ever.",
+"start": 19.331,
+"end": 19.589
+},
+{
+"word": "He",
+"start": 19.796,
+"end": 19.884
+},
+{
+"word": "never",
+"start": 19.884,
+"end": 20.017
+},
+{
+"word": "said",
+"start": 20.017,
+"end": 20.165
+},
+{
+"word": "sorry",
+"start": 20.165,
+"end": 20.386
+},
+{
+"word": "in",
+"start": 20.386,
+"end": 20.475
+},
+{
+"word": "his",
+"start": 20.475,
+"end": 20.563
+},
+{
+"word": "life.",
+"start": 20.563,
+"end": 20.799
+},
+{
+"word": "He",
+"start": 20.991,
+"end": 21.109
+},
+{
+"word": "kicked",
+"start": 21.109,
+"end": 21.257
+},
+{
+"word": "over",
+"start": 21.257,
+"end": 21.39
+},
+{
+"word": "the",
+"start": 21.39,
+"end": 21.508
+},
+{
+"word": "bus.",
+"start": 21.508,
+"end": 21.7
+},
+{
+"word": "He",
+"start": 21.788,
+"end": 21.921
+},
+{
+"word": "stole",
+"start": 21.921,
+"end": 22.113
+},
+{
+"word": "the",
+"start": 22.113,
+"end": 22.246
+},
+{
+"word": "mayor's",
+"start": 22.246,
+"end": 22.497
+},
+{
+"word": "hat.",
+"start": 22.497,
+"end": 22.615
+},
+{
+"word": "He",
+"start": 22.792,
+"end": 22.851
+},
+{
+"word": "smashed",
+"start": 22.851,
+"end": 23.132
+},
+{
+"word": "the",
+"start": 23.132,
+"end": 23.279
+},
+{
+"word": "bakery.",
+"start": 23.279,
+"end": 23.53
+},
+{
+"word": "And",
+"start": 23.707,
+"end": 23.811
+},
+{
+"word": "he",
+"start": 23.811,
+"end": 23.87
+},
+{
+"word": "was",
+"start": 23.87,
+"end": 23.988
+},
+{
+"word": "coming",
+"start": 23.988,
+"end": 24.165
+},
+{
+"word": "right",
+"start": 24.165,
+"end": 24.357
+},
+{
+"word": "at",
+"start": 24.357,
+"end": 24.505
+},
+{
+"word": "me.",
+"start": 24.505,
+"end": 24.652
+},
+{
+"word": "Stomp!",
+"start": 24.933,
+"end": 25.139
+},
+{
+"word": "\"Ow!\"",
+"start": 25.39,
+"end": 25.597
+},
+{
+"word": "\"Oh,",
+"start": 25.863,
+"end": 26.01
+},
+{
+"word": "sorry!\"",
+"start": 26.143,
+"end": 26.364
+},
+{
+"word": "Zip!",
+"start": 26.615,
+"end": 26.704
+},
+{
+"word": "Then",
+"start": 26.896,
+"end": 27.014
+},
+{
+"word": "I",
+"start": 27.014,
+"end": 27.103
+},
+{
+"word": "noticed",
+"start": 27.103,
+"end": 27.294
+},
+{
+"word": "something.",
+"start": 27.294,
+"end": 27.545
+},
+{
+"word": "Nobody",
+"start": 27.737,
+"end": 27.944
+},
+{
+"word": "can",
+"start": 27.944,
+"end": 28.092
+},
+{
+"word": "help",
+"start": 28.092,
+"end": 28.239
+},
+{
+"word": "it.",
+"start": 28.239,
+"end": 28.372
+},
+{
+"word": "When",
+"start": 28.505,
+"end": 28.594
+},
+{
+"word": "you",
+"start": 28.594,
+"end": 28.682
+},
+{
+"word": "step",
+"start": 28.682,
+"end": 28.844
+},
+{
+"word": "on",
+"start": 28.844,
+"end": 29.007
+},
+{
+"word": "someone,",
+"start": 29.007,
+"end": 29.243
+},
+{
+"word": "you",
+"start": 29.346,
+"end": 29.405
+},
+{
+"word": "say",
+"start": 29.405,
+"end": 29.553
+},
+{
+"word": "sorry.",
+"start": 29.553,
+"end": 29.804
+},
+{
+"word": "So",
+"start": 29.996,
+"end": 30.188
+},
+{
+"word": "I",
+"start": 30.21,
+"end": 30.38
+},
+{
+"word": "ran",
+"start": 30.38,
+"end": 30.527
+},
+{
+"word": "under",
+"start": 30.527,
+"end": 30.675
+},
+{
+"word": "his",
+"start": 30.675,
+"end": 30.793
+},
+{
+"word": "feet.",
+"start": 30.793,
+"end": 30.955
+},
+{
+"word": "Stomp!",
+"start": 31.133,
+"end": 31.472
+},
+{
+"word": "\"Ow!\"",
+"start": 31.679,
+"end": 31.93
+},
+{
+"word": "\"Sorry!\"",
+"start": 32.136,
+"end": 32.373
+},
+{
+"word": "Zip!",
+"start": 32.55,
+"end": 32.756
+},
+{
+"word": "Stomp!",
+"start": 32.963,
+"end": 33.273
+},
+{
+"word": "\"Ow!\"",
+"start": 33.48,
+"end": 33.716
+},
+{
+"word": "\"Sorry!\"",
+"start": 33.923,
+"end": 34.159
+},
+{
+"word": "Zip!",
+"start": 34.336,
+"end": 34.557
+},
+{
+"word": "Stomp!",
+"start": 34.734,
+"end": 35.059
+},
+{
+"word": "\"Ow!\"",
+"start": 35.266,
+"end": 35.502
+},
+{
+"word": "\"Sorry!\"",
+"start": 35.768,
+"end": 35.974
+},
+{
+"word": "Zip!",
+"start": 36.122,
+"end": 36.358
+},
+{
+"word": "Now",
+"start": 36.55,
+"end": 36.742
+},
+{
+"word": "Stan",
+"start": 36.742,
+"end": 37.022
+},
+{
+"word": "was",
+"start": 37.022,
+"end": 37.17
+},
+{
+"word": "smaller",
+"start": 37.17,
+"end": 37.377
+},
+{
+"word": "than",
+"start": 37.377,
+"end": 37.51
+},
+{
+"word": "me.",
+"start": 37.51,
+"end": 37.687
+},
+{
+"word": "And",
+"start": 37.834,
+"end": 37.938
+},
+{
+"word": "me?",
+"start": 37.938,
+"end": 38.085
+},
+{
+"word": "Still",
+"start": 38.366,
+"end": 38.484
+},
+{
+"word": "smaller",
+"start": 38.484,
+"end": 38.764
+},
+{
+"word": "than",
+"start": 38.764,
+"end": 38.882
+},
+{
+"word": "a",
+"start": 38.882,
+"end": 39.001
+},
+{
+"word": "pigeon.",
+"start": 39.001,
+"end": 39.148
+},
+{
+"word": "A",
+"start": 39.384,
+"end": 39.488
+},
+{
+"word": "pigeon",
+"start": 39.488,
+"end": 39.665
+},
+{
+"word": "landed",
+"start": 39.665,
+"end": 39.886
+},
+{
+"word": "right",
+"start": 39.886,
+"end": 40.078
+},
+{
+"word": "next",
+"start": 40.078,
+"end": 40.255
+},
+{
+"word": "to",
+"start": 40.255,
+"end": 40.359
+},
+{
+"word": "me.",
+"start": 40.359,
+"end": 40.506
+},
+{
+"word": "It",
+"start": 40.61,
+"end": 40.698
+},
+{
+"word": "stared",
+"start": 40.698,
+"end": 40.934
+},
+{
+"word": "at",
+"start": 40.934,
+"end": 41.082
+},
+{
+"word": "me.",
+"start": 41.082,
+"end": 41.244
+},
+{
+"word": "So",
+"start": 41.362,
+"end": 41.466
+},
+{
+"word": "I",
+"start": 41.466,
+"end": 41.569
+},
+{
+"word": "said...",
+"start": 41.569,
+"end": 41.731
+},
+{
+"word": "\"Sorry.\"",
+"start": 41.901,
+"end": 42.145
+},
+{
+"word": "Zip.",
+"start": 42.396,
+"end": 42.558
+}
+]

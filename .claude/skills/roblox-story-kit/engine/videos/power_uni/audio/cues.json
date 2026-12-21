@@ -1,0 +1,352 @@
+[
+ {
+  "t": 0.0,
+  "name": "tickle",
+  "vol": 1.0,
+  "shot": 1
+ },
+ {
+  "t": 0.02,
+  "name": "boing",
+  "vol": 0.6,
+  "shot": 1
+ },
+ {
+  "t": 0.899,
+  "name": "whoosh",
+  "vol": 0.8,
+  "shot": 2
+ },
+ {
+  "t": 1.399,
+  "name": "whoosh",
+  "vol": 0.7,
+  "shot": 2
+ },
+ {
+  "t": 2.106,
+  "name": "flame",
+  "vol": 0.5,
+  "shot": 3
+ },
+ {
+  "t": 2.206,
+  "name": "sparkle",
+  "vol": 0.7,
+  "shot": 3
+ },
+ {
+  "t": 2.406,
+  "name": "laser",
+  "vol": 0.6,
+  "shot": 3
+ },
+ {
+  "t": 3.544,
+  "name": "tickle",
+  "vol": 0.8,
+  "shot": 4
+ },
+ {
+  "t": 4.567,
+  "name": "kids_laugh",
+  "vol": 0.4,
+  "shot": 5
+ },
+ {
+  "t": 7.711,
+  "name": "squeak",
+  "vol": 1.0,
+  "shot": 7
+ },
+ {
+  "t": 7.731,
+  "name": "chomp",
+  "vol": 0.7,
+  "shot": 7
+ },
+ {
+  "t": 8.095,
+  "name": "sparkle",
+  "vol": 0.6,
+  "shot": 8
+ },
+ {
+  "t": 8.295,
+  "name": "squeak",
+  "vol": 0.5,
+  "shot": 8
+ },
+ {
+  "t": 8.878,
+  "name": "boom",
+  "vol": 0.5,
+  "shot": 9
+ },
+ {
+  "t": 8.928,
+  "name": "cheer",
+  "vol": 0.5,
+  "shot": 9
+ },
+ {
+  "t": 9.926,
+  "name": "bolt",
+  "vol": 1.0,
+  "shot": 10
+ },
+ {
+  "t": 10.201,
+  "name": "bolt",
+  "vol": 1.0,
+  "shot": 11
+ },
+ {
+  "t": 11.004,
+  "name": "whoosh",
+  "vol": 1.0,
+  "shot": 12
+ },
+ {
+  "t": 12.269,
+  "name": "whoosh",
+  "vol": 0.6,
+  "shot": 13
+ },
+ {
+  "t": 12.447,
+  "name": "splash",
+  "vol": 1.0,
+  "shot": 14
+ },
+ {
+  "t": 13.256,
+  "name": "fwip",
+  "vol": 0.8,
+  "shot": 15
+ },
+ {
+  "t": 13.556,
+  "name": "boing",
+  "vol": 0.6,
+  "shot": 15
+ },
+ {
+  "t": 15.087,
+  "name": "sparkle",
+  "vol": 1.0,
+  "shot": 17
+ },
+ {
+  "t": 16.13,
+  "name": "tickle",
+  "vol": 0.8,
+  "shot": 18
+ },
+ {
+  "t": 17.21,
+  "name": "kids_laugh",
+  "vol": 1.0,
+  "shot": 19
+ },
+ {
+  "t": 18.456,
+  "name": "paper",
+  "vol": 0.5,
+  "shot": 20
+ },
+ {
+  "t": 19.728,
+  "name": "stomp",
+  "vol": 1.0,
+  "shot": 21
+ },
+ {
+  "t": 19.728,
+  "name": "boom",
+  "vol": 0.8,
+  "shot": 21
+ },
+ {
+  "t": 20.487,
+  "name": "crowd",
+  "vol": 0.5,
+  "dur": 1.2,
+  "shot": 22
+ },
+ {
+  "t": 20.687,
+  "name": "stomp",
+  "vol": 0.9,
+  "shot": 22
+ },
+ {
+  "t": 21.37,
+  "name": "clang",
+  "vol": 1.0,
+  "shot": 23
+ },
+ {
+  "t": 21.487,
+  "name": "stomp",
+  "vol": 0.9,
+  "shot": 22
+ },
+ {
+  "t": 22.109,
+  "name": "rise",
+  "vol": 0.6,
+  "shot": 24
+ },
+ {
+  "t": 22.977,
+  "name": "whoosh",
+  "vol": 0.8,
+  "shot": 25
+ },
+ {
+  "t": 23.571,
+  "name": "clang",
+  "vol": 1.0,
+  "shot": 26
+ },
+ {
+  "t": 24.28,
+  "name": "whoosh",
+  "vol": 0.8,
+  "shot": 27
+ },
+ {
+  "t": 24.78,
+  "name": "whoosh",
+  "vol": 0.8,
+  "shot": 27
+ },
+ {
+  "t": 25.303,
+  "name": "whoosh",
+  "vol": 1.0,
+  "shot": 28
+ },
+ {
+  "t": 25.954,
+  "name": "crickets",
+  "vol": 0.6,
+  "shot": 29
+ },
+ {
+  "t": 26.74,
+  "name": "fwip",
+  "vol": 0.8,
+  "shot": 30
+ },
+ {
+  "t": 26.94,
+  "name": "rope",
+  "vol": 0.7,
+  "shot": 30
+ },
+ {
+  "t": 27.533,
+  "name": "snap",
+  "vol": 1.0,
+  "shot": 31
+ },
+ {
+  "t": 28.377,
+  "name": "clang",
+  "vol": 0.6,
+  "shot": 32
+ },
+ {
+  "t": 28.776,
+  "name": "rise",
+  "vol": 0.8,
+  "shot": 33
+ },
+ {
+  "t": 28.826,
+  "name": "boom",
+  "vol": 0.7,
+  "shot": 33
+ },
+ {
+  "t": 28.976,
+  "name": "crowd",
+  "vol": 0.6,
+  "dur": 1.2,
+  "shot": 33
+ },
+ {
+  "t": 30.467,
+  "name": "ding",
+  "vol": 0.7,
+  "shot": 34
+ },
+ {
+  "t": 34.016,
+  "name": "tickle",
+  "vol": 1.0,
+  "shot": 38
+ },
+ {
+  "t": 34.855,
+  "name": "tickle",
+  "vol": 1.0,
+  "shot": 39
+ },
+ {
+  "t": 36.382,
+  "name": "boing",
+  "vol": 0.6,
+  "shot": 42
+ },
+ {
+  "t": 36.582,
+  "name": "kids_laugh",
+  "vol": 0.4,
+  "shot": 42
+ },
+ {
+  "t": 38.583,
+  "name": "boom",
+  "vol": 0.8,
+  "shot": 43
+ },
+ {
+  "t": 38.633,
+  "name": "thud",
+  "vol": 1.0,
+  "shot": 43
+ },
+ {
+  "t": 38.783,
+  "name": "cheer",
+  "vol": 0.7,
+  "shot": 43
+ },
+ {
+  "t": 39.117,
+  "name": "thud",
+  "vol": 0.8,
+  "shot": 44
+ },
+ {
+  "t": 39.417,
+  "name": "rimshot",
+  "vol": 0.5,
+  "shot": 44
+ },
+ {
+  "t": 41.832,
+  "name": "tickle",
+  "vol": 1.0,
+  "shot": 46
+ },
+ {
+  "t": 42.032,
+  "name": "kids_laugh",
+  "vol": 0.6,
+  "shot": 46
+ }
+]

@@ -162,6 +162,30 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
   every ~2 min until it went through).
 - Final: RS_PCT=67 / 2 samples, two workers (1-23, 24-45), ~10 s a frame each, 1,284 frames in ~1 h 50 min. QA sheet clean. Not heard.
 
+### power_uni (2026-12-21) - `roblox-videos/power_uni/`
+- The user asked for "a power university, everyone gets powers somehow, you get what seems a useless power but you save the
+  school". "In this town, every kid goes to Power University, and everybody gets a superpower. Mine was tickling. And it just saved
+  the whole school!" Hook: Iron Ivan (30-foot metal giant) laughing with the school held over his head. Examples = how powers come:
+  Leo bitten by a glowing hamster (lifts a car), Mia hit by lightning at the bus (super speed), the lunch lady fell into the soup
+  (rubber arms). Eddie: a glowing feather lands on his nose -> makes anything ticklish (tickles a desk), class laughs, "TICKLE BOY"
+  on the board. Ivan: Clang (Leo's punch), Whoosh (Mia's circles), Snap (the arm coils burst), lifts the school -> "Then I noticed
+  something": he never smiled, nobody ever tickled him -> Tickle, tickle -> Heh, Hehe, HA HA -> puts the school down, rolls on the
+  ground -> button: Leo still calls me Tickle Boy - "Tickle, tickle" (Leo collapses laughing).
+- 182 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 42.3 s (68 words by 15 s), 46 shots, 58 cues. Voice 503 credits (one take).
+- New: `ivan()` (Char scale 6, metallic materials via `metalize()`, rivets, head bolt), `school_rig()` / `school_up(t, wob, Iv=)`
+  (whole school + banner on one empty, set on the giant's hands), `fingers()` (wiggling finger stubs), `tickle_rays()` (stars
+  streaming from both hands to a point), `glow_squiggles()`, `bolt_strike()` (zig-zag lightning + flash), `streaks()`, `hamster()`
+  (glowing), `soup_pot()`, `splash()`, `coils()` (rubber-arm rings round a leg that burst), `stretch()` (arm pivots scaled along
+  their length), `lunch_lady()` (hairnet, apron), `mia()`, cafeteria in `W.hallway_day()`. The school sign is swapped for
+  `school_sign_pu.png` in `street()`. Sounds synthesized free (`engine/tools/sfx_power.py`): clang, bolt, snap, tickle, squeak.
+  Textures `engine/tools/make_textures_power.py` (Power University banner + sign, Powers 101 and Tickle Boy chalkboards, cafeteria).
+- Preview fixes: classroom cameras with yaw 180-200 sit inside the board wall (y 14) - shoot from the desk side (yaw 0) or keep the
+  orbit target low in y; a car flipped over Leo's head hid his face (upright, higher); lunch lady seen from behind (face -Y, fall
+  backward); the lying giant's head went out of frame (shift the root -X); hook first showed Eddie's back and a foreshortened giant -
+  a front mid-height camera on the laughing face reads best; `run` is a Char method (`Mi.run(...)`), not a global.
+- Final: RS_PCT=67 / 2 samples, two workers (1-23, 24-46) + a helper on 23, ~9-10 s a frame each, 1,277 frames in ~1 h 50 min.
+  QA sheet of the encode clean. Not heard.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

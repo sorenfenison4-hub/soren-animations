@@ -108,5 +108,25 @@
  "zip": {
   "lead": 0.02,
   "gain": -3
+ },
+ "clang": {
+  "lead": 0.0,
+  "gain": -2
+ },
+ "bolt": {
+  "lead": 0.0,
+  "gain": -2
+ },
+ "snap": {
+  "lead": 0.0,
+  "gain": -2
+ },
+ "tickle": {
+  "lead": 0.0,
+  "gain": -4
+ },
+ "squeak": {
+  "lead": 0.0,
+  "gain": -6
  }
 }

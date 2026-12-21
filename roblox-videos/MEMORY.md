@@ -176,6 +176,7 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Local Blender over Remote Control didn't connect (no shared folders were listed); the cloud path works.
 
 ## Rules from the user
+- Every finished video: put the full YouTube title and description IN THE FINAL REPLY (not only in description.txt) (2026-12-21: "tell me that every time you make a video").
 - Roblox videos are separate from Soren Animations (2026-12-14); keep them out of PLAN.md and the results log.
 - Openings start with "In this town, ..." (2026-12-14).
 - Give the credit cost before starting a video when asked; one video only when asked ("don't make another").

@@ -186,6 +186,22 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Final: RS_PCT=67 / 2 samples, two workers (1-23, 24-46) + a helper on 23, ~9-10 s a frame each, 1,277 frames in ~1 h 50 min.
   QA sheet of the encode clean. Not heard.
 
+### shadow (2026-12-22) - `roblox-videos/shadow/`
+- "In this town, your shadow does whatever you secretly want to do. And mine just tackled a bank robber!" Examples: teacher loves
+  Mondays (shadow asleep on the desk), dad's soup (shadow feeds the dog), grandma too old to dance (shadow dances). Eddie says he
+  isn't scared, his shadow hides in a locker. Mister Smiles gives free ice cream while the bank, toy store and school get robbed ->
+  "Then I noticed something": he has no shadow -> it is behind him with the money -> grows taller than the school -> Eddie
+  freezes, his shadow doesn't -> Boom, money rain -> he secretly wanted to be brave -> button: it still dances with Grandma's.
+- 211 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 49.07 s, 47 shots. Voice 566 credits (one take).
+- New in shots.py: `shadow_char()` (any Char as a living shadow, glowing eyes + grin), `shadow_mat(rim)`, `tether()` (dark streak from
+  owner to shadow), `no_shadow(coll)`, `stand_up()` / `flat_on_ground()`, `giant()`, `impact()`, `boater()`, `cone()`, `cart()`,
+  `teddy()`, `cake()`, `open_locker()`, `clear_desks()`. Signs: `engine/tools/make_textures_shadow.py`.
+- Preview fixes: rim glow too strong made shadows teal / magenta (keep it thin); loot bags hid the giant's face; the bank faces +Y
+  and needs the sun turned (48,0,205); framings too tight (visible width = 13.5 x distance / lens); key a flying character's position
+  at t0 or it is missing from frame 0.
+- Final: RS_PCT=67 / 2 samples, two workers, 1,474 frames in ~2.5 h; the container restarted near the end, frames survived and only
+  the last 4 shots were redone.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

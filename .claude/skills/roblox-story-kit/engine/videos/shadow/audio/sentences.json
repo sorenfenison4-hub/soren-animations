@@ -1,0 +1,464 @@
+[
+ {
+  "text": "In this town, your shadow does whatever you secretly want to do.",
+  "start": 0.0,
+  "end": 2.659,
+  "startFrame": 0,
+  "endFrame": 80,
+  "words": [
+   0,
+   11
+  ]
+ },
+ {
+  "text": "And mine just tackled a bank robber!",
+  "start": 2.837,
+  "end": 4.094,
+  "startFrame": 85,
+  "endFrame": 123,
+  "words": [
+   12,
+   18
+  ]
+ },
+ {
+  "text": "Boom!",
+  "start": 4.368,
+  "end": 4.626,
+  "startFrame": 131,
+  "endFrame": 139,
+  "words": [
+   19,
+   19
+  ]
+ },
+ {
+  "text": "Nobody can hide anything here.",
+  "start": 4.98,
+  "end": 6.221,
+  "startFrame": 149,
+  "endFrame": 187,
+  "words": [
+   20,
+   24
+  ]
+ },
+ {
+  "text": "My teacher says she loves Mondays.",
+  "start": 6.431,
+  "end": 7.704,
+  "startFrame": 193,
+  "endFrame": 231,
+  "words": [
+   25,
+   30
+  ]
+ },
+ {
+  "text": "Her shadow is asleep on the desk.",
+  "start": 8.043,
+  "end": 9.155,
+  "startFrame": 241,
+  "endFrame": 275,
+  "words": [
+   31,
+   37
+  ]
+ },
+ {
+  "text": "My dad says the soup is delicious.",
+  "start": 9.364,
+  "end": 10.67,
+  "startFrame": 281,
+  "endFrame": 320,
+  "words": [
+   38,
+   44
+  ]
+ },
+ {
+  "text": "His shadow feeds it to the dog.",
+  "start": 10.96,
+  "end": 12.12,
+  "startFrame": 329,
+  "endFrame": 364,
+  "words": [
+   45,
+   51
+  ]
+ },
+ {
+  "text": "And my grandma says she's too old to dance.",
+  "start": 12.314,
+  "end": 13.813,
+  "startFrame": 369,
+  "endFrame": 414,
+  "words": [
+   52,
+   60
+  ]
+ },
+ {
+  "text": "Me?",
+  "start": 14.135,
+  "end": 14.264,
+  "startFrame": 424,
+  "endFrame": 428,
+  "words": [
+   61,
+   61
+  ]
+ },
+ {
+  "text": "I told everyone I wasn't scared of anything.",
+  "start": 14.474,
+  "end": 15.989,
+  "startFrame": 434,
+  "endFrame": 480,
+  "words": [
+   62,
+   69
+  ]
+ },
+ {
+  "text": "My shadow was hiding in a locker.",
+  "start": 16.214,
+  "end": 17.294,
+  "startFrame": 486,
+  "endFrame": 519,
+  "words": [
+   70,
+   76
+  ]
+ },
+ {
+  "text": "The whole hallway laughed.",
+  "start": 17.536,
+  "end": 18.648,
+  "startFrame": 526,
+  "endFrame": 559,
+  "words": [
+   77,
+   80
+  ]
+ },
+ {
+  "text": "Then Mister Smiles came to town.",
+  "start": 18.874,
+  "end": 20.195,
+  "startFrame": 566,
+  "endFrame": 606,
+  "words": [
+   81,
+   86
+  ]
+ },
+ {
+  "text": "He gave everyone free ice cream.",
+  "start": 20.373,
+  "end": 21.533,
+  "startFrame": 611,
+  "endFrame": 646,
+  "words": [
+   87,
+   92
+  ]
+ },
+ {
+  "text": "He even hugged the mayor.",
+  "start": 21.759,
+  "end": 22.484,
+  "startFrame": 653,
+  "endFrame": 675,
+  "words": [
+   93,
+   97
+  ]
+ },
+ {
+  "text": "Everybody loved him.",
+  "start": 22.758,
+  "end": 23.515,
+  "startFrame": 683,
+  "endFrame": 705,
+  "words": [
+   98,
+   100
+  ]
+ },
+ {
+  "text": "But that same day, somebody robbed the bank.",
+  "start": 23.604,
+  "end": 25.369,
+  "startFrame": 708,
+  "endFrame": 761,
+  "words": [
+   101,
+   108
+  ]
+ },
+ {
+  "text": "Then the toy store.",
+  "start": 25.578,
+  "end": 26.175,
+  "startFrame": 767,
+  "endFrame": 785,
+  "words": [
+   109,
+   112
+  ]
+ },
+ {
+  "text": "Then the school!",
+  "start": 26.352,
+  "end": 26.787,
+  "startFrame": 791,
+  "endFrame": 804,
+  "words": [
+   113,
+   115
+  ]
+ },
+ {
+  "text": "Nobody saw who did it.",
+  "start": 27.077,
+  "end": 27.916,
+  "startFrame": 812,
+  "endFrame": 837,
+  "words": [
+   116,
+   120
+  ]
+ },
+ {
+  "text": "Then I noticed something.",
+  "start": 28.093,
+  "end": 28.77,
+  "startFrame": 843,
+  "endFrame": 863,
+  "words": [
+   121,
+   124
+  ]
+ },
+ {
+  "text": "Mister Smiles didn't have a shadow.",
+  "start": 28.979,
+  "end": 30.156,
+  "startFrame": 869,
+  "endFrame": 905,
+  "words": [
+   125,
+   130
+  ]
+ },
+ {
+  "text": "I looked behind him.",
+  "start": 30.382,
+  "end": 31.01,
+  "startFrame": 911,
+  "endFrame": 930,
+  "words": [
+   131,
+   134
+  ]
+ },
+ {
+  "text": "There it was.",
+  "start": 31.187,
+  "end": 31.655,
+  "startFrame": 936,
+  "endFrame": 950,
+  "words": [
+   135,
+   137
+  ]
+ },
+ {
+  "text": "Carrying all the money!",
+  "start": 31.913,
+  "end": 32.654,
+  "startFrame": 957,
+  "endFrame": 980,
+  "words": [
+   138,
+   141
+  ]
+ },
+ {
+  "text": "\"Hey!",
+  "start": 32.912,
+  "end": 33.073,
+  "startFrame": 987,
+  "endFrame": 992,
+  "words": [
+   142,
+   142
+  ]
+ },
+ {
+  "text": "Stop!\"",
+  "start": 33.331,
+  "end": 33.524,
+  "startFrame": 1000,
+  "endFrame": 1006,
+  "words": [
+   143,
+   143
+  ]
+ },
+ {
+  "text": "He stopped smiling.",
+  "start": 33.766,
+  "end": 34.427,
+  "startFrame": 1013,
+  "endFrame": 1033,
+  "words": [
+   144,
+   146
+  ]
+ },
+ {
+  "text": "And his shadow started to grow.",
+  "start": 34.669,
+  "end": 35.684,
+  "startFrame": 1040,
+  "endFrame": 1071,
+  "words": [
+   147,
+   152
+  ]
+ },
+ {
+  "text": "Taller than the school!",
+  "start": 35.942,
+  "end": 36.667,
+  "startFrame": 1078,
+  "endFrame": 1100,
+  "words": [
+   153,
+   156
+  ]
+ },
+ {
+  "text": "Everyone ran.",
+  "start": 36.925,
+  "end": 37.457,
+  "startFrame": 1108,
+  "endFrame": 1124,
+  "words": [
+   157,
+   158
+  ]
+ },
+ {
+  "text": "I froze.",
+  "start": 37.747,
+  "end": 38.118,
+  "startFrame": 1132,
+  "endFrame": 1144,
+  "words": [
+   159,
+   160
+  ]
+ },
+ {
+  "text": "I couldn't move my legs.",
+  "start": 38.408,
+  "end": 39.182,
+  "startFrame": 1152,
+  "endFrame": 1175,
+  "words": [
+   161,
+   165
+  ]
+ },
+ {
+  "text": "But my shadow could.",
+  "start": 39.375,
+  "end": 40.084,
+  "startFrame": 1181,
+  "endFrame": 1203,
+  "words": [
+   166,
+   169
+  ]
+ },
+ {
+  "text": "It ran straight at the giant.",
+  "start": 40.31,
+  "end": 41.325,
+  "startFrame": 1209,
+  "endFrame": 1240,
+  "words": [
+   170,
+   175
+  ]
+ },
+ {
+  "text": "Boom!",
+  "start": 41.567,
+  "end": 41.825,
+  "startFrame": 1247,
+  "endFrame": 1255,
+  "words": [
+   176,
+   176
+  ]
+ },
+ {
+  "text": "Money rained all over town.",
+  "start": 42.188,
+  "end": 43.316,
+  "startFrame": 1266,
+  "endFrame": 1299,
+  "words": [
+   177,
+   181
+  ]
+ },
+ {
+  "text": "Turns out, I secretly wanted to be brave.",
+  "start": 43.59,
+  "end": 45.185,
+  "startFrame": 1308,
+  "endFrame": 1356,
+  "words": [
+   182,
+   189
+  ]
+ },
+ {
+  "text": "The mayor gave me a medal.",
+  "start": 45.395,
+  "end": 46.265,
+  "startFrame": 1362,
+  "endFrame": 1388,
+  "words": [
+   190,
+   195
+  ]
+ },
+ {
+  "text": "I told him it was no big deal.",
+  "start": 46.426,
+  "end": 47.345,
+  "startFrame": 1393,
+  "endFrame": 1420,
+  "words": [
+   196,
+   203
+  ]
+ },
+ {
+  "text": "My shadow is still dancing with Grandma's.",
+  "start": 47.474,
+  "end": 49.07,
+  "startFrame": 1424,
+  "endFrame": 1472,
+  "words": [
+   204,
+   210
+  ]
+ }
+]

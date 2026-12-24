@@ -219,6 +219,19 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Final: RS_PCT=67 / 2 samples, a queue of 4 parallel Blenders, longest shots first: 1,333 frames in ~1 h 25 min (04:50-06:13).
   QA sheet of the encode clean. Not heard.
 
+### drawing (2026-12-24) - `roblox-videos/drawing/`
+- "In this town, whatever you draw comes to life." Eddie draws a dog that comes out as a potato with five legs (Potato, who eats
+  homework); Perfect Pete's giant robot throws away the town with its own paper taped to its head; the paper is homework -> Potato eats
+  it. Button: "My dog ate it." / "She believed me." Standalone story, 44.9 s, 193 words, 53 shots.
+- Win = two rules planted early (rip the paper = gone; he eats homework) that click together at the end. The hook shows the win.
+- Voice: Adam, one take, 507 credits (account_get_usage is refused by the connector, so the balance is unknown).
+- Drawn look: `crayon()` (wave-texture scribble) + `sketch()` (black inverted-hull outline) in `engine/videos/drawing/shots.py`; also
+  `Potato`, `Robot`, `sheet`, `half_sheet`, `held`, `scraps`, `pizza`, `cannon`. Drawings: `engine/tools/make_textures_drawing.py`.
+- `exposure.json` in the video folder = exposure per shot (outdoor 0.22, classroom -0.15): fixes hazy indoor shots.
+- Preview fixes: hold a sheet at belly height (z ~0.4), not under the chin; joy / flex arms go wide (armL=(5, 130)), never up in front
+  of the face; a camera looking straight down a tall thing needs `roll=180` in `cam.key` or the subject reads upside down.
+- Final render: in progress (RS_PCT=67, 2 samples, 4 parallel Blenders).
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

@@ -1,0 +1,967 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.107
+},
+{
+"word": "this",
+"start": 0.107,
+"end": 0.261
+},
+{
+"word": "town,",
+"start": 0.261,
+"end": 0.491
+},
+{
+"word": "whatever",
+"start": 0.63,
+"end": 0.845
+},
+{
+"word": "you",
+"start": 0.845,
+"end": 0.998
+},
+{
+"word": "draw",
+"start": 0.998,
+"end": 1.198
+},
+{
+"word": "comes",
+"start": 1.198,
+"end": 1.428
+},
+{
+"word": "to",
+"start": 1.428,
+"end": 1.612
+},
+{
+"word": "life.",
+"start": 1.612,
+"end": 1.797
+},
+{
+"word": "And",
+"start": 2.058,
+"end": 2.119
+},
+{
+"word": "my",
+"start": 2.119,
+"end": 2.242
+},
+{
+"word": "terrible",
+"start": 2.242,
+"end": 2.534
+},
+{
+"word": "drawing",
+"start": 2.534,
+"end": 2.825
+},
+{
+"word": "just",
+"start": 2.825,
+"end": 2.994
+},
+{
+"word": "beat",
+"start": 2.994,
+"end": 3.102
+},
+{
+"word": "a",
+"start": 3.102,
+"end": 3.286
+},
+{
+"word": "giant",
+"start": 3.286,
+"end": 3.47
+},
+{
+"word": "robot!",
+"start": 3.47,
+"end": 3.793
+},
+{
+"word": "You",
+"start": 4.115,
+"end": 4.177
+},
+{
+"word": "see,",
+"start": 4.177,
+"end": 4.33
+},
+{
+"word": "if",
+"start": 4.499,
+"end": 4.607
+},
+{
+"word": "you",
+"start": 4.607,
+"end": 4.729
+},
+{
+"word": "draw",
+"start": 4.729,
+"end": 4.914
+},
+{
+"word": "it,",
+"start": 4.914,
+"end": 5.067
+},
+{
+"word": "it's",
+"start": 5.159,
+"end": 5.313
+},
+{
+"word": "real.",
+"start": 5.313,
+"end": 5.497
+},
+{
+"word": "If",
+"start": 5.666,
+"end": 5.774
+},
+{
+"word": "you",
+"start": 5.774,
+"end": 5.881
+},
+{
+"word": "rip",
+"start": 5.881,
+"end": 5.958
+},
+{
+"word": "the",
+"start": 5.958,
+"end": 6.081
+},
+{
+"word": "paper,",
+"start": 6.081,
+"end": 6.265
+},
+{
+"word": "it's",
+"start": 6.388,
+"end": 6.557
+},
+{
+"word": "gone.",
+"start": 6.557,
+"end": 6.772
+},
+{
+"word": "My",
+"start": 7.033,
+"end": 7.125
+},
+{
+"word": "mom",
+"start": 7.125,
+"end": 7.294
+},
+{
+"word": "draws",
+"start": 7.294,
+"end": 7.509
+},
+{
+"word": "dinner",
+"start": 7.509,
+"end": 7.739
+},
+{
+"word": "every",
+"start": 7.747,
+"end": 8.046
+},
+{
+"word": "night.",
+"start": 8.046,
+"end": 8.277
+},
+{
+"word": "The",
+"start": 8.476,
+"end": 8.568
+},
+{
+"word": "mayor",
+"start": 8.568,
+"end": 8.753
+},
+{
+"word": "drew",
+"start": 8.753,
+"end": 8.937
+},
+{
+"word": "himself",
+"start": 8.937,
+"end": 9.167
+},
+{
+"word": "some",
+"start": 9.167,
+"end": 9.321
+},
+{
+"word": "hair.",
+"start": 9.321,
+"end": 9.536
+},
+{
+"word": "And",
+"start": 9.666,
+"end": 9.873
+},
+{
+"word": "Grandma",
+"start": 9.873,
+"end": 10.15
+},
+{
+"word": "drew",
+"start": 10.15,
+"end": 10.35
+},
+{
+"word": "herself",
+"start": 10.35,
+"end": 10.564
+},
+{
+"word": "a",
+"start": 10.564,
+"end": 10.703
+},
+{
+"word": "boyfriend.",
+"start": 10.703,
+"end": 10.948
+},
+{
+"word": "Me?",
+"start": 11.255,
+"end": 11.409
+},
+{
+"word": "I'm",
+"start": 11.578,
+"end": 11.778
+},
+{
+"word": "the",
+"start": 11.778,
+"end": 11.9
+},
+{
+"word": "worst",
+"start": 11.9,
+"end": 12.054
+},
+{
+"word": "artist",
+"start": 12.054,
+"end": 12.3
+},
+{
+"word": "in",
+"start": 12.3,
+"end": 12.484
+},
+{
+"word": "town.",
+"start": 12.484,
+"end": 12.699
+},
+{
+"word": "For",
+"start": 12.929,
+"end": 13.037
+},
+{
+"word": "homework,",
+"start": 13.037,
+"end": 13.252
+},
+{
+"word": "I",
+"start": 13.451,
+"end": 13.528
+},
+{
+"word": "drew",
+"start": 13.528,
+"end": 13.636
+},
+{
+"word": "a",
+"start": 13.636,
+"end": 13.789
+},
+{
+"word": "dog.",
+"start": 13.789,
+"end": 14.019
+},
+{
+"word": "He",
+"start": 14.204,
+"end": 14.28
+},
+{
+"word": "came",
+"start": 14.28,
+"end": 14.403
+},
+{
+"word": "out",
+"start": 14.403,
+"end": 14.526
+},
+{
+"word": "as",
+"start": 14.526,
+"end": 14.618
+},
+{
+"word": "a",
+"start": 14.618,
+"end": 14.695
+},
+{
+"word": "potato",
+"start": 14.695,
+"end": 14.956
+},
+{
+"word": "with",
+"start": 14.956,
+"end": 15.171
+},
+{
+"word": "five",
+"start": 15.171,
+"end": 15.371
+},
+{
+"word": "legs.",
+"start": 15.371,
+"end": 15.693
+},
+{
+"word": "The",
+"start": 15.893,
+"end": 16.016
+},
+{
+"word": "whole",
+"start": 16.016,
+"end": 16.154
+},
+{
+"word": "class",
+"start": 16.154,
+"end": 16.43
+},
+{
+"word": "laughed.",
+"start": 16.43,
+"end": 16.814
+},
+{
+"word": "And",
+"start": 16.937,
+"end": 17.152
+},
+{
+"word": "he",
+"start": 17.152,
+"end": 17.259
+},
+{
+"word": "eats",
+"start": 17.259,
+"end": 17.49
+},
+{
+"word": "homework.",
+"start": 17.49,
+"end": 17.858
+},
+{
+"word": "Leo",
+"start": 18.15,
+"end": 18.304
+},
+{
+"word": "drew",
+"start": 18.304,
+"end": 18.488
+},
+{
+"word": "a",
+"start": 18.488,
+"end": 18.626
+},
+{
+"word": "bike.",
+"start": 18.626,
+"end": 18.795
+},
+{
+"word": "Chomp!",
+"start": 19.041,
+"end": 19.271
+},
+{
+"word": "No",
+"start": 19.44,
+"end": 19.593
+},
+{
+"word": "more",
+"start": 19.593,
+"end": 19.762
+},
+{
+"word": "bike.",
+"start": 19.762,
+"end": 19.993
+},
+{
+"word": "Then",
+"start": 20.162,
+"end": 20.33
+},
+{
+"word": "Perfect",
+"start": 20.33,
+"end": 20.576
+},
+{
+"word": "Pete",
+"start": 20.584,
+"end": 20.776
+},
+{
+"word": "drew",
+"start": 20.776,
+"end": 20.929
+},
+{
+"word": "a",
+"start": 20.929,
+"end": 21.068
+},
+{
+"word": "giant",
+"start": 21.068,
+"end": 21.283
+},
+{
+"word": "robot",
+"start": 21.283,
+"end": 21.559
+},
+{
+"word": "to",
+"start": 21.559,
+"end": 21.697
+},
+{
+"word": "clean",
+"start": 21.697,
+"end": 21.82
+},
+{
+"word": "his",
+"start": 21.82,
+"end": 21.927
+},
+{
+"word": "room.",
+"start": 21.927,
+"end": 22.158
+},
+{
+"word": "It",
+"start": 22.281,
+"end": 22.465
+},
+{
+"word": "threw",
+"start": 22.465,
+"end": 22.603
+},
+{
+"word": "away",
+"start": 22.603,
+"end": 22.772
+},
+{
+"word": "his",
+"start": 22.772,
+"end": 22.895
+},
+{
+"word": "bed.",
+"start": 22.895,
+"end": 23.156
+},
+{
+"word": "Then",
+"start": 23.271,
+"end": 23.448
+},
+{
+"word": "his",
+"start": 23.448,
+"end": 23.555
+},
+{
+"word": "house!",
+"start": 23.555,
+"end": 23.785
+},
+{
+"word": "Then",
+"start": 23.954,
+"end": 24.093
+},
+{
+"word": "the",
+"start": 24.093,
+"end": 24.215
+},
+{
+"word": "school",
+"start": 24.215,
+"end": 24.4
+},
+{
+"word": "bus!",
+"start": 24.4,
+"end": 24.661
+},
+{
+"word": "\"Rip",
+"start": 24.952,
+"end": 24.999
+},
+{
+"word": "the",
+"start": 24.999,
+"end": 25.152
+},
+{
+"word": "paper!\"",
+"start": 25.152,
+"end": 25.398
+},
+{
+"word": "But",
+"start": 25.582,
+"end": 25.736
+},
+{
+"word": "the",
+"start": 25.736,
+"end": 25.874
+},
+{
+"word": "robot",
+"start": 25.874,
+"end": 26.058
+},
+{
+"word": "stuck",
+"start": 26.058,
+"end": 26.273
+},
+{
+"word": "the",
+"start": 26.273,
+"end": 26.411
+},
+{
+"word": "paper",
+"start": 26.411,
+"end": 26.58
+},
+{
+"word": "on",
+"start": 26.58,
+"end": 26.718
+},
+{
+"word": "top",
+"start": 26.718,
+"end": 26.841
+},
+{
+"word": "of",
+"start": 26.841,
+"end": 26.933
+},
+{
+"word": "its",
+"start": 26.933,
+"end": 27.041
+},
+{
+"word": "head.",
+"start": 27.041,
+"end": 27.271
+},
+{
+"word": "Forty",
+"start": 27.532,
+"end": 27.701
+},
+{
+"word": "feet",
+"start": 27.724,
+"end": 27.885
+},
+{
+"word": "up.",
+"start": 27.885,
+"end": 28.131
+},
+{
+"word": "Leo",
+"start": 28.361,
+"end": 28.484
+},
+{
+"word": "drew",
+"start": 28.484,
+"end": 28.668
+},
+{
+"word": "a",
+"start": 28.668,
+"end": 28.837
+},
+{
+"word": "cannon.",
+"start": 28.837,
+"end": 29.022
+},
+{
+"word": "Boing!",
+"start": 29.267,
+"end": 29.651
+},
+{
+"word": "Mom",
+"start": 29.897,
+"end": 30.081
+},
+{
+"word": "drew",
+"start": 30.081,
+"end": 30.235
+},
+{
+"word": "a",
+"start": 30.235,
+"end": 30.373
+},
+{
+"word": "giant",
+"start": 30.373,
+"end": 30.573
+},
+{
+"word": "pizza.",
+"start": 30.573,
+"end": 30.88
+},
+{
+"word": "Splat!",
+"start": 31.11,
+"end": 31.463
+},
+{
+"word": "Nothing.",
+"start": 31.793,
+"end": 31.924
+},
+{
+"word": "Then",
+"start": 32.123,
+"end": 32.262
+},
+{
+"word": "it",
+"start": 32.262,
+"end": 32.338
+},
+{
+"word": "picked",
+"start": 32.338,
+"end": 32.461
+},
+{
+"word": "up",
+"start": 32.461,
+"end": 32.615
+},
+{
+"word": "Grandma's",
+"start": 32.615,
+"end": 32.922
+},
+{
+"word": "boyfriend.",
+"start": 32.922,
+"end": 33.214
+},
+{
+"word": "\"Hey!",
+"start": 33.475,
+"end": 33.674
+},
+{
+"word": "Put",
+"start": 33.797,
+"end": 33.874
+},
+{
+"word": "him",
+"start": 33.874,
+"end": 33.966
+},
+{
+"word": "down!\"",
+"start": 33.966,
+"end": 34.242
+},
+{
+"word": "Then",
+"start": 34.442,
+"end": 34.611
+},
+{
+"word": "I",
+"start": 34.611,
+"end": 34.749
+},
+{
+"word": "noticed",
+"start": 34.749,
+"end": 35.01
+},
+{
+"word": "something.",
+"start": 35.01,
+"end": 35.317
+},
+{
+"word": "That",
+"start": 35.44,
+"end": 35.609
+},
+{
+"word": "paper",
+"start": 35.617,
+"end": 35.885
+},
+{
+"word": "was",
+"start": 35.885,
+"end": 36.1
+},
+{
+"word": "Pete's",
+"start": 36.1,
+"end": 36.377
+},
+{
+"word": "homework.",
+"start": 36.377,
+"end": 36.623
+},
+{
+"word": "\"Potato!",
+"start": 36.884,
+"end": 37.114
+},
+{
+"word": "Homework!\"",
+"start": 37.39,
+"end": 37.651
+},
+{
+"word": "He",
+"start": 37.836,
+"end": 37.989
+},
+{
+"word": "ran",
+"start": 37.989,
+"end": 38.143
+},
+{
+"word": "straight",
+"start": 38.235,
+"end": 38.404
+},
+{
+"word": "up",
+"start": 38.404,
+"end": 38.527
+},
+{
+"word": "the",
+"start": 38.527,
+"end": 38.634
+},
+{
+"word": "robot",
+"start": 38.634,
+"end": 38.834
+},
+{
+"word": "on",
+"start": 38.834,
+"end": 38.972
+},
+{
+"word": "all",
+"start": 38.972,
+"end": 39.218
+},
+{
+"word": "five",
+"start": 39.218,
+"end": 39.417
+},
+{
+"word": "legs.",
+"start": 39.417,
+"end": 39.74
+},
+{
+"word": "Chomp!",
+"start": 40.031,
+"end": 40.185
+},
+{
+"word": "Poof!",
+"start": 40.431,
+"end": 40.676
+},
+{
+"word": "No",
+"start": 40.83,
+"end": 41.03
+},
+{
+"word": "more",
+"start": 41.03,
+"end": 41.214
+},
+{
+"word": "robot.",
+"start": 41.214,
+"end": 41.49
+},
+{
+"word": "The",
+"start": 41.659,
+"end": 41.797
+},
+{
+"word": "next",
+"start": 41.797,
+"end": 41.92
+},
+{
+"word": "day,",
+"start": 41.92,
+"end": 42.135
+},
+{
+"word": "my",
+"start": 42.227,
+"end": 42.35
+},
+{
+"word": "teacher",
+"start": 42.35,
+"end": 42.534
+},
+{
+"word": "asked",
+"start": 42.534,
+"end": 42.734
+},
+{
+"word": "for",
+"start": 42.734,
+"end": 42.857
+},
+{
+"word": "my",
+"start": 42.857,
+"end": 42.98
+},
+{
+"word": "homework.",
+"start": 42.98,
+"end": 43.21
+},
+{
+"word": "\"My",
+"start": 43.394,
+"end": 43.609
+},
+{
+"word": "dog",
+"start": 43.609,
+"end": 43.809
+},
+{
+"word": "ate",
+"start": 43.809,
+"end": 43.962
+},
+{
+"word": "it.\"",
+"start": 43.962,
+"end": 44.131
+},
+{
+"word": "She",
+"start": 44.254,
+"end": 44.438
+},
+{
+"word": "believed",
+"start": 44.438,
+"end": 44.684
+},
+{
+"word": "me.",
+"start": 44.684,
+"end": 44.884
+}
+]

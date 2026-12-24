@@ -230,7 +230,7 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - `exposure.json` in the video folder = exposure per shot (outdoor 0.22, classroom -0.15): fixes hazy indoor shots.
 - Preview fixes: hold a sheet at belly height (z ~0.4), not under the chin; joy / flex arms go wide (armL=(5, 130)), never up in front
   of the face; a camera looking straight down a tall thing needs `roll=180` in `cam.key` or the subject reads upside down.
-- Final render: in progress (RS_PCT=67, 2 samples, 4 parallel Blenders).
+- Final: RS_PCT=67 / 2 samples, 4 parallel Blenders, longest shots first: 1,354 frames in just under 2 h; `finish.py` ~5 min. QA sheet of the encode clean. Not heard.
 
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace

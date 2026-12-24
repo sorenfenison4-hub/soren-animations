@@ -1,0 +1,952 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.118
+},
+{
+"word": "this",
+"start": 0.118,
+"end": 0.251
+},
+{
+"word": "town,",
+"start": 0.251,
+"end": 0.487
+},
+{
+"word": "if",
+"start": 0.575,
+"end": 0.678
+},
+{
+"word": "you",
+"start": 0.678,
+"end": 0.781
+},
+{
+"word": "fail",
+"start": 0.781,
+"end": 0.944
+},
+{
+"word": "the",
+"start": 0.944,
+"end": 1.062
+},
+{
+"word": "final",
+"start": 1.062,
+"end": 1.253
+},
+{
+"word": "exam",
+"start": 1.253,
+"end": 1.474
+},
+{
+"word": "at",
+"start": 1.474,
+"end": 1.607
+},
+{
+"word": "Power",
+"start": 1.607,
+"end": 1.754
+},
+{
+"word": "University,",
+"start": 1.754,
+"end": 2.108
+},
+{
+"word": "you",
+"start": 2.3,
+"end": 2.359
+},
+{
+"word": "lose",
+"start": 2.359,
+"end": 2.58
+},
+{
+"word": "your",
+"start": 2.58,
+"end": 2.772
+},
+{
+"word": "superpower",
+"start": 2.772,
+"end": 3.111
+},
+{
+"word": "forever.",
+"start": 3.148,
+"end": 3.494
+},
+{
+"word": "And",
+"start": 3.73,
+"end": 3.819
+},
+{
+"word": "I",
+"start": 3.819,
+"end": 3.907
+},
+{
+"word": "just",
+"start": 3.907,
+"end": 4.025
+},
+{
+"word": "made",
+"start": 4.025,
+"end": 4.143
+},
+{
+"word": "the",
+"start": 4.143,
+"end": 4.261
+},
+{
+"word": "dragon",
+"start": 4.261,
+"end": 4.467
+},
+{
+"word": "laugh!",
+"start": 4.467,
+"end": 4.777
+},
+{
+"word": "You",
+"start": 5.057,
+"end": 5.131
+},
+{
+"word": "see,",
+"start": 5.131,
+"end": 5.263
+},
+{
+"word": "the",
+"start": 5.411,
+"end": 5.47
+},
+{
+"word": "janitor",
+"start": 5.47,
+"end": 5.75
+},
+{
+"word": "used",
+"start": 5.75,
+"end": 5.897
+},
+{
+"word": "to",
+"start": 5.897,
+"end": 6.03
+},
+{
+"word": "fly.",
+"start": 6.03,
+"end": 6.222
+},
+{
+"word": "He",
+"start": 6.458,
+"end": 6.531
+},
+{
+"word": "failed.",
+"start": 6.531,
+"end": 6.782
+},
+{
+"word": "Now",
+"start": 6.988,
+"end": 7.121
+},
+{
+"word": "he",
+"start": 7.121,
+"end": 7.239
+},
+{
+"word": "just",
+"start": 7.239,
+"end": 7.357
+},
+{
+"word": "jumps.",
+"start": 7.357,
+"end": 7.622
+},
+{
+"word": "The",
+"start": 7.873,
+"end": 7.947
+},
+{
+"word": "gym",
+"start": 7.947,
+"end": 8.065
+},
+{
+"word": "teacher",
+"start": 8.065,
+"end": 8.256
+},
+{
+"word": "used",
+"start": 8.256,
+"end": 8.389
+},
+{
+"word": "to",
+"start": 8.389,
+"end": 8.477
+},
+{
+"word": "be",
+"start": 8.477,
+"end": 8.551
+},
+{
+"word": "invisible.",
+"start": 8.551,
+"end": 8.831
+},
+{
+"word": "Now",
+"start": 9.052,
+"end": 9.17
+},
+{
+"word": "he",
+"start": 9.17,
+"end": 9.274
+},
+{
+"word": "hides",
+"start": 9.274,
+"end": 9.421
+},
+{
+"word": "behind",
+"start": 9.421,
+"end": 9.598
+},
+{
+"word": "a",
+"start": 9.598,
+"end": 9.76
+},
+{
+"word": "plant.",
+"start": 9.76,
+"end": 9.952
+},
+{
+"word": "Me?",
+"start": 10.188,
+"end": 10.306
+},
+{
+"word": "My",
+"start": 10.527,
+"end": 10.674
+},
+{
+"word": "superpower",
+"start": 10.674,
+"end": 11.028
+},
+{
+"word": "is",
+"start": 11.028,
+"end": 11.249
+},
+{
+"word": "tickling.",
+"start": 11.382,
+"end": 11.574
+},
+{
+"word": "I",
+"start": 11.765,
+"end": 11.839
+},
+{
+"word": "can",
+"start": 11.839,
+"end": 11.957
+},
+{
+"word": "make",
+"start": 11.957,
+"end": 12.119
+},
+{
+"word": "anything",
+"start": 12.119,
+"end": 12.399
+},
+{
+"word": "ticklish.",
+"start": 12.399,
+"end": 12.694
+},
+{
+"word": "Everybody",
+"start": 12.945,
+"end": 13.151
+},
+{
+"word": "calls",
+"start": 13.151,
+"end": 13.328
+},
+{
+"word": "me",
+"start": 13.328,
+"end": 13.475
+},
+{
+"word": "Tickle",
+"start": 13.475,
+"end": 13.682
+},
+{
+"word": "Boy.",
+"start": 13.682,
+"end": 13.785
+},
+{
+"word": "The",
+"start": 14.065,
+"end": 14.109
+},
+{
+"word": "final",
+"start": 14.109,
+"end": 14.286
+},
+{
+"word": "exam?",
+"start": 14.286,
+"end": 14.596
+},
+{
+"word": "Grab",
+"start": 14.861,
+"end": 14.994
+},
+{
+"word": "the",
+"start": 14.994,
+"end": 15.156
+},
+{
+"word": "golden",
+"start": 15.156,
+"end": 15.333
+},
+{
+"word": "diploma.",
+"start": 15.392,
+"end": 15.613
+},
+{
+"word": "It's",
+"start": 15.893,
+"end": 16.011
+},
+{
+"word": "locked",
+"start": 16.011,
+"end": 16.144
+},
+{
+"word": "in",
+"start": 16.144,
+"end": 16.262
+},
+{
+"word": "a",
+"start": 16.262,
+"end": 16.395
+},
+{
+"word": "treasure",
+"start": 16.395,
+"end": 16.527
+},
+{
+"word": "chest.",
+"start": 16.66,
+"end": 16.808
+},
+{
+"word": "Guarded",
+"start": 16.999,
+"end": 17.191
+},
+{
+"word": "by",
+"start": 17.191,
+"end": 17.353
+},
+{
+"word": "a",
+"start": 17.353,
+"end": 17.515
+},
+{
+"word": "dragon.",
+"start": 17.515,
+"end": 17.707
+},
+{
+"word": "And",
+"start": 17.913,
+"end": 18.002
+},
+{
+"word": "you",
+"start": 18.002,
+"end": 18.09
+},
+{
+"word": "get",
+"start": 18.09,
+"end": 18.223
+},
+{
+"word": "one",
+"start": 18.223,
+"end": 18.459
+},
+{
+"word": "minute!",
+"start": 18.459,
+"end": 18.68
+},
+{
+"word": "Leo",
+"start": 18.96,
+"end": 19.078
+},
+{
+"word": "has",
+"start": 19.078,
+"end": 19.27
+},
+{
+"word": "super",
+"start": 19.27,
+"end": 19.476
+},
+{
+"word": "strength.",
+"start": 19.476,
+"end": 19.741
+},
+{
+"word": "He",
+"start": 19.933,
+"end": 20.036
+},
+{
+"word": "punched",
+"start": 20.036,
+"end": 20.257
+},
+{
+"word": "the",
+"start": 20.257,
+"end": 20.39
+},
+{
+"word": "dragon's",
+"start": 20.39,
+"end": 20.715
+},
+{
+"word": "belly.",
+"start": 20.715,
+"end": 20.847
+},
+{
+"word": "Boing!",
+"start": 21.098,
+"end": 21.422
+},
+{
+"word": "He",
+"start": 21.57,
+"end": 21.702
+},
+{
+"word": "bounced",
+"start": 21.71,
+"end": 21.953
+},
+{
+"word": "over",
+"start": 21.953,
+"end": 22.115
+},
+{
+"word": "the",
+"start": 22.115,
+"end": 22.218
+},
+{
+"word": "school.",
+"start": 22.218,
+"end": 22.469
+},
+{
+"word": "Mia",
+"start": 22.749,
+"end": 22.838
+},
+{
+"word": "has",
+"start": 22.838,
+"end": 23.029
+},
+{
+"word": "super",
+"start": 23.029,
+"end": 23.221
+},
+{
+"word": "speed.",
+"start": 23.221,
+"end": 23.501
+},
+{
+"word": "She",
+"start": 23.678,
+"end": 23.811
+},
+{
+"word": "ran",
+"start": 23.811,
+"end": 23.958
+},
+{
+"word": "straight",
+"start": 23.958,
+"end": 24.194
+},
+{
+"word": "into",
+"start": 24.194,
+"end": 24.341
+},
+{
+"word": "the",
+"start": 24.341,
+"end": 24.445
+},
+{
+"word": "tail.",
+"start": 24.445,
+"end": 24.666
+},
+{
+"word": "Smack!",
+"start": 24.857,
+"end": 25.138
+},
+{
+"word": "So",
+"start": 25.314,
+"end": 25.447
+},
+{
+"word": "I",
+"start": 25.447,
+"end": 25.654
+},
+{
+"word": "wiggled",
+"start": 25.654,
+"end": 25.816
+},
+{
+"word": "my",
+"start": 25.816,
+"end": 25.978
+},
+{
+"word": "fingers.",
+"start": 25.978,
+"end": 26.243
+},
+{
+"word": "Tickle,",
+"start": 26.464,
+"end": 26.568
+},
+{
+"word": "tickle.",
+"start": 26.656,
+"end": 26.877
+},
+{
+"word": "\"Ha!\"",
+"start": 27.098,
+"end": 27.246
+},
+{
+"word": "A",
+"start": 27.423,
+"end": 27.555
+},
+{
+"word": "fireball!",
+"start": 27.555,
+"end": 27.88
+},
+{
+"word": "Every",
+"start": 28.16,
+"end": 28.337
+},
+{
+"word": "time",
+"start": 28.337,
+"end": 28.455
+},
+{
+"word": "he",
+"start": 28.455,
+"end": 28.602
+},
+{
+"word": "laughs,",
+"start": 28.602,
+"end": 28.794
+},
+{
+"word": "he",
+"start": 28.868,
+"end": 28.941
+},
+{
+"word": "breathes",
+"start": 28.941,
+"end": 29.236
+},
+{
+"word": "fire!",
+"start": 29.236,
+"end": 29.502
+},
+{
+"word": "\"Ha!\"",
+"start": 29.752,
+"end": 29.959
+},
+{
+"word": "There",
+"start": 30.15,
+"end": 30.268
+},
+{
+"word": "goes",
+"start": 30.268,
+"end": 30.401
+},
+{
+"word": "the",
+"start": 30.401,
+"end": 30.504
+},
+{
+"word": "bus.",
+"start": 30.504,
+"end": 30.74
+},
+{
+"word": "\"Ha!\"",
+"start": 30.961,
+"end": 31.153
+},
+{
+"word": "There",
+"start": 31.33,
+"end": 31.433
+},
+{
+"word": "goes",
+"start": 31.433,
+"end": 31.58
+},
+{
+"word": "my",
+"start": 31.58,
+"end": 31.728
+},
+{
+"word": "hair.",
+"start": 31.728,
+"end": 31.978
+},
+{
+"word": "Ten",
+"start": 32.244,
+"end": 32.362
+},
+{
+"word": "seconds",
+"start": 32.362,
+"end": 32.583
+},
+{
+"word": "left!",
+"start": 32.583,
+"end": 32.863
+},
+{
+"word": "Then",
+"start": 33.084,
+"end": 33.202
+},
+{
+"word": "I",
+"start": 33.202,
+"end": 33.291
+},
+{
+"word": "noticed",
+"start": 33.291,
+"end": 33.512
+},
+{
+"word": "something.",
+"start": 33.512,
+"end": 33.792
+},
+{
+"word": "I",
+"start": 33.925,
+"end": 34.057
+},
+{
+"word": "can",
+"start": 34.057,
+"end": 34.175
+},
+{
+"word": "make",
+"start": 34.175,
+"end": 34.337
+},
+{
+"word": "anything",
+"start": 34.337,
+"end": 34.647
+},
+{
+"word": "ticklish.",
+"start": 34.647,
+"end": 34.986
+},
+{
+"word": "Anything.",
+"start": 35.266,
+"end": 35.502
+},
+{
+"word": "So",
+"start": 35.753,
+"end": 35.841
+},
+{
+"word": "I",
+"start": 35.841,
+"end": 35.974
+},
+{
+"word": "tickled",
+"start": 35.974,
+"end": 36.166
+},
+{
+"word": "the",
+"start": 36.166,
+"end": 36.284
+},
+{
+"word": "treasure",
+"start": 36.284,
+"end": 36.431
+},
+{
+"word": "chest.",
+"start": 36.431,
+"end": 36.667
+},
+{
+"word": "\"Heh.\"",
+"start": 36.999,
+"end": 37.212
+},
+{
+"word": "\"Hehe.\"",
+"start": 37.212,
+"end": 37.404
+},
+{
+"word": "\"Ha",
+"start": 37.493,
+"end": 37.655
+},
+{
+"word": "ha",
+"start": 37.655,
+"end": 37.802
+},
+{
+"word": "ha",
+"start": 37.846,
+"end": 37.994
+},
+{
+"word": "ha",
+"start": 37.994,
+"end": 38.097
+},
+{
+"word": "ha!\"",
+"start": 38.097,
+"end": 38.274
+},
+{
+"word": "It",
+"start": 38.377,
+"end": 38.539
+},
+{
+"word": "laughed",
+"start": 38.539,
+"end": 38.731
+},
+{
+"word": "so",
+"start": 38.731,
+"end": 38.952
+},
+{
+"word": "hard,",
+"start": 38.952,
+"end": 39.188
+},
+{
+"word": "it",
+"start": 39.262,
+"end": 39.35
+},
+{
+"word": "popped",
+"start": 39.35,
+"end": 39.527
+},
+{
+"word": "right",
+"start": 39.527,
+"end": 39.689
+},
+{
+"word": "open.",
+"start": 39.689,
+"end": 39.925
+},
+{
+"word": "I",
+"start": 40.102,
+"end": 40.22
+},
+{
+"word": "grabbed",
+"start": 40.22,
+"end": 40.441
+},
+{
+"word": "the",
+"start": 40.441,
+"end": 40.589
+},
+{
+"word": "golden",
+"start": 40.589,
+"end": 40.751
+},
+{
+"word": "diploma.",
+"start": 40.81,
+"end": 41.001
+},
+{
+"word": "I",
+"start": 41.223,
+"end": 41.4
+},
+{
+"word": "passed!",
+"start": 41.4,
+"end": 41.694
+},
+{
+"word": "But",
+"start": 41.834,
+"end": 41.96
+},
+{
+"word": "now",
+"start": 41.96,
+"end": 42.107
+},
+{
+"word": "the",
+"start": 42.107,
+"end": 42.24
+},
+{
+"word": "dragon",
+"start": 42.24,
+"end": 42.446
+},
+{
+"word": "follows",
+"start": 42.446,
+"end": 42.712
+},
+{
+"word": "me",
+"start": 42.712,
+"end": 42.889
+},
+{
+"word": "everywhere.",
+"start": 42.889,
+"end": 43.213
+},
+{
+"word": "\"Again!",
+"start": 43.515,
+"end": 43.773
+},
+{
+"word": "Again!\"",
+"start": 44.068,
+"end": 44.186
+}
+]

@@ -128,5 +128,13 @@
  "squeak": {
   "lead": 0.0,
   "gain": -6
+ },
+ "roar": {
+  "gain": -2,
+  "lead": 0.0
+ },
+ "creak": {
+  "gain": -8,
+  "lead": 0.0
  }
 }

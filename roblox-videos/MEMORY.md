@@ -202,6 +202,23 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Final: RS_PCT=67 / 2 samples, two workers, 1,474 frames in ~2.5 h; the container restarted near the end, frames survived and only
   the last 4 shots were redone.
 
+### dragon_exam (2026-12-24) - `roblox-videos/dragon_exam/`
+- The user asked for "next roblox power university video": the sequel to power_uni (same cast, same powers, Tickle Boy narrates).
+  "In this town, if you fail the final exam at Power University, you lose your superpower forever. And I just made the dragon
+  laugh!" Examples = people who failed: the janitor used to fly, now he just jumps; the gym teacher used to be invisible, now he
+  hides behind a plant. Exam: take the golden diploma from a locked chest guarded by a dragon in one minute. Leo bounces off its belly
+  (Boing), Mia runs into its tail (Smack), tickling makes it laugh fireballs (the bus, Eddie's hair). Ten seconds left -> "I can make
+  anything ticklish. Anything." -> tickles the CHEST, it laughs open -> passed -> button: the dragon follows him, "Again! Again!"
+- Sequel formula: reuse the cast + powers, new rule = something to lose, and win with an old line taken literally.
+- 190 words, Adam x1.25 / pitch 1.12, retempo 258 wpm -> 44.2 s (70 words by 15 s), 49 shots, 100 cues. Voice 531 credits (one take).
+- New in its shots.py: `Dragon` class (face, look, mouth, laugh, wag, flap, fire, mouth_at), `Chest` class (open, giggle, happy eyes),
+  `fireball()`, `boom_fx()`, `smoke()`, `soot()`, `ed(..., bald=True)`, `diploma()`, `timer()`, `arc_eye()`, `janitor()`, `coach()`.
+  Sounds synthesized free (`engine/tools/sfx_exam.py`): roar, creak. Textures `engine/tools/make_textures_exam.py`.
+- Preview fixes: fire washes out to pink under AgX - dark base colour + low emission; check which way angry brows tilt; a raised arm
+  hid the flying janitor's face (turn the head to the camera).
+- Final: RS_PCT=67 / 2 samples, a queue of 4 parallel Blenders, longest shots first: 1,333 frames in ~1 h 25 min (04:50-06:13).
+  QA sheet of the encode clean. Not heard.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

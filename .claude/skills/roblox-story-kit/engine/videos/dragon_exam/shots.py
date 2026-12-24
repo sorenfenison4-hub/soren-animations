@@ -991,14 +991,14 @@ def s05(t0, t1):
 @S(6, 24, 31, "the janitor used to fly: he soars past the school windows with his mop")
 def s06(t0, t1):
     street()
-    J = janitor(t0, t1, "joy", p=(-13, 4, 13), rot=60)
-    J.pose(t0, loc=(-13, 2, 12)); J.pose(t1, loc=(9, 0, 16)); set_interp(J.root, "location", F(t0), "LINEAR")
-    superman(J, t0, 62)
+    J = janitor(t0, t1, "joy", p=(13, 2, 12), rot=-55)
+    J.pose(t0, loc=(13, 2, 12)); J.pose(t1, loc=(-9, 0, 16)); set_interp(J.root, "location", F(t0), "LINEAR")
+    superman(J, t0, 48); J.pose(t0, head=(45, -14, 0), rot=-38)
     streaks("st06", J, t0, t1, 3, 3.0, "#dff2ff")
     sfx(t0 + 0.2, "whoosh"); sfx(t0 + 0.7, "sparkle", 0.6)
     cam = Cam()
-    ck(cam, t0, (-9, -14, 11), (-10, 2, 13.0), lens=20, fstop=11)
-    ck(cam, t1, (3, -13, 13), (7, 0, 16.6), lens=20, fstop=11)
+    ck(cam, t0, (7, -14, 12), (11, 2, 14.6), lens=20, fstop=11)
+    ck(cam, t1, (-13, -14, 16), (-10, 0, 18.6), lens=20, fstop=11)
     cam.handheld(1.0)
 
 

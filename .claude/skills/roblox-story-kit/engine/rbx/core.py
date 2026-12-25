@@ -539,6 +539,10 @@ class Cam:
         ob = self.ob
         ob.location = loc
         aim(ob, target, roll)
+        prev = getattr(self, "_prev_e", None)      # same euler family as the last key (looking along -Y can flip it)
+        if prev is not None:
+            ob.rotation_euler = ob.rotation_euler.to_quaternion().to_euler("XYZ", prev)
+        self._prev_e = ob.rotation_euler.copy()
         ob.keyframe_insert("location", frame=f)
         ob.keyframe_insert("rotation_euler", frame=f)
         set_interp(ob, "location", f, interp, ease)

@@ -1,0 +1,552 @@
+[
+ {
+  "text": "In this town, if you move on a red light, you turn to solid gold.",
+  "start": 0.0,
+  "end": 2.485,
+  "startFrame": 0,
+  "endFrame": 75,
+  "words": [
+   0,
+   14
+  ]
+ },
+ {
+  "text": "And my banana just caught a thief!",
+  "start": 2.737,
+  "end": 3.712,
+  "startFrame": 82,
+  "endFrame": 111,
+  "words": [
+   15,
+   21
+  ]
+ },
+ {
+  "text": "You see, red light, everybody freeze.",
+  "start": 3.964,
+  "end": 5.222,
+  "startFrame": 119,
+  "endFrame": 157,
+  "words": [
+   22,
+   27
+  ]
+ },
+ {
+  "text": "Green light, go.",
+  "start": 5.505,
+  "end": 6.103,
+  "startFrame": 165,
+  "endFrame": 183,
+  "words": [
+   28,
+   30
+  ]
+ },
+ {
+  "text": "Easy!",
+  "start": 6.371,
+  "end": 6.591,
+  "startFrame": 191,
+  "endFrame": 198,
+  "words": [
+   31,
+   31
+  ]
+ },
+ {
+  "text": "But our barber sneezed on red.",
+  "start": 6.858,
+  "end": 8.085,
+  "startFrame": 206,
+  "endFrame": 243,
+  "words": [
+   32,
+   37
+  ]
+ },
+ {
+  "text": "Ding!",
+  "start": 8.337,
+  "end": 8.557,
+  "startFrame": 250,
+  "endFrame": 257,
+  "words": [
+   38,
+   38
+  ]
+ },
+ {
+  "text": "The goalie blinked.",
+  "start": 8.793,
+  "end": 9.359,
+  "startFrame": 264,
+  "endFrame": 281,
+  "words": [
+   39,
+   41
+  ]
+ },
+ {
+  "text": "Ding!",
+  "start": 9.579,
+  "end": 9.894,
+  "startFrame": 287,
+  "endFrame": 297,
+  "words": [
+   42,
+   42
+  ]
+ },
+ {
+  "text": "And Grandma was dancing.",
+  "start": 10.051,
+  "end": 10.932,
+  "startFrame": 302,
+  "endFrame": 328,
+  "words": [
+   43,
+   46
+  ]
+ },
+ {
+  "text": "Now she's a statue in the park.",
+  "start": 11.184,
+  "end": 12.269,
+  "startFrame": 336,
+  "endFrame": 368,
+  "words": [
+   47,
+   53
+  ]
+ },
+ {
+  "text": "Me?",
+  "start": 12.537,
+  "end": 12.662,
+  "startFrame": 376,
+  "endFrame": 380,
+  "words": [
+   54,
+   54
+  ]
+ },
+ {
+  "text": "I can't sit still.",
+  "start": 12.851,
+  "end": 13.543,
+  "startFrame": 386,
+  "endFrame": 406,
+  "words": [
+   55,
+   58
+  ]
+ },
+ {
+  "text": "Not even for one photo.",
+  "start": 13.685,
+  "end": 14.487,
+  "startFrame": 411,
+  "endFrame": 435,
+  "words": [
+   59,
+   63
+  ]
+ },
+ {
+  "text": "Then things started to disappear.",
+  "start": 14.723,
+  "end": 15.84,
+  "startFrame": 442,
+  "endFrame": 475,
+  "words": [
+   64,
+   68
+  ]
+ },
+ {
+  "text": "Red light.",
+  "start": 16.123,
+  "end": 16.375,
+  "startFrame": 484,
+  "endFrame": 491,
+  "words": [
+   69,
+   70
+  ]
+ },
+ {
+  "text": "Green light.",
+  "start": 16.579,
+  "end": 16.894,
+  "startFrame": 497,
+  "endFrame": 507,
+  "words": [
+   71,
+   72
+  ]
+ },
+ {
+  "text": "The mayor's hat was gone!",
+  "start": 17.067,
+  "end": 17.995,
+  "startFrame": 512,
+  "endFrame": 540,
+  "words": [
+   73,
+   77
+  ]
+ },
+ {
+  "text": "Red light.",
+  "start": 18.199,
+  "end": 18.498,
+  "startFrame": 546,
+  "endFrame": 555,
+  "words": [
+   78,
+   79
+  ]
+ },
+ {
+  "text": "Green light.",
+  "start": 18.687,
+  "end": 19.017,
+  "startFrame": 561,
+  "endFrame": 571,
+  "words": [
+   80,
+   81
+  ]
+ },
+ {
+  "text": "The bus had no wheels!",
+  "start": 19.159,
+  "end": 20.071,
+  "startFrame": 575,
+  "endFrame": 602,
+  "words": [
+   82,
+   86
+  ]
+ },
+ {
+  "text": "Red light.",
+  "start": 20.339,
+  "end": 20.622,
+  "startFrame": 610,
+  "endFrame": 619,
+  "words": [
+   87,
+   88
+  ]
+ },
+ {
+  "text": "Green light.",
+  "start": 20.795,
+  "end": 21.141,
+  "startFrame": 624,
+  "endFrame": 634,
+  "words": [
+   89,
+   90
+  ]
+ },
+ {
+  "text": "Somebody took my lunch!",
+  "start": 21.345,
+  "end": 22.085,
+  "startFrame": 640,
+  "endFrame": 663,
+  "words": [
+   91,
+   94
+  ]
+ },
+ {
+  "text": "But how?",
+  "start": 22.195,
+  "end": 22.604,
+  "startFrame": 666,
+  "endFrame": 678,
+  "words": [
+   95,
+   96
+  ]
+ },
+ {
+  "text": "Nobody can move on red.",
+  "start": 22.902,
+  "end": 23.736,
+  "startFrame": 687,
+  "endFrame": 712,
+  "words": [
+   97,
+   101
+  ]
+ },
+ {
+  "text": "So on the next red light, I watched.",
+  "start": 23.972,
+  "end": 25.199,
+  "startFrame": 719,
+  "endFrame": 756,
+  "words": [
+   102,
+   109
+  ]
+ },
+ {
+  "text": "And I saw him.",
+  "start": 25.341,
+  "end": 26.048,
+  "startFrame": 760,
+  "endFrame": 781,
+  "words": [
+   110,
+   113
+  ]
+ },
+ {
+  "text": "Rollerskate Ray!",
+  "start": 26.284,
+  "end": 26.945,
+  "startFrame": 789,
+  "endFrame": 808,
+  "words": [
+   114,
+   115
+  ]
+ },
+ {
+  "text": "He wasn't moving.",
+  "start": 27.173,
+  "end": 27.747,
+  "startFrame": 815,
+  "endFrame": 832,
+  "words": [
+   116,
+   118
+  ]
+ },
+ {
+  "text": "He was rolling!",
+  "start": 27.905,
+  "end": 28.455,
+  "startFrame": 837,
+  "endFrame": 854,
+  "words": [
+   119,
+   121
+  ]
+ },
+ {
+  "text": "He rolled right up to me.",
+  "start": 28.707,
+  "end": 29.572,
+  "startFrame": 861,
+  "endFrame": 887,
+  "words": [
+   122,
+   127
+  ]
+ },
+ {
+  "text": "And he took my backpack.",
+  "start": 29.627,
+  "end": 30.358,
+  "startFrame": 889,
+  "endFrame": 911,
+  "words": [
+   128,
+   132
+  ]
+ },
+ {
+  "text": "And my nose started to itch.",
+  "start": 30.579,
+  "end": 31.601,
+  "startFrame": 917,
+  "endFrame": 948,
+  "words": [
+   133,
+   138
+  ]
+ },
+ {
+  "text": "Then I noticed something.",
+  "start": 31.743,
+  "end": 32.513,
+  "startFrame": 952,
+  "endFrame": 975,
+  "words": [
+   139,
+   142
+  ]
+ },
+ {
+  "text": "Skates don't have brakes.",
+  "start": 32.828,
+  "end": 33.693,
+  "startFrame": 985,
+  "endFrame": 1011,
+  "words": [
+   143,
+   146
+  ]
+ },
+ {
+  "text": "And I had a banana.",
+  "start": 33.866,
+  "end": 34.574,
+  "startFrame": 1016,
+  "endFrame": 1037,
+  "words": [
+   147,
+   151
+  ]
+ },
+ {
+  "text": "Green light!",
+  "start": 34.841,
+  "end": 35.109,
+  "startFrame": 1045,
+  "endFrame": 1053,
+  "words": [
+   152,
+   153
+  ]
+ },
+ {
+  "text": "I ate it really fast.",
+  "start": 35.282,
+  "end": 36.147,
+  "startFrame": 1058,
+  "endFrame": 1084,
+  "words": [
+   154,
+   158
+  ]
+ },
+ {
+  "text": "I dropped the peel.",
+  "start": 36.257,
+  "end": 36.839,
+  "startFrame": 1088,
+  "endFrame": 1105,
+  "words": [
+   159,
+   162
+  ]
+ },
+ {
+  "text": "Red light!",
+  "start": 37.091,
+  "end": 37.374,
+  "startFrame": 1113,
+  "endFrame": 1121,
+  "words": [
+   163,
+   164
+  ]
+ },
+ {
+  "text": "Here came Ray.",
+  "start": 37.578,
+  "end": 38.066,
+  "startFrame": 1127,
+  "endFrame": 1142,
+  "words": [
+   165,
+   167
+  ]
+ },
+ {
+  "text": "Closer.",
+  "start": 38.318,
+  "end": 38.569,
+  "startFrame": 1150,
+  "endFrame": 1157,
+  "words": [
+   168,
+   168
+  ]
+ },
+ {
+  "text": "Closer.",
+  "start": 38.821,
+  "end": 39.088,
+  "startFrame": 1165,
+  "endFrame": 1173,
+  "words": [
+   169,
+   169
+  ]
+ },
+ {
+  "text": "Fwip!",
+  "start": 39.403,
+  "end": 39.545,
+  "startFrame": 1182,
+  "endFrame": 1186,
+  "words": [
+   170,
+   170
+  ]
+ },
+ {
+  "text": "His arms went everywhere.",
+  "start": 39.812,
+  "end": 40.74,
+  "startFrame": 1194,
+  "endFrame": 1222,
+  "words": [
+   171,
+   174
+  ]
+ },
+ {
+  "text": "Ding!",
+  "start": 41.039,
+  "end": 41.275,
+  "startFrame": 1231,
+  "endFrame": 1238,
+  "words": [
+   175,
+   175
+  ]
+ },
+ {
+  "text": "Solid gold!",
+  "start": 41.511,
+  "end": 42.156,
+  "startFrame": 1245,
+  "endFrame": 1265,
+  "words": [
+   176,
+   177
+  ]
+ },
+ {
+  "text": "Now he stands in the park, right next to Grandma.",
+  "start": 42.36,
+  "end": 44.028,
+  "startFrame": 1271,
+  "endFrame": 1321,
+  "words": [
+   178,
+   187
+  ]
+ },
+ {
+  "text": "And last night, I saw her wink.",
+  "start": 44.146,
+  "end": 45.349,
+  "startFrame": 1324,
+  "endFrame": 1360,
+  "words": [
+   188,
+   194
+  ]
+ }
+]

@@ -1,0 +1,957 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.12
+},
+{
+"word": "this",
+"start": 0.12,
+"end": 0.256
+},
+{
+"word": "town,",
+"start": 0.256,
+"end": 0.467
+},
+{
+"word": "if",
+"start": 0.572,
+"end": 0.693
+},
+{
+"word": "anybody",
+"start": 0.693,
+"end": 0.994
+},
+{
+"word": "says",
+"start": 0.994,
+"end": 1.19
+},
+{
+"word": "the",
+"start": 1.19,
+"end": 1.31
+},
+{
+"word": "floor",
+"start": 1.31,
+"end": 1.445
+},
+{
+"word": "is",
+"start": 1.445,
+"end": 1.596
+},
+{
+"word": "lava,",
+"start": 1.596,
+"end": 1.777
+},
+{
+"word": "it",
+"start": 1.927,
+"end": 2.018
+},
+{
+"word": "is.",
+"start": 2.018,
+"end": 2.334
+},
+{
+"word": "And",
+"start": 2.575,
+"end": 2.635
+},
+{
+"word": "I",
+"start": 2.635,
+"end": 2.755
+},
+{
+"word": "just",
+"start": 2.755,
+"end": 2.876
+},
+{
+"word": "beat",
+"start": 2.876,
+"end": 2.966
+},
+{
+"word": "a",
+"start": 2.966,
+"end": 3.102
+},
+{
+"word": "robber",
+"start": 3.102,
+"end": 3.252
+},
+{
+"word": "with",
+"start": 3.252,
+"end": 3.403
+},
+{
+"word": "one",
+"start": 3.403,
+"end": 3.584
+},
+{
+"word": "word!",
+"start": 3.584,
+"end": 3.855
+},
+{
+"word": "You",
+"start": 4.111,
+"end": 4.141
+},
+{
+"word": "see,",
+"start": 4.141,
+"end": 4.276
+},
+{
+"word": "somebody",
+"start": 4.472,
+"end": 4.653
+},
+{
+"word": "yells",
+"start": 4.653,
+"end": 4.833
+},
+{
+"word": "it,",
+"start": 4.833,
+"end": 5.014
+},
+{
+"word": "and",
+"start": 5.014,
+"end": 5.134
+},
+{
+"word": "you",
+"start": 5.134,
+"end": 5.21
+},
+{
+"word": "get",
+"start": 5.21,
+"end": 5.33
+},
+{
+"word": "three",
+"start": 5.33,
+"end": 5.496
+},
+{
+"word": "seconds",
+"start": 5.496,
+"end": 5.722
+},
+{
+"word": "to",
+"start": 5.722,
+"end": 5.872
+},
+{
+"word": "climb.",
+"start": 5.872,
+"end": 6.098
+},
+{
+"word": "One.",
+"start": 6.399,
+"end": 6.475
+},
+{
+"word": "Two.",
+"start": 6.776,
+"end": 6.881
+},
+{
+"word": "Three.",
+"start": 7.197,
+"end": 7.318
+},
+{
+"word": "Hiss!",
+"start": 7.423,
+"end": 7.905
+},
+{
+"word": "Teachers",
+"start": 7.943,
+"end": 8.191
+},
+{
+"word": "teach",
+"start": 8.191,
+"end": 8.462
+},
+{
+"word": "from",
+"start": 8.462,
+"end": 8.613
+},
+{
+"word": "the",
+"start": 8.613,
+"end": 8.718
+},
+{
+"word": "bookshelf.",
+"start": 8.718,
+"end": 9.049
+},
+{
+"word": "The",
+"start": 9.275,
+"end": 9.305
+},
+{
+"word": "mailman",
+"start": 9.305,
+"end": 9.622
+},
+{
+"word": "delivers",
+"start": 9.622,
+"end": 9.862
+},
+{
+"word": "on",
+"start": 9.862,
+"end": 10.028
+},
+{
+"word": "stilts.",
+"start": 10.028,
+"end": 10.359
+},
+{
+"word": "And",
+"start": 10.6,
+"end": 10.736
+},
+{
+"word": "Grandma",
+"start": 10.736,
+"end": 10.977
+},
+{
+"word": "lives",
+"start": 10.977,
+"end": 11.187
+},
+{
+"word": "on",
+"start": 11.187,
+"end": 11.323
+},
+{
+"word": "top",
+"start": 11.323,
+"end": 11.428
+},
+{
+"word": "of",
+"start": 11.428,
+"end": 11.519
+},
+{
+"word": "the",
+"start": 11.519,
+"end": 11.594
+},
+{
+"word": "fridge.",
+"start": 11.594,
+"end": 11.835
+},
+{
+"word": "Me?",
+"start": 12.106,
+"end": 12.241
+},
+{
+"word": "I'm",
+"start": 12.467,
+"end": 12.633
+},
+{
+"word": "the",
+"start": 12.633,
+"end": 12.784
+},
+{
+"word": "worst",
+"start": 12.784,
+"end": 12.934
+},
+{
+"word": "climber",
+"start": 12.934,
+"end": 13.205
+},
+{
+"word": "in",
+"start": 13.205,
+"end": 13.356
+},
+{
+"word": "town.",
+"start": 13.356,
+"end": 13.582
+},
+{
+"word": "I",
+"start": 13.792,
+"end": 13.898
+},
+{
+"word": "once",
+"start": 13.898,
+"end": 14.003
+},
+{
+"word": "spent",
+"start": 14.003,
+"end": 14.184
+},
+{
+"word": "four",
+"start": 14.206,
+"end": 14.425
+},
+{
+"word": "hours",
+"start": 14.425,
+"end": 14.681
+},
+{
+"word": "on",
+"start": 14.681,
+"end": 14.816
+},
+{
+"word": "a",
+"start": 14.816,
+"end": 14.937
+},
+{
+"word": "mailbox.",
+"start": 14.937,
+"end": 15.208
+},
+{
+"word": "Then",
+"start": 15.547,
+"end": 15.727
+},
+{
+"word": "Lava",
+"start": 15.727,
+"end": 16.089
+},
+{
+"word": "Larry",
+"start": 16.089,
+"end": 16.299
+},
+{
+"word": "came",
+"start": 16.299,
+"end": 16.51
+},
+{
+"word": "to",
+"start": 16.51,
+"end": 16.616
+},
+{
+"word": "town.",
+"start": 16.616,
+"end": 16.841
+},
+{
+"word": "He",
+"start": 17.052,
+"end": 17.128
+},
+{
+"word": "had",
+"start": 17.128,
+"end": 17.233
+},
+{
+"word": "giant",
+"start": 17.233,
+"end": 17.564
+},
+{
+"word": "metal",
+"start": 17.564,
+"end": 17.79
+},
+{
+"word": "boots.",
+"start": 17.79,
+"end": 18.031
+},
+{
+"word": "Lava",
+"start": 18.37,
+"end": 18.445
+},
+{
+"word": "proof!",
+"start": 18.445,
+"end": 18.626
+},
+{
+"word": "\"The",
+"start": 18.927,
+"end": 19.017
+},
+{
+"word": "floor",
+"start": 19.017,
+"end": 19.168
+},
+{
+"word": "is",
+"start": 19.168,
+"end": 19.303
+},
+{
+"word": "lava!\"",
+"start": 19.303,
+"end": 19.529
+},
+{
+"word": "Everybody",
+"start": 19.755,
+"end": 19.996
+},
+{
+"word": "jumped",
+"start": 19.996,
+"end": 20.207
+},
+{
+"word": "on",
+"start": 20.207,
+"end": 20.312
+},
+{
+"word": "a",
+"start": 20.312,
+"end": 20.433
+},
+{
+"word": "car.",
+"start": 20.433,
+"end": 20.643
+},
+{
+"word": "And",
+"start": 20.809,
+"end": 20.975
+},
+{
+"word": "Larry",
+"start": 20.975,
+"end": 21.17
+},
+{
+"word": "walked",
+"start": 21.17,
+"end": 21.396
+},
+{
+"word": "right",
+"start": 21.396,
+"end": 21.577
+},
+{
+"word": "into",
+"start": 21.577,
+"end": 21.727
+},
+{
+"word": "the",
+"start": 21.727,
+"end": 21.848
+},
+{
+"word": "bank.",
+"start": 21.848,
+"end": 22.059
+},
+{
+"word": "\"The",
+"start": 22.179,
+"end": 22.345
+},
+{
+"word": "floor",
+"start": 22.345,
+"end": 22.495
+},
+{
+"word": "is",
+"start": 22.495,
+"end": 22.616
+},
+{
+"word": "lava!\"",
+"start": 22.616,
+"end": 22.842
+},
+{
+"word": "He",
+"start": 23.098,
+"end": 23.158
+},
+{
+"word": "took",
+"start": 23.158,
+"end": 23.278
+},
+{
+"word": "the",
+"start": 23.278,
+"end": 23.384
+},
+{
+"word": "toy",
+"start": 23.384,
+"end": 23.534
+},
+{
+"word": "store.",
+"start": 23.534,
+"end": 23.775
+},
+{
+"word": "\"The",
+"start": 23.986,
+"end": 24.061
+},
+{
+"word": "floor",
+"start": 24.061,
+"end": 24.212
+},
+{
+"word": "is",
+"start": 24.212,
+"end": 24.347
+},
+{
+"word": "lava!\"",
+"start": 24.347,
+"end": 24.588
+},
+{
+"word": "He",
+"start": 24.829,
+"end": 24.905
+},
+{
+"word": "took",
+"start": 24.905,
+"end": 25.04
+},
+{
+"word": "Grandma's",
+"start": 25.04,
+"end": 25.416
+},
+{
+"word": "fridge.",
+"start": 25.416,
+"end": 25.657
+},
+{
+"word": "With",
+"start": 25.755,
+"end": 25.943
+},
+{
+"word": "Grandma",
+"start": 25.943,
+"end": 26.29
+},
+{
+"word": "on",
+"start": 26.29,
+"end": 26.486
+},
+{
+"word": "it!",
+"start": 26.486,
+"end": 26.666
+},
+{
+"word": "Then",
+"start": 26.817,
+"end": 26.907
+},
+{
+"word": "he",
+"start": 26.907,
+"end": 27.013
+},
+{
+"word": "stomped",
+"start": 27.013,
+"end": 27.299
+},
+{
+"word": "up",
+"start": 27.299,
+"end": 27.389
+},
+{
+"word": "to",
+"start": 27.389,
+"end": 27.464
+},
+{
+"word": "my",
+"start": 27.464,
+"end": 27.585
+},
+{
+"word": "mailbox.",
+"start": 27.585,
+"end": 27.931
+},
+{
+"word": "\"Nowhere",
+"start": 28.187,
+"end": 28.368
+},
+{
+"word": "to",
+"start": 28.368,
+"end": 28.488
+},
+{
+"word": "run,",
+"start": 28.488,
+"end": 28.639
+},
+{
+"word": "kid!\"",
+"start": 28.834,
+"end": 28.895
+},
+{
+"word": "And",
+"start": 29.045,
+"end": 29.196
+},
+{
+"word": "my",
+"start": 29.196,
+"end": 29.301
+},
+{
+"word": "mailbox",
+"start": 29.301,
+"end": 29.648
+},
+{
+"word": "was",
+"start": 29.648,
+"end": 29.813
+},
+{
+"word": "melting.",
+"start": 29.813,
+"end": 30.114
+},
+{
+"word": "Then",
+"start": 30.37,
+"end": 30.476
+},
+{
+"word": "I",
+"start": 30.476,
+"end": 30.581
+},
+{
+"word": "noticed",
+"start": 30.581,
+"end": 30.807
+},
+{
+"word": "something.",
+"start": 30.807,
+"end": 31.078
+},
+{
+"word": "The",
+"start": 31.198,
+"end": 31.364
+},
+{
+"word": "floor",
+"start": 31.364,
+"end": 31.56
+},
+{
+"word": "isn't",
+"start": 31.56,
+"end": 31.74
+},
+{
+"word": "on",
+"start": 31.74,
+"end": 31.876
+},
+{
+"word": "his",
+"start": 31.876,
+"end": 31.996
+},
+{
+"word": "side.",
+"start": 31.996,
+"end": 32.283
+},
+{
+"word": "It",
+"start": 32.373,
+"end": 32.523
+},
+{
+"word": "just",
+"start": 32.523,
+"end": 32.644
+},
+{
+"word": "listens.",
+"start": 32.644,
+"end": 32.96
+},
+{
+"word": "So",
+"start": 33.186,
+"end": 33.291
+},
+{
+"word": "I",
+"start": 33.291,
+"end": 33.427
+},
+{
+"word": "yelled,",
+"start": 33.427,
+"end": 33.608
+},
+{
+"word": "\"The",
+"start": 33.713,
+"end": 33.803
+},
+{
+"word": "floor",
+"start": 33.803,
+"end": 33.969
+},
+{
+"word": "is",
+"start": 33.969,
+"end": 34.074
+},
+{
+"word": "a",
+"start": 34.074,
+"end": 34.21
+},
+{
+"word": "trampoline!\"",
+"start": 34.21,
+"end": 34.601
+},
+{
+"word": "Boing!",
+"start": 34.94,
+"end": 35.271
+},
+{
+"word": "Larry",
+"start": 35.61,
+"end": 35.731
+},
+{
+"word": "looked",
+"start": 35.731,
+"end": 35.881
+},
+{
+"word": "down.",
+"start": 35.881,
+"end": 36.152
+},
+{
+"word": "Boing!",
+"start": 36.453,
+"end": 36.785
+},
+{
+"word": "\"Stop",
+"start": 36.98,
+"end": 37.176
+},
+{
+"word": "it!\"",
+"start": 37.176,
+"end": 37.387
+},
+{
+"word": "Boing!",
+"start": 37.658,
+"end": 37.989
+},
+{
+"word": "He",
+"start": 38.17,
+"end": 38.275
+},
+{
+"word": "went",
+"start": 38.275,
+"end": 38.351
+},
+{
+"word": "past",
+"start": 38.351,
+"end": 38.561
+},
+{
+"word": "the",
+"start": 38.561,
+"end": 38.697
+},
+{
+"word": "school,",
+"start": 38.697,
+"end": 38.908
+},
+{
+"word": "past",
+"start": 39.134,
+"end": 39.239
+},
+{
+"word": "the",
+"start": 39.239,
+"end": 39.374
+},
+{
+"word": "clouds,",
+"start": 39.374,
+"end": 39.615
+},
+{
+"word": "and",
+"start": 39.698,
+"end": 39.856
+},
+{
+"word": "he",
+"start": 39.856,
+"end": 39.947
+},
+{
+"word": "still",
+"start": 39.947,
+"end": 40.188
+},
+{
+"word": "hasn't",
+"start": 40.188,
+"end": 40.383
+},
+{
+"word": "come",
+"start": 40.383,
+"end": 40.519
+},
+{
+"word": "down.",
+"start": 40.519,
+"end": 40.745
+},
+{
+"word": "The",
+"start": 40.91,
+"end": 41.046
+},
+{
+"word": "whole",
+"start": 41.046,
+"end": 41.196
+},
+{
+"word": "town",
+"start": 41.196,
+"end": 41.437
+},
+{
+"word": "cheered.",
+"start": 41.437,
+"end": 41.814
+},
+{
+"word": "Then",
+"start": 41.994,
+"end": 42.16
+},
+{
+"word": "Grandma",
+"start": 42.16,
+"end": 42.431
+},
+{
+"word": "whispered,",
+"start": 42.431,
+"end": 42.687
+},
+{
+"word": "\"The",
+"start": 42.807,
+"end": 42.958
+},
+{
+"word": "floor",
+"start": 42.958,
+"end": 43.199
+},
+{
+"word": "is",
+"start": 43.199,
+"end": 43.425
+},
+{
+"word": "pudding.\"",
+"start": 43.425,
+"end": 43.741
+},
+{
+"word": "Splat!",
+"start": 43.967,
+"end": 44.419
+}
+]

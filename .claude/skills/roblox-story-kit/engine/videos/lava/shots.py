@@ -38,6 +38,8 @@ def lava_mat():
 def lava(t0, t1, z=0.45, rise=None, center=(0, -34), bub=16, spread=14, half=170):
     """Flood of lava. rise = time it comes up."""
     ob = big_ground("lava", lava_mat(), z, half=half, n=8)
+    if half < 100:                   # indoor pool: big_ground is centred on the street
+        ob.location[0] = center[0]; ob.location[1] = center[1] + 34
     if rise is not None:
         ob.location[2] = -0.7; ob.keyframe_insert("location", frame=F(rise - 0.02)); ob.location[2] = z + 0.25; ob.keyframe_insert("location", frame=F(rise + 0.16))
         ob.location[2] = z; ob.keyframe_insert("location", frame=F(rise + 0.3))

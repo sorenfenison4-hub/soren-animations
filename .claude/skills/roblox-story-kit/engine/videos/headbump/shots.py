@@ -222,7 +222,7 @@ def s05(t0, t1):
     street(); tb = T(24); a = townie(12, t0, t1, "happy", shirt="#ff9a2a", hair="pigtails" if False else "bun", hair_color="#f2c14e", face="girl", scale=0.8); b = buff(t0, t1, "happy", ST, name="Big", col="#2f6fd0", arms=1.25, s=1.2)
     bump(a, b, (0, -35, 0), t0, tb, run_=1.6, gap=3.9, sw=True, z=(4.4, 4.9), col=(GO, BL)); a.pose(t0, torso=(0, 18, 0), head=(0, 20, 0)); b.pose(t0, torso=(0, 26, 0), head=(0, 26, 0)); b.pose(tb, torso=(0, 38, 0))
     a.face(tb, "panic"); b.face(tb, "panic"); cyl("coin", 0.3, 0.07, (0, -36.4, 0.1), mat("coin_g", hexc("#ffd23a"), 0.2, metal=0.8), 20)
-    cam = Cam(); cam.push(t0, t1, (0, -35, 3.6), 13.5, 11.5, yaw=8, pitch=3, lens=22, fstop=8); cam.handheld(1.2)
+    cam = Cam(); cam.push(t0, t1, (0.5, -35, 3.8), 15.0, 13.2, yaw=8, pitch=3, lens=22, fstop=8); cam.handheld(1.2)
 
 
 @S(6, 25, 33, "you wake up as the other guy: the tiny girl flexes, the big guy sucks his thumb")
@@ -335,7 +335,7 @@ def s17(t0, t1):
     for i in range(26):
         b = box(f"brk{i}", (0.95, 0.5, 0.45), (0, -29, 3), Mr, 0.03); a = rnd.uniform(0, math.tau); r = rnd.uniform(0.4, 2.6); s0 = (math.cos(a) * r, -28.6, 3 + math.sin(a) * r)
         arc(b, tb, tb + rnd.uniform(0.6, 1.0), s0, (s0[0] * 3.4, -29 - rnd.uniform(3, 10), 0.25), rnd.uniform(1, 3.4), (rnd.uniform(-400, 400), rnd.uniform(-400, 400), 0))
-    puff("pf17", (0, -31.5, 2.6), tb, 2.6); R = rick(t0, t1, "grin", (0, -26, 0)); R.pose(tb, loc=(0, -27.5, 0)); R.pose(T(74), loc=(0, -36, 0)); R.act(T(74), "cheer", armL=(150, 34), armR=(150, 34)); R.face(T(74), "grin")
+    puff("pf17", (0, -31.5, 2.6), tb, 2.6); R = rick(t0, t1, "grin", (0, -26, 0)); R.pose(tb, loc=(0, -27.5, 0)); R.pose(T(74), loc=(0, -36, 0)); R.act(T(74), "cheer", armL=(20, 112), armR=(20, 112)); R.face(T(74), "grin")
     cam = Cam(); ck(cam, t0, (2.5, -51, 4.4), (0, -30, 6.2), 21, 14); ck(cam, tb, (2.2, -50, 4), (0, -30, 5.6), 21, 14); ck(cam, t1, (1.0, -48.5, 3.4), (0, -35, 4.0), 23, 12); cam.crash(tb, 21, 23, 0.1); cam.handheld(1.8)
     sfx(tb, "boom"); sfx(tb + 0.05, "crash"); sfx(tb + 0.3, "alarm", 0.6)
 
@@ -384,7 +384,7 @@ def s23(t0, t1):
 
 @S(24, 104, 109, "He even took Grandma's muscles!: giant arms on the mayor, noodles on the bodybuilder")
 def s24(t0, t1):
-    street(); M = may(t0, t1, "grin", (-1.9, -34.5, 0), 8); M.face(t0, eyes="angry", mouth="grin"); tm = T(108); 
+    street(); M = may(t0, t1, "grin", (-1.9, -34.5, 0), 8); M.face(t0, eyes="angry", mouth="grin"); tm = T(106) + 0.1
     for sh, sx in ((M.shL, 1), (M.shR, -1)):
         sh.keyframe_insert("scale", frame=F(tm - 0.25)); sh.scale = (2.0, 2.0, 1.35); sh.keyframe_insert("scale", frame=F(tm - 0.1)); sh.scale = (1.7, 1.7, 1.2); sh.keyframe_insert("scale", frame=F(tm))
         sh.location[0] = sx * 1.5; sh.keyframe_insert("location", frame=F(tm - 0.25)); sh.location[0] = sx * 1.85; sh.keyframe_insert("location", frame=F(tm - 0.1))
@@ -392,7 +392,7 @@ def s24(t0, t1):
     for sh in (B.shL, B.shR):
         sh.keyframe_insert("scale", frame=F(tm - 0.3)); sh.scale = (0.42, 0.42, 1.0); sh.keyframe_insert("scale", frame=F(tm - 0.12))
     B.pose(t0, armL=(20, 40), armR=(20, 40)); B.pose(tm, armL=(60, 30), armR=(60, 30)); B.look(tm, 30, 20); B.face(tm, "cry"); sparkle("sp24", (0.6, -35.5, 4), tm - 0.1, 0.8)
-    cam = Cam(); cam.push(t0, t1, (0.2, -34, 4.0), 14.5, 12.8, yaw=-4, pitch=0, lens=22, fstop=9); cam.handheld(1.3)
+    cam = Cam(); cam.push(t0, t1, (0.3, -34, 4.0), 16.2, 14.4, yaw=-4, pitch=0, lens=22, fstop=9); cam.handheld(1.3)
     sfx(tm - 0.12, "deflate", 0.7); sfx(tm, "inflate", 0.7)
 
 
@@ -446,7 +446,7 @@ def s30(t0, t1):
 def s31(t0, t1):
     street(); sphere("rock", 0.7, (-0.8, -37.2, 0.2), mat("rock", hexc("#8d9096"), 0.9), (1.2, 1, 0.8), seg=12); tt = t0 + 0.12; E = edh(t0, t1, "panic", (-1.8, -37, 0), 62)
     E.pose(tt, loc=(-1.0, -37, 0), torso=(0, 14, 0), armL=(60, 30), armR=(60, 30)); E.pose(tt + 0.22, loc=(0.4, -37.2, 1.2), torso=(0, 66, 0), head=(0, -40, 0), armL=(150, 30), armR=(150, 30), legL=(-20, 10), legR=(-40, 10)); E.pose(t1 + 0.05, loc=(1.6, -37.4, -0.6), torso=(0, 84, 0), head=(0, -60, 0))
-    cam = Cam(); cam.push(t0, t1, (0.4, -37, 2.9), 11.8, 10.6, yaw=5, pitch=3, lens=22, fstop=8); cam.handheld(1.8)
+    cam = Cam(); cam.push(t0, t1, (1.1, -37, 2.7), 14.0, 13.0, yaw=5, pitch=3, lens=22, fstop=8); cam.handheld(1.8)
     sfx(tt, "bonk", 0.8); sfx(tt + 0.05, "whoosh", 0.7)
 
 
@@ -502,7 +502,7 @@ def s37(t0, t1):
 @S(38, 156, 159, "And I ducked: he drops under them")
 def s38(t0, t1):
     street(); td = T(158); E = ed(t0, t1, "terror", ST, 0); E.pose(t0, armR=(178, 4), armL=(10, 8)); sandwich("sw", E.shR, (0, 0, -2.1), 1.1, E.coll, (180, 0, 0)); E.pose(td, loc=ST); E.pose(td + 0.14, loc=(0, -34, -1.6), legL=(84, 14), legR=(84, 14), torso=(0, 24, 0), head=(0, 12, 0), armL=(150, -14), armR=(150, -14)); E.face(td, eyes="closed", mouth="grimace_wide")
-    M = may(t0, t1, "furious", ST); supe(M, t0, (-10, -32.5, 2.6), t1, (-4.2, -33, 4.2), 80); M.face(t0, eyes="angry", mouth="grin"); p, hp = pigeon2("pg38", (9, -33, 11), 2.0, -80); wings(p, t0, t1); p.keyframe_insert("location", frame=F(t0)); p.location = (4.0, -33, 6.0); p.keyframe_insert("location", frame=F(t1)); krot(p, t0, rx=30)
+    M = may(t0, t1, "furious", ST); supe(M, t0, (-10, -32.5, 2.6), t1, (-4.2, -33, 4.2), 80); M.face(t0, eyes="angry", mouth="grin"); p, hp = pigeon2("pg38", (9, -33, 11), 2.0, -70); wings(p, t0, t1, 9, 22, 18); p.keyframe_insert("location", frame=F(t0)); p.location = (4.0, -33, 6.0); p.keyframe_insert("location", frame=F(t1)); krot(p, t0, rx=30)
     cam = Cam(); cam.push(t0, t1, (0, -34, 4.4), 15.5, 14, yaw=0, pitch=0, lens=22, fstop=12); cam.handheld(1.4)
     sfx(td, "swat")
 

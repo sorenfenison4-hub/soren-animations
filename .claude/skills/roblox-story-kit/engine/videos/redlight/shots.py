@@ -248,7 +248,7 @@ def s06(t0, t1):
 def s07(t0, t1):
     street(); tg = t0 + 0.05; tlight((0, -28, 0), ((0, "g"),)); green(tg)
     for i, (x, y, d) in enumerate(((-4.6, -34, 1), (-1.6, -36.5, -1), (1.9, -34.5, 1), (4.9, -36, -1))):
-        K = townie(30 + i * 3, t0, t1, "joy"); K.run(tg, t1, (x, y, 0), (x + d * 7, y - 1, 0), rate=4.4); dust(f"d7{i}", (x, y, 0.2), tg + 0.05, 0.35, 5)
+        K = townie(30 + i * 3, t0, t1, "joy"); K.run(tg, t1, (x, y, 0), (x + d * 7, y - 1, 0), rate=4.4)
     cam = Cam(); ck(cam, t0, (1, -50, 4.6), (0, -33, 4.8), 20, 16); ck(cam, t1, (0, -48, 5), (0, -33, 5), 20, 16); cam.handheld(1.6)
     sfx(tg, "footsteps"); sfx(tg, "whoosh", 0.7)
 
@@ -416,7 +416,7 @@ def s21(t0, t1):
     for o in list(D.objects):
         if o.name.startswith("bs_wh"):
             D.objects.remove(o, do_unlink=True)
-    b.keyframe_insert("location", frame=F(t0)); tw = T(86); b.location[2] = 0.35; b.keyframe_insert("location", frame=F(t0)); b.keyframe_insert("location", frame=F(tw) - 2); b.location[2] = -0.62; b.keyframe_insert("location", frame=F(tw + 0.08)); dust("d21", (0, -33.4, 0.2), tw + 0.08, 0.7)
+    b.keyframe_insert("location", frame=F(t0)); tw = T(86); b.location[2] = 0.35; b.keyframe_insert("location", frame=F(t0)); b.keyframe_insert("location", frame=F(tw) - 2); b.location[2] = -0.62; b.keyframe_insert("location", frame=F(tw + 0.08))
     P = pilot(t0, t1, "shock"); P.pose(t0, loc=(-4.3, -37, 0), rot=30); P.act(t0 + 0.1, "hands_head"); K = townie(17, t0, t1, "gasp"); K.pose(t0, loc=(4.5, -37, 0), rot=-30); K.act(T(85), "point")
     cam = Cam(); ck(cam, t0, (1.6, -52, 5.4), (0, -32, 3.4), 20, 14); ck(cam, t1, (0.8, -50.4, 5.0), (0, -32, 3.0), 20, 14); cam.crash(tw, 20, 22, 0.08); cam.handheld(1.2)
     sfx(tw + 0.05, "crash", 0.8); sfx(T(84), "gasp", 0.6)
@@ -615,7 +615,7 @@ def s43(t0, t1):
 @S(44, 170, 171, "Fwip!: skate on peel, feet fly up")
 def s44(t0, t1):
     street(); ts = t0 + 0.07; R = ray(t0, t1, (-1.0, -35, 0), 40, "shock", False); R.pose(t0, armL=(62, 40), armR=(20, 74), legL=(16, 4), legR=(-14, 4)); R.pose(ts, loc=(-0.6, -35, SZ)); R.face(ts, "panic"); R.pose(ts + 0.16, loc=(0.2, -35, 2.4), torso=(0, -44, 0), head=(0, 26, 0), legL=(78, 14), legR=(52, 14), armL=(150, 50), armR=(130, 70)); R.pose(t1, loc=(0.5, -35, 3.0), torso=(0, -52, 0))
-    p = peel("pl", (0.2, -36.4, 0.05), 1.2); arc(p, ts, ts + 0.6, (0.2, -36.4, 0.05), (5.4, -39.5, 1), 5, (300, 200, 200)); dust("d44", (0, -35, 0.3), ts, 0.4)
+    p = peel("pl", (0.2, -36.4, 0.05), 1.2); arc(p, ts, ts + 0.6, (0.2, -36.4, 0.05), (5.4, -39.5, 1), 5, (300, 200, 200))
     cam = Cam(); cam.push(t0, t1, (0.2, -35, 4.0), 14.4, 13, yaw=0, pitch=2, lens=22, fstop=10); cam.crash(ts, 22, 25, 0.08); cam.handheld(1.8)
     sfx(ts, "fwip"); sfx(ts + 0.03, "squeak", 0.7); sfx(ts + 0.08, "whoosh", 0.8)
 

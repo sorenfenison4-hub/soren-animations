@@ -1,0 +1,442 @@
+[
+ {
+  "text": "In this town, if anybody says the floor is lava, it is.",
+  "start": 0.0,
+  "end": 2.334,
+  "startFrame": 0,
+  "endFrame": 70,
+  "words": [
+   0,
+   11
+  ]
+ },
+ {
+  "text": "And I just beat a robber with one word!",
+  "start": 2.575,
+  "end": 3.855,
+  "startFrame": 77,
+  "endFrame": 116,
+  "words": [
+   12,
+   20
+  ]
+ },
+ {
+  "text": "You see, somebody yells it, and you get three seconds to climb.",
+  "start": 4.111,
+  "end": 6.098,
+  "startFrame": 123,
+  "endFrame": 183,
+  "words": [
+   21,
+   32
+  ]
+ },
+ {
+  "text": "One.",
+  "start": 6.399,
+  "end": 6.475,
+  "startFrame": 192,
+  "endFrame": 194,
+  "words": [
+   33,
+   33
+  ]
+ },
+ {
+  "text": "Two.",
+  "start": 6.776,
+  "end": 6.881,
+  "startFrame": 203,
+  "endFrame": 206,
+  "words": [
+   34,
+   34
+  ]
+ },
+ {
+  "text": "Three.",
+  "start": 7.197,
+  "end": 7.318,
+  "startFrame": 216,
+  "endFrame": 220,
+  "words": [
+   35,
+   35
+  ]
+ },
+ {
+  "text": "Hiss!",
+  "start": 7.423,
+  "end": 7.905,
+  "startFrame": 223,
+  "endFrame": 237,
+  "words": [
+   36,
+   36
+  ]
+ },
+ {
+  "text": "Teachers teach from the bookshelf.",
+  "start": 7.943,
+  "end": 9.049,
+  "startFrame": 238,
+  "endFrame": 271,
+  "words": [
+   37,
+   41
+  ]
+ },
+ {
+  "text": "The mailman delivers on stilts.",
+  "start": 9.275,
+  "end": 10.359,
+  "startFrame": 278,
+  "endFrame": 311,
+  "words": [
+   42,
+   46
+  ]
+ },
+ {
+  "text": "And Grandma lives on top of the fridge.",
+  "start": 10.6,
+  "end": 11.835,
+  "startFrame": 318,
+  "endFrame": 355,
+  "words": [
+   47,
+   54
+  ]
+ },
+ {
+  "text": "Me?",
+  "start": 12.106,
+  "end": 12.241,
+  "startFrame": 363,
+  "endFrame": 367,
+  "words": [
+   55,
+   55
+  ]
+ },
+ {
+  "text": "I'm the worst climber in town.",
+  "start": 12.467,
+  "end": 13.582,
+  "startFrame": 374,
+  "endFrame": 407,
+  "words": [
+   56,
+   61
+  ]
+ },
+ {
+  "text": "I once spent four hours on a mailbox.",
+  "start": 13.792,
+  "end": 15.208,
+  "startFrame": 414,
+  "endFrame": 456,
+  "words": [
+   62,
+   69
+  ]
+ },
+ {
+  "text": "Then Lava Larry came to town.",
+  "start": 15.547,
+  "end": 16.841,
+  "startFrame": 466,
+  "endFrame": 505,
+  "words": [
+   70,
+   75
+  ]
+ },
+ {
+  "text": "He had giant metal boots.",
+  "start": 17.052,
+  "end": 18.031,
+  "startFrame": 512,
+  "endFrame": 541,
+  "words": [
+   76,
+   80
+  ]
+ },
+ {
+  "text": "Lava proof!",
+  "start": 18.37,
+  "end": 18.626,
+  "startFrame": 551,
+  "endFrame": 559,
+  "words": [
+   81,
+   82
+  ]
+ },
+ {
+  "text": "\"The floor is lava!\"",
+  "start": 18.927,
+  "end": 19.529,
+  "startFrame": 568,
+  "endFrame": 586,
+  "words": [
+   83,
+   86
+  ]
+ },
+ {
+  "text": "Everybody jumped on a car.",
+  "start": 19.755,
+  "end": 20.643,
+  "startFrame": 593,
+  "endFrame": 619,
+  "words": [
+   87,
+   91
+  ]
+ },
+ {
+  "text": "And Larry walked right into the bank.",
+  "start": 20.809,
+  "end": 22.059,
+  "startFrame": 624,
+  "endFrame": 662,
+  "words": [
+   92,
+   98
+  ]
+ },
+ {
+  "text": "\"The floor is lava!\"",
+  "start": 22.179,
+  "end": 22.842,
+  "startFrame": 665,
+  "endFrame": 685,
+  "words": [
+   99,
+   102
+  ]
+ },
+ {
+  "text": "He took the toy store.",
+  "start": 23.098,
+  "end": 23.775,
+  "startFrame": 693,
+  "endFrame": 713,
+  "words": [
+   103,
+   107
+  ]
+ },
+ {
+  "text": "\"The floor is lava!\"",
+  "start": 23.986,
+  "end": 24.588,
+  "startFrame": 720,
+  "endFrame": 738,
+  "words": [
+   108,
+   111
+  ]
+ },
+ {
+  "text": "He took Grandma's fridge.",
+  "start": 24.829,
+  "end": 25.657,
+  "startFrame": 745,
+  "endFrame": 770,
+  "words": [
+   112,
+   115
+  ]
+ },
+ {
+  "text": "With Grandma on it!",
+  "start": 25.755,
+  "end": 26.666,
+  "startFrame": 773,
+  "endFrame": 800,
+  "words": [
+   116,
+   119
+  ]
+ },
+ {
+  "text": "Then he stomped up to my mailbox.",
+  "start": 26.817,
+  "end": 27.931,
+  "startFrame": 805,
+  "endFrame": 838,
+  "words": [
+   120,
+   126
+  ]
+ },
+ {
+  "text": "\"Nowhere to run, kid!\"",
+  "start": 28.187,
+  "end": 28.895,
+  "startFrame": 846,
+  "endFrame": 867,
+  "words": [
+   127,
+   130
+  ]
+ },
+ {
+  "text": "And my mailbox was melting.",
+  "start": 29.045,
+  "end": 30.114,
+  "startFrame": 871,
+  "endFrame": 903,
+  "words": [
+   131,
+   135
+  ]
+ },
+ {
+  "text": "Then I noticed something.",
+  "start": 30.37,
+  "end": 31.078,
+  "startFrame": 911,
+  "endFrame": 932,
+  "words": [
+   136,
+   139
+  ]
+ },
+ {
+  "text": "The floor isn't on his side.",
+  "start": 31.198,
+  "end": 32.283,
+  "startFrame": 936,
+  "endFrame": 968,
+  "words": [
+   140,
+   145
+  ]
+ },
+ {
+  "text": "It just listens.",
+  "start": 32.373,
+  "end": 32.96,
+  "startFrame": 971,
+  "endFrame": 989,
+  "words": [
+   146,
+   148
+  ]
+ },
+ {
+  "text": "So I yelled, \"The floor is a trampoline!\"",
+  "start": 33.186,
+  "end": 34.601,
+  "startFrame": 996,
+  "endFrame": 1038,
+  "words": [
+   149,
+   156
+  ]
+ },
+ {
+  "text": "Boing!",
+  "start": 34.94,
+  "end": 35.271,
+  "startFrame": 1048,
+  "endFrame": 1058,
+  "words": [
+   157,
+   157
+  ]
+ },
+ {
+  "text": "Larry looked down.",
+  "start": 35.61,
+  "end": 36.152,
+  "startFrame": 1068,
+  "endFrame": 1085,
+  "words": [
+   158,
+   160
+  ]
+ },
+ {
+  "text": "Boing!",
+  "start": 36.453,
+  "end": 36.785,
+  "startFrame": 1094,
+  "endFrame": 1104,
+  "words": [
+   161,
+   161
+  ]
+ },
+ {
+  "text": "\"Stop it!\"",
+  "start": 36.98,
+  "end": 37.387,
+  "startFrame": 1109,
+  "endFrame": 1122,
+  "words": [
+   162,
+   163
+  ]
+ },
+ {
+  "text": "Boing!",
+  "start": 37.658,
+  "end": 37.989,
+  "startFrame": 1130,
+  "endFrame": 1140,
+  "words": [
+   164,
+   164
+  ]
+ },
+ {
+  "text": "He went past the school, past the clouds, and he still hasn't come down.",
+  "start": 38.17,
+  "end": 40.745,
+  "startFrame": 1145,
+  "endFrame": 1222,
+  "words": [
+   165,
+   178
+  ]
+ },
+ {
+  "text": "The whole town cheered.",
+  "start": 40.91,
+  "end": 41.814,
+  "startFrame": 1227,
+  "endFrame": 1254,
+  "words": [
+   179,
+   182
+  ]
+ },
+ {
+  "text": "Then Grandma whispered, \"The floor is pudding.\"",
+  "start": 41.994,
+  "end": 43.741,
+  "startFrame": 1260,
+  "endFrame": 1312,
+  "words": [
+   183,
+   189
+  ]
+ },
+ {
+  "text": "Splat!",
+  "start": 43.967,
+  "end": 44.419,
+  "startFrame": 1319,
+  "endFrame": 1333,
+  "words": [
+   190,
+   190
+  ]
+ }
+]

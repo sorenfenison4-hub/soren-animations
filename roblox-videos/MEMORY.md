@@ -232,6 +232,25 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
   of the face; a camera looking straight down a tall thing needs `roll=180` in `cam.key` or the subject reads upside down.
 - Final: RS_PCT=67 / 2 samples, 4 parallel Blenders, longest shots first: 1,354 frames in just under 2 h; `finish.py` ~5 min. QA sheet of the encode clean. Not heard.
 
+### lava, headbump, redlight (2026-12-25, one session: "make 3 more roblox videos") - `roblox-videos/<name>/`
+- lava: "In this town, if anybody says the floor is lava, it is." Lava Larry's metal boots walk through it; win = the floor just listens:
+  "The floor is a trampoline!" Button: Grandma whispers "The floor is pudding." Splat. 44.4 s, 191 words, 45 shots.
+- headbump: "if you bump heads with somebody, you swap bodies." Robber Rick steals the mayor's body; Eddie holds up a sandwich, a pigeon
+  dives, Rick jumps, Eddie ducks: Bonk. The pigeon (Rick) goes to jail, the mayor sits on a statue and eats bread. 45.4 s, 195 words, 46 shots.
+- redlight: "if you move on a red light, you turn to solid gold." Rollerskate Ray isn't moving, he's rolling -> banana peel. Button:
+  gold Grandma winks. 45.4 s, 195 words, 51 shots.
+- Voices: Adam, one take each, 514 + 497 + 512 = 1,523 credits. No new sounds or textures were made.
+- NEW `engine/rbx/kitbag.py`: the helpers that were copied from video to video, in one place (`from rbx.kitbag import *`): ck, sparkle, dust,
+  smoke, arc, pop, gone, bank, shop, kitchen, bus, robber, cop, people, pigeon2, granny / mom / dad3 / teach / mailman, street, big_ground,
+  label3d, flail (panic with the arms out, so they don't cover the face). Start every new shots.py from it.
+- Reusable per video: lava `lava()`, `tramp()`, `larry()`, `fridge()`, `mailbox()`, `floor_face()`; headbump `bump()` + `souls()` (body swap),
+  `coo()` (person acts like a pigeon), `helm()`, `sandwich()`, `wings()`, `jail()`, `office()`, `fours()`, `buff()`, `babe()`; redlight `gold(ch, t)`
+  (any character turns to gold), `still()` (stops breathing and blinking), `tlight()`, `ray()`, `skates()`, `banana()`, `peel()`, `park(night)`.
+- `engine/tools/final_queue.sh <slug> 4`: the render queue (longest shots first, skips finished shots, safe to run again).
+- Traps: `big_ground` is centred on the street, move it for indoor floors; cameras looking along -Y (the bank) could roll 90 degrees -
+  fixed in `Cam.key`; 4 finals + 2 previews ran out of memory (15 GB) and killed renders - at most 1 extra Blender while finals run.
+- Final: RS_PCT=67 / 2 samples, 4 parallel Blenders, about 1,340-1,370 frames and 1.5-2 h per video; `finish.py` 3-8 min. QA sheets of all three encodes clean. Not heard.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

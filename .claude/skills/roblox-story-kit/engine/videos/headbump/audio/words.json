@@ -1,0 +1,977 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.134
+},
+{
+"word": "this",
+"start": 0.134,
+"end": 0.285
+},
+{
+"word": "town,",
+"start": 0.285,
+"end": 0.537
+},
+{
+"word": "if",
+"start": 0.654,
+"end": 0.755
+},
+{
+"word": "you",
+"start": 0.755,
+"end": 0.856
+},
+{
+"word": "bump",
+"start": 0.856,
+"end": 1.007
+},
+{
+"word": "heads",
+"start": 1.007,
+"end": 1.191
+},
+{
+"word": "with",
+"start": 1.191,
+"end": 1.325
+},
+{
+"word": "somebody,",
+"start": 1.325,
+"end": 1.611
+},
+{
+"word": "you",
+"start": 1.778,
+"end": 1.845
+},
+{
+"word": "swap",
+"start": 1.845,
+"end": 2.147
+},
+{
+"word": "bodies.",
+"start": 2.147,
+"end": 2.533
+},
+{
+"word": "And",
+"start": 2.785,
+"end": 2.902
+},
+{
+"word": "that's",
+"start": 2.902,
+"end": 3.137
+},
+{
+"word": "why",
+"start": 3.137,
+"end": 3.255
+},
+{
+"word": "our",
+"start": 3.255,
+"end": 3.456
+},
+{
+"word": "mayor",
+"start": 3.456,
+"end": 3.574
+},
+{
+"word": "is",
+"start": 3.574,
+"end": 3.725
+},
+{
+"word": "a",
+"start": 3.725,
+"end": 3.876
+},
+{
+"word": "pigeon!",
+"start": 3.876,
+"end": 4.043
+},
+{
+"word": "You",
+"start": 4.362,
+"end": 4.396
+},
+{
+"word": "see,",
+"start": 4.396,
+"end": 4.563
+},
+{
+"word": "one",
+"start": 4.815,
+"end": 4.916
+},
+{
+"word": "little",
+"start": 4.916,
+"end": 5.117
+},
+{
+"word": "bonk,",
+"start": 5.117,
+"end": 5.436
+},
+{
+"word": "and",
+"start": 5.52,
+"end": 5.62
+},
+{
+"word": "you",
+"start": 5.62,
+"end": 5.721
+},
+{
+"word": "wake",
+"start": 5.721,
+"end": 5.872
+},
+{
+"word": "up",
+"start": 5.872,
+"end": 6.023
+},
+{
+"word": "as",
+"start": 6.023,
+"end": 6.107
+},
+{
+"word": "the",
+"start": 6.107,
+"end": 6.224
+},
+{
+"word": "other",
+"start": 6.224,
+"end": 6.342
+},
+{
+"word": "guy.",
+"start": 6.342,
+"end": 6.56
+},
+{
+"word": "My",
+"start": 6.778,
+"end": 6.879
+},
+{
+"word": "dad",
+"start": 6.879,
+"end": 7.08
+},
+{
+"word": "bumped",
+"start": 7.08,
+"end": 7.281
+},
+{
+"word": "the",
+"start": 7.281,
+"end": 7.416
+},
+{
+"word": "dog.",
+"start": 7.416,
+"end": 7.684
+},
+{
+"word": "Now",
+"start": 7.869,
+"end": 8.003
+},
+{
+"word": "the",
+"start": 8.003,
+"end": 8.12
+},
+{
+"word": "dog",
+"start": 8.12,
+"end": 8.338
+},
+{
+"word": "goes",
+"start": 8.338,
+"end": 8.489
+},
+{
+"word": "to",
+"start": 8.489,
+"end": 8.623
+},
+{
+"word": "work,",
+"start": 8.623,
+"end": 8.758
+},
+{
+"word": "and",
+"start": 8.791,
+"end": 8.925
+},
+{
+"word": "Dad",
+"start": 8.925,
+"end": 9.11
+},
+{
+"word": "chases",
+"start": 9.11,
+"end": 9.362
+},
+{
+"word": "the",
+"start": 9.362,
+"end": 9.496
+},
+{
+"word": "mailman.",
+"start": 9.496,
+"end": 9.831
+},
+{
+"word": "My",
+"start": 10.05,
+"end": 10.184
+},
+{
+"word": "teacher",
+"start": 10.184,
+"end": 10.385
+},
+{
+"word": "bumped",
+"start": 10.385,
+"end": 10.62
+},
+{
+"word": "a",
+"start": 10.62,
+"end": 10.771
+},
+{
+"word": "baby.",
+"start": 10.771,
+"end": 11.039
+},
+{
+"word": "And",
+"start": 11.19,
+"end": 11.375
+},
+{
+"word": "Grandma",
+"start": 11.375,
+"end": 11.593
+},
+{
+"word": "bumps",
+"start": 11.593,
+"end": 11.861
+},
+{
+"word": "bodybuilders.",
+"start": 11.861,
+"end": 12.382
+},
+{
+"word": "On",
+"start": 12.533,
+"end": 12.751
+},
+{
+"word": "purpose!",
+"start": 12.784,
+"end": 13.086
+},
+{
+"word": "Me?",
+"start": 13.464,
+"end": 13.631
+},
+{
+"word": "I",
+"start": 13.833,
+"end": 13.984
+},
+{
+"word": "wear",
+"start": 13.984,
+"end": 14.101
+},
+{
+"word": "a",
+"start": 14.101,
+"end": 14.235
+},
+{
+"word": "helmet.",
+"start": 14.235,
+"end": 14.42
+},
+{
+"word": "Everybody",
+"start": 14.672,
+"end": 14.923
+},
+{
+"word": "laughs",
+"start": 14.923,
+"end": 15.192
+},
+{
+"word": "at",
+"start": 15.192,
+"end": 15.393
+},
+{
+"word": "it.",
+"start": 15.393,
+"end": 15.544
+},
+{
+"word": "Then",
+"start": 15.745,
+"end": 15.896
+},
+{
+"word": "Robber",
+"start": 15.896,
+"end": 16.282
+},
+{
+"word": "Rick",
+"start": 16.282,
+"end": 16.383
+},
+{
+"word": "broke",
+"start": 16.4,
+"end": 16.601
+},
+{
+"word": "out",
+"start": 16.601,
+"end": 16.752
+},
+{
+"word": "of",
+"start": 16.76,
+"end": 16.92
+},
+{
+"word": "jail.",
+"start": 16.92,
+"end": 17.037
+},
+{
+"word": "He",
+"start": 17.289,
+"end": 17.373
+},
+{
+"word": "ran",
+"start": 17.373,
+"end": 17.541
+},
+{
+"word": "straight",
+"start": 17.541,
+"end": 17.826
+},
+{
+"word": "at",
+"start": 17.826,
+"end": 17.943
+},
+{
+"word": "the",
+"start": 17.943,
+"end": 18.061
+},
+{
+"word": "mayor.",
+"start": 18.061,
+"end": 18.245
+},
+{
+"word": "Bonk!",
+"start": 18.623,
+"end": 18.782
+},
+{
+"word": "Now",
+"start": 18.95,
+"end": 19.134
+},
+{
+"word": "the",
+"start": 19.134,
+"end": 19.319
+},
+{
+"word": "robber",
+"start": 19.319,
+"end": 19.52
+},
+{
+"word": "was",
+"start": 19.52,
+"end": 19.688
+},
+{
+"word": "the",
+"start": 19.688,
+"end": 19.822
+},
+{
+"word": "mayor!",
+"start": 19.822,
+"end": 20.024
+},
+{
+"word": "He",
+"start": 20.191,
+"end": 20.309
+},
+{
+"word": "put",
+"start": 20.309,
+"end": 20.426
+},
+{
+"word": "the",
+"start": 20.426,
+"end": 20.594
+},
+{
+"word": "real",
+"start": 20.594,
+"end": 20.745
+},
+{
+"word": "mayor",
+"start": 20.745,
+"end": 20.946
+},
+{
+"word": "in",
+"start": 20.946,
+"end": 21.164
+},
+{
+"word": "jail.",
+"start": 21.164,
+"end": 21.383
+},
+{
+"word": "He",
+"start": 21.584,
+"end": 21.701
+},
+{
+"word": "took",
+"start": 21.701,
+"end": 21.802
+},
+{
+"word": "the",
+"start": 21.802,
+"end": 21.936
+},
+{
+"word": "bank.",
+"start": 21.936,
+"end": 22.154
+},
+{
+"word": "He",
+"start": 22.305,
+"end": 22.389
+},
+{
+"word": "took",
+"start": 22.389,
+"end": 22.507
+},
+{
+"word": "the",
+"start": 22.507,
+"end": 22.624
+},
+{
+"word": "school.",
+"start": 22.624,
+"end": 22.909
+},
+{
+"word": "He",
+"start": 23.06,
+"end": 23.211
+},
+{
+"word": "even",
+"start": 23.211,
+"end": 23.396
+},
+{
+"word": "took",
+"start": 23.396,
+"end": 23.547
+},
+{
+"word": "Grandma's",
+"start": 23.547,
+"end": 24.017
+},
+{
+"word": "muscles!",
+"start": 24.017,
+"end": 24.285
+},
+{
+"word": "\"He's",
+"start": 24.52,
+"end": 24.788
+},
+{
+"word": "not",
+"start": 24.788,
+"end": 24.889
+},
+{
+"word": "the",
+"start": 24.889,
+"end": 25.04
+},
+{
+"word": "mayor!\"",
+"start": 25.04,
+"end": 25.292
+},
+{
+"word": "I",
+"start": 25.527,
+"end": 25.627
+},
+{
+"word": "yelled.",
+"start": 25.627,
+"end": 25.879
+},
+{
+"word": "Nobody",
+"start": 26.164,
+"end": 26.365
+},
+{
+"word": "listened.",
+"start": 26.365,
+"end": 26.667
+},
+{
+"word": "But",
+"start": 26.869,
+"end": 27.003
+},
+{
+"word": "he",
+"start": 27.003,
+"end": 27.187
+},
+{
+"word": "did.",
+"start": 27.187,
+"end": 27.439
+},
+{
+"word": "\"Nice",
+"start": 27.708,
+"end": 27.842
+},
+{
+"word": "body,",
+"start": 27.85,
+"end": 28.177
+},
+{
+"word": "kid!\"",
+"start": 28.362,
+"end": 28.463
+},
+{
+"word": "And",
+"start": 28.681,
+"end": 28.781
+},
+{
+"word": "he",
+"start": 28.781,
+"end": 28.865
+},
+{
+"word": "charged!",
+"start": 28.865,
+"end": 29.301
+},
+{
+"word": "I",
+"start": 29.603,
+"end": 29.687
+},
+{
+"word": "ran.",
+"start": 29.687,
+"end": 29.939
+},
+{
+"word": "I",
+"start": 30.174,
+"end": 30.224
+},
+{
+"word": "tripped.",
+"start": 30.224,
+"end": 30.509
+},
+{
+"word": "My",
+"start": 30.694,
+"end": 30.795
+},
+{
+"word": "helmet",
+"start": 30.795,
+"end": 31.013
+},
+{
+"word": "flew",
+"start": 31.013,
+"end": 31.18
+},
+{
+"word": "off!",
+"start": 31.18,
+"end": 31.449
+},
+{
+"word": "Then",
+"start": 31.667,
+"end": 31.751
+},
+{
+"word": "I",
+"start": 31.751,
+"end": 31.868
+},
+{
+"word": "noticed",
+"start": 31.868,
+"end": 32.103
+},
+{
+"word": "something.",
+"start": 32.103,
+"end": 32.388
+},
+{
+"word": "A",
+"start": 32.607,
+"end": 32.724
+},
+{
+"word": "pigeon",
+"start": 32.724,
+"end": 32.959
+},
+{
+"word": "was",
+"start": 32.959,
+"end": 33.11
+},
+{
+"word": "staring",
+"start": 33.11,
+"end": 33.378
+},
+{
+"word": "at",
+"start": 33.378,
+"end": 33.496
+},
+{
+"word": "my",
+"start": 33.496,
+"end": 33.613
+},
+{
+"word": "sandwich.",
+"start": 33.613,
+"end": 33.915
+},
+{
+"word": "So",
+"start": 34.184,
+"end": 34.267
+},
+{
+"word": "I",
+"start": 34.267,
+"end": 34.402
+},
+{
+"word": "held",
+"start": 34.402,
+"end": 34.519
+},
+{
+"word": "it",
+"start": 34.519,
+"end": 34.603
+},
+{
+"word": "up",
+"start": 34.603,
+"end": 34.737
+},
+{
+"word": "high.",
+"start": 34.737,
+"end": 34.955
+},
+{
+"word": "The",
+"start": 35.173,
+"end": 35.274
+},
+{
+"word": "pigeon",
+"start": 35.274,
+"end": 35.492
+},
+{
+"word": "dove.",
+"start": 35.492,
+"end": 35.794
+},
+{
+"word": "Rick",
+"start": 36.113,
+"end": 36.214
+},
+{
+"word": "jumped.",
+"start": 36.214,
+"end": 36.499
+},
+{
+"word": "And",
+"start": 36.7,
+"end": 36.767
+},
+{
+"word": "I",
+"start": 36.767,
+"end": 36.969
+},
+{
+"word": "ducked.",
+"start": 36.969,
+"end": 37.287
+},
+{
+"word": "Bonk!",
+"start": 37.665,
+"end": 37.833
+},
+{
+"word": "\"Coo?\"",
+"start": 38.017,
+"end": 38.353
+},
+{
+"word": "said",
+"start": 38.537,
+"end": 38.688
+},
+{
+"word": "the",
+"start": 38.688,
+"end": 38.822
+},
+{
+"word": "mayor.",
+"start": 38.822,
+"end": 38.99
+},
+{
+"word": "And",
+"start": 39.225,
+"end": 39.309
+},
+{
+"word": "the",
+"start": 39.309,
+"end": 39.443
+},
+{
+"word": "pigeon",
+"start": 39.443,
+"end": 39.611
+},
+{
+"word": "looked",
+"start": 39.611,
+"end": 39.779
+},
+{
+"word": "very",
+"start": 39.779,
+"end": 40.064
+},
+{
+"word": "angry.",
+"start": 40.064,
+"end": 40.383
+},
+{
+"word": "So",
+"start": 40.618,
+"end": 40.718
+},
+{
+"word": "we",
+"start": 40.718,
+"end": 40.819
+},
+{
+"word": "put",
+"start": 40.819,
+"end": 40.936
+},
+{
+"word": "the",
+"start": 40.936,
+"end": 41.054
+},
+{
+"word": "pigeon",
+"start": 41.054,
+"end": 41.238
+},
+{
+"word": "in",
+"start": 41.238,
+"end": 41.406
+},
+{
+"word": "jail.",
+"start": 41.406,
+"end": 41.608
+},
+{
+"word": "And",
+"start": 41.842,
+"end": 41.943
+},
+{
+"word": "the",
+"start": 41.943,
+"end": 42.01
+},
+{
+"word": "mayor?",
+"start": 42.01,
+"end": 42.211
+},
+{
+"word": "He",
+"start": 42.379,
+"end": 42.53
+},
+{
+"word": "sits",
+"start": 42.53,
+"end": 42.648
+},
+{
+"word": "on",
+"start": 42.648,
+"end": 42.765
+},
+{
+"word": "a",
+"start": 42.765,
+"end": 42.883
+},
+{
+"word": "statue",
+"start": 42.883,
+"end": 43.134
+},
+{
+"word": "and",
+"start": 43.134,
+"end": 43.285
+},
+{
+"word": "eats",
+"start": 43.285,
+"end": 43.419
+},
+{
+"word": "bread",
+"start": 43.419,
+"end": 43.654
+},
+{
+"word": "all",
+"start": 43.654,
+"end": 43.805
+},
+{
+"word": "day.",
+"start": 43.805,
+"end": 44.023
+},
+{
+"word": "Best",
+"start": 44.292,
+"end": 44.46
+},
+{
+"word": "mayor",
+"start": 44.46,
+"end": 44.695
+},
+{
+"word": "we",
+"start": 44.695,
+"end": 44.829
+},
+{
+"word": "ever",
+"start": 44.829,
+"end": 45.047
+},
+{
+"word": "had!",
+"start": 45.047,
+"end": 45.349
+}
+]

@@ -249,6 +249,7 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - `engine/tools/final_queue.sh <slug> 4`: the render queue (longest shots first, skips finished shots, safe to run again).
 - Traps: `big_ground` is centred on the street, move it for indoor floors; cameras looking along -Y (the bank) could roll 90 degrees -
   fixed in `Cam.key`; 4 finals + 2 previews ran out of memory (15 GB) and killed renders - at most 1 extra Blender while finals run.
+- Final: RS_PCT=67 / 2 samples, 4 parallel Blenders, about 1,340-1,370 frames and 1.5-2 h per video; `finish.py` 3-8 min. QA sheets of all three encodes clean. Not heard.
 
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace

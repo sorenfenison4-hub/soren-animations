@@ -701,11 +701,12 @@ def s44(t0, t1):
         G.pose(t, legR=(12 if k % 2 else 0, 4)); t += 0.11; k += 1
     ts = [t0, t0 + 0.17, t0 + 0.34]
     for i, (tt, n) in enumerate(zip(ts, ("8", "9", "10"))):
-        label3d("n" + n, n, (0.3, -47.0, 1.9), 1.2, ("#ffffff", "#ffffff", "#ffe14a")[i], (90, 0, 180)); o = D.objects["n" + n]; pop(o, tt)
-        if i < 2:
-            o.scale = (1, 1, 1); gone(o, ts[i + 1] - 0.03)
+        label3d("n" + n, n, (0.3, -47.0, 1.35), 1.2, ("#ffffff", "#ffffff", "#ffe14a")[i], (90, 0, 180)); o = D.objects["n" + n]
+        ks = [(tt - 0.034, 0.001), (tt + 0.034, 1.2), (tt + 0.1, 1.0)] + ([(ts[i + 1] - 0.067, 1.0), (ts[i + 1] - 0.034, 0.001)] if i < 2 else [])
+        for tk, v in ks:   # not pop() + gone(): their keys overlap when the numbers follow this fast
+            o.scale = (v,) * 3; o.keyframe_insert("scale", frame=F(tk))
         sfx(tt, "click" if i < 2 else "ding", 0.9)
-    cam = Cam(); ck(cam, t0, (-0.6, -42.4, 1.3), (0.2, -49, 1.35), 24, 11); ck(cam, t1, (-0.3, -42.8, 1.2), (0.3, -49, 1.35), 24, 11); cam.handheld(0.8)
+    cam = Cam(); ck(cam, t0, (-0.6, -42.4, 1.3), (0.2, -49, 0.75), 24, 11); ck(cam, t1, (-0.3, -42.8, 1.2), (0.3, -49, 0.75), 24, 11); cam.handheld(0.8)
 
 
 @S(45, 154, 156, "\"Hey, Hank.\": Eddie, arms crossed, smug")

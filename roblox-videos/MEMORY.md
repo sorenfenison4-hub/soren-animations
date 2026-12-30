@@ -264,7 +264,10 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Preview fixes: a helmet or visor must sit above the eyes; soda cans pointed at the lens read as circles, tilt them; number labels
   that pop one after another need the old one hidden first; keep a surprise face out of frame until its reveal shot.
 - setup.py said "Blender 5.x" was missing although it was unpacked: put the binary's path in `config.json` as `"blender"`.
-- Final: render still running when this was written (RS_PCT=67, 2 samples, 4 parallel Blenders).
+- Trap: `pop(o, t)` keys up to t + 0.16, so a `gone(o, ...)` sooner than that gets undone and the object comes back (8 / 9 / 10 drawn on
+  top of each other). For fast counts write the scale keys by hand (see s44). Look at the final frames before finish.py, it shows up there.
+- Trap: stopping `finish.py` leaves its ffmpeg running and writing to `out/`; stop that too and delete the half-written files.
+- Final: RS_PCT=67 / 2 samples, 4 parallel Blenders, 1,403 frames in about 1 h 47 min. Not heard.
 
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace

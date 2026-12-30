@@ -251,6 +251,21 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
   fixed in `Cam.key`; 4 finals + 2 previews ran out of memory (15 GB) and killed renders - at most 1 extra Blender while finals run.
 - Final: RS_PCT=67 / 2 samples, 4 parallel Blenders, about 1,340-1,370 frames and 1.5-2 h per video; `finish.py` 3-8 min. QA sheets of all three encodes clean. Not heard.
 
+### hiccup (2026-12-30) - `roblox-videos/hiccup/`
+- "In this town, every time you hiccup, time jumps back five seconds. And my grandma just beat a bank robber with her face!" Hiccup Hank
+  (soda helmet) robs the bank and hiccups away from the cops, the lock, the net and "Boo!". Win = the rule's own limit: he only goes back
+  five seconds, so Grandma (mud mask, no teeth) stands behind him for ten. Button: Eddie opens a soda, "Hic!" -> loops into shot 1, which
+  is the rewind. 46.5 s, 200 words, 62 shots. Voice: Adam, one take, 530 credits.
+- NEW rewind kit in `engine/videos/hiccup/shots.py`: build the scene forwards, then `rewind_all()` samples every animation curve and plays
+  it backwards (`rewind_keep()` leaves some objects out); `hud()` = tape lines + a double arrow stuck to the camera; `hic()` / `hicshot()`.
+- Also reusable: `hank()`, `spooky()` (Grandma in the mask), `dentures()`, `net()`, `ghost()`, `clock()`, `bingo_hall()`, `cake_scene()`, `horror()`
+  (night + coloured light), `flash()` (lightning; keep q at 0.3-0.4 or the ground burns out).
+- New sounds, synthesized, no credits: `hic`, `rewind` (`engine/tools/sfx_hiccup.py`); textures: `engine/tools/make_textures_hiccup.py`.
+- Preview fixes: a helmet or visor must sit above the eyes; soda cans pointed at the lens read as circles, tilt them; number labels
+  that pop one after another need the old one hidden first; keep a surprise face out of frame until its reveal shot.
+- setup.py said "Blender 5.x" was missing although it was unpacked: put the binary's path in `config.json` as `"blender"`.
+- Final: render still running when this was written (RS_PCT=67, 2 samples, 4 parallel Blenders).
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

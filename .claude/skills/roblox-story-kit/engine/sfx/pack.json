@@ -136,5 +136,13 @@
  "creak": {
   "gain": -8,
   "lead": 0.0
+ },
+ "hic": {
+  "gain": -3,
+  "lead": 0.0
+ },
+ "rewind": {
+  "gain": -10,
+  "lead": 0.0
  }
 }

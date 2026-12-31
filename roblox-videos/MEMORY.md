@@ -269,6 +269,20 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Trap: stopping `finish.py` leaves its ffmpeg running and writing to `out/`; stop that too and delete the half-written files.
 - Final: RS_PCT=67 / 2 samples, 4 parallel Blenders, 1,403 frames in about 1 h 47 min; `finish.py` ~4 min. QA sheet of the encode clean. Not heard.
 
+### clap (2026-12-31) - `roblox-videos/clap/`
+- "In this town, when somebody claps, gravity turns off." Clapping Clyde hands out free mittens so nobody else can clap, then robs the
+  floating town; Steve the pet mosquito lands on his nose and he swats him. Button: the happy town starts to clap ("Uh oh"), the last
+  shot floats into the first one. 213 words, 57 shots, 49.5 s, 258 wpm, Adam, 556.5 credits (one take).
+- Arm rig, finally clear: `armL=(fwd, out, twist)`. With the arms forward (fwd ~90) `out` only rolls the arm; TWIST moves the hands
+  sideways (-33 = palms touch, +40 = wide). With the arms raised (fwd > 100) a positive `out` crosses the FACE; use a negative one.
+- Reusable in `engine/videos/clap/shots.py`: `clap()` (hands meet + shock ring), `ring()`, `hands()` (real fingers), `mittens()` + `puffclap()`,
+  `flo()` / `lift()` / `swarm()` / `chaos()` (weightless people, props, crowds, whole street), `steve()` mosquito, `jar()`, `truck()` (ice
+  cream), `tub()` (Grandma in a bubble bath), `netbag()` (net full of loot), `clyde()` (jetpack), `fball()`, `pitch()`, `ban()`.
+- New sounds, no credits: `clap`, `puff`, `buzz` (`engine/tools/sfx_clap.py`); textures: `engine/tools/make_textures_clap.py`.
+- Check start / middle / end of every shot, not only the middle: `RS_AT=0.1,0.9 $PY tools/blend.py <slug> preview all`, then
+  `$PY tools/triptych.py <slug> 1-14 sheet`. It showed a black first frame and faces hidden behind hands that the middle frames missed.
+- A jar or a lid held at the chest covers the face from a level camera: hold it lower and pitch the camera down ~15 degrees.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

@@ -144,5 +144,17 @@
  "rewind": {
   "gain": -10,
   "lead": 0.0
+ },
+ "clap": {
+  "gain": 3,
+  "lead": 0.0
+ },
+ "puff": {
+  "gain": 2,
+  "lead": 0.0
+ },
+ "buzz": {
+  "gain": -9,
+  "lead": 0.0
  }
 }

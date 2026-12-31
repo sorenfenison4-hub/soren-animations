@@ -51,6 +51,10 @@ for i in ids:
             sc.frame_set((F(S["t0"]) + F(S["t1"]) - 1) // 2)
             sc.render.filepath = os.path.join(vdir, "preview", f"shot_{i:02d}.png")
             bpy.ops.render.render(write_still=True)
+            for u in [float(x) for x in os.environ.get("RS_AT", "").split(",") if x]:   # extra frames at these fractions of the shot
+                sc.frame_set(int(F(S["t0"]) + (F(S["t1"]) - 1 - F(S["t0"])) * u))
+                sc.render.filepath = os.path.join(vdir, "preview", f"at_{i:02d}_{u:.2f}.png")
+                bpy.ops.render.render(write_still=True)
         elif mode.startswith("still"):
             t = float(mode.split(":")[1])
             S = V.build(i, samples=samples or 16, pct=50)

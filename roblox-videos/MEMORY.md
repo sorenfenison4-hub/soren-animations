@@ -282,6 +282,7 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - Check start / middle / end of every shot, not only the middle: `RS_AT=0.1,0.9 $PY tools/blend.py <slug> preview all`, then
   `$PY tools/triptych.py <slug> 1-14 sheet`. It showed a black first frame and faces hidden behind hands that the middle frames missed.
 - A jar or a lid held at the chest covers the face from a level camera: hold it lower and pitch the camera down ~15 degrees.
+- Final: 1,494 frames at RS_PCT=67, 2 samples, 4 Blenders at once = ~1 h 35 on 4 CPUs; finish.py ~3 min. No shot needed a re-render.
 
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace

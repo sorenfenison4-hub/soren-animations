@@ -284,6 +284,21 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
 - A jar or a lid held at the chest covers the face from a level camera: hold it lower and pitch the camera down ~15 degrees.
 - Final: 1,494 frames at RS_PCT=67, 2 samples, 4 Blenders at once = ~1 h 35 on 4 CPUs; finish.py ~3 min. No shot needed a re-render.
 
+### masked_lady (2027-01-01) - `roblox-videos/masked_lady/`
+- The user asked for "a Japanese urban legend and you trying to survive it": Kuchisake-onna, the lady in the mask ("Am I pretty?").
+  Eddie tries grandma's three tricks (so-so, hard candy, "pomade" x3 -> he yells "Potato!"); then he notices candy in her teeth and she runs
+  home to brush. Button: the next day the dentist wears a mask -> "Am I pretty?" = the same close-up as shot 1 (loop). Opens "In Japan, if a
+  lady in a mask asks..." instead of "In this town" because the topic is a real place's legend.
+- Kid-safe: no blood, no cut mouth; the scare is a huge drawn ear-to-ear grin. Checked: the question, the mask, the 1979 panic with kids walked home in
+  groups, hard candy, pomade x3, 100 m in 3 s (some versions say 6). "So-so" is only from general retellings.
+- 209 words, 48.6 s, 258 wpm, 75 words by 15 s, 56 shots. Voice: one take, 1,115 ElevenLabs credits.
+- Reusable in `engine/videos/masked_lady/shots.py`: `jst(day=)` (Japanese street: tiled houses, block walls, poles + wires, vending machine,
+  shrine gate, moon), `fogbank()` (drifting fog cards), `tatami()`, `track()`, `dentist()`, `lady()` (long hair, coat, removable mask), `scissors()` +
+  `snip()`, `candystorm()`, `candybag()`, `schoolkid()` (yellow hat + box backpack). Sound `snip` (`tools/sfx_masked.py`), textures
+  `tools/make_textures_masked.py`.
+- Lessons: a fringe made of one box looks like a helmet visor - use small slabs round an arc; a bank of fog at a runner's start hides him;
+  `run()` swings both arms, so for a held prop use `walk(..., arm=0, swing=48, bob=0.3)`; scissors pointing at the lens can't be read, hold them up.
+
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace
   `config.json`; `apt-get install -y libegl1 libegl-mesa0 libgles2` or EEVEE can't start.

@@ -298,6 +298,9 @@ house music (Fallen Down, x1.5) for the first time. Files: `superpower.mp4`, `su
   `tools/make_textures_masked.py`.
 - Lessons: a fringe made of one box looks like a helmet visor - use small slabs round an arc; a bank of fog at a runner's start hides him;
   `run()` swings both arms, so for a held prop use `walk(..., arm=0, swing=48, bob=0.3)`; scissors pointing at the lens can't be read, hold them up.
+- Final render: 1,466 frames at `RS_PCT=67`, 2 samples, 4 Blenders = ~2 h 10 min (foggy street with lights, ~5 s a frame overall). QA: captions sit
+  at ~84 % of the height and covered the CANDY and POMADE labels; keep prop labels above ~78 % (aim the camera lower), and check in
+  the captioned file, not only in previews. Sound mix not heard by Claude.
 
 ## Making one in this cloud container (no GPU) - what works
 - Blender 5.2.5: download to `/root/blender/` (command in SKILL.md "Cloud session"), path in the workspace

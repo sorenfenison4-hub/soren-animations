@@ -498,8 +498,8 @@ def s30(t0, t1):
 # ================================================================== TRICK TWO
 @S(31, 117, 123, "Trick two. She loves hard candy: the bag")
 def s31(t0, t1):
-    jst(t0, t1, a=0.4); E = ned(t0, t1, "determined", O, 0, pack=False); E.pose(t0, armL=(30, 0), armR=(30, 0)); E.pose(T(119), armL=(66, -14), armR=(66, -14)); b = candybag("cb", None, None, (0, -2.1, 1.7), (0, 0, 0), 1.15); b.keyframe_insert("location", frame=F(T(119) - 0.16)); b.location = (0, -2.3, 2.7); b.keyframe_insert("location", frame=F(T(119))); E.face(T(119), "grin"); big("t2", "TRICK 2", (0.2, -0.3, 7.3), t0 + 0.06, 1.25, "#ffe14a", snd="ding"); sparkle("sp", (0.3, -2.9, 4.0), T(121), 0.6)
-    cam = Cam(); cam.push(t0, t1, (0, 0, 4.7), 10.6, 9.4, yaw=-6, pitch=1, lens=24, fstop=10, yaw1=3); cam.handheld(1.0); sfx(T(121), "sparkle", 0.7)
+    jst(t0, t1, a=0.4); E = ned(t0, t1, "determined", O, 0, pack=False); E.pose(t0, armL=(30, 0), armR=(30, 0)); E.pose(T(119), armL=(66, -14), armR=(66, -14)); b = candybag("cb", None, None, (0, -2.1, 1.9), (0, 0, 0), 1.15); b.keyframe_insert("location", frame=F(T(119) - 0.16)); b.location = (0, -2.3, 2.3); b.keyframe_insert("location", frame=F(T(119))); E.face(T(119), "grin"); big("t2", "TRICK 2", (0.2, -0.3, 7.3), t0 + 0.06, 1.25, "#ffe14a", snd="ding"); sparkle("sp", (0.3, -2.9, 4.0), T(121), 0.6)
+    cam = Cam(); cam.push(t0, t1, (0, 0, 4.0), 10.6, 9.4, yaw=-6, pitch=1, lens=24, fstop=10, yaw1=3); cam.handheld(1.0); sfx(T(121), "sparkle", 0.7)
 
 
 def candystorm(n, t0, dt, a, b, seed=1, spread=2.4, h=2.5, stagger=0.02, s=1.0):
@@ -555,7 +555,7 @@ def geljar(n, loc, s=1.0):
 
 @S(37, 143, 149, "Trick three. She hates hair gel: Grandma shows the jar")
 def s37(t0, t1):
-    tatami(t0, t1); G = gran(t0, t1, "determined", O, 0); G.pose(t0, armL=(66, -12), armR=(66, -12)); j = geljar("gj", (0, -2.2, 2.6), 1.0); pop(j, T(145)); G.face(T(147), "smug"); big("t3", "TRICK 3", (0.2, -0.3, 7.4), t0 + 0.06, 1.25, "#ff6a9a", snd="ding"); sfx(T(145), "place", 0.8); cam = Cam(); cam.push(t0, t1, (0, 0, 4.8), 10.8, 9.2, yaw=5, pitch=1, lens=24, fstop=10, yaw1=-3); cam.handheld(0.9)
+    tatami(t0, t1); G = gran(t0, t1, "determined", O, 0); G.pose(t0, armL=(66, -12), armR=(66, -12)); j = geljar("gj", (0, -2.2, 3.0), 1.0); pop(j, T(145)); G.face(T(147), "smug"); big("t3", "TRICK 3", (0.2, -0.3, 7.4), t0 + 0.06, 1.25, "#ff6a9a", snd="ding"); sfx(T(145), "place", 0.8); cam = Cam(); cam.push(t0, t1, (0, 0, 4.1), 10.8, 9.2, yaw=5, pitch=1, lens=24, fstop=10, yaw1=-3); cam.handheld(0.9)
 
 
 @S(38, 149, 154, "Just yell pomade three times: Grandma yells, x3")
